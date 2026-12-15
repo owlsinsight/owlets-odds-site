@@ -1,0 +1,1674 @@
+{
+ "success": true,
+ "data": [
+  {
+   "gameId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+   "sport": "nba",
+   "homeTeam": "Cleveland Cavaliers",
+   "awayTeam": "San Antonio Spurs",
+   "commenceTime": "2026-12-16T01:11:00.000Z",
+   "isLive": false,
+   "books": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "lastUpdate": "2026-12-15T04:56:35.376Z",
+     "props": [
+      {
+       "propId": "fanduel-scorer-14921442-double_double",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 1100,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:35.376Z",
+       "overSelectionId": "14921442",
+       "marketId": "734.202695551",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829"
+      },
+      {
+       "propId": "fanduel-scorer-8981388-double_double",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 2500,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:35.376Z",
+       "overSelectionId": "8981388",
+       "marketId": "734.202695551",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829"
+      },
+      {
+       "propId": "fanduel-36433829-tobiasharris-points",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "points",
+       "line": 8.5,
+       "overPrice": 102,
+       "underPrice": -136,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "12257308",
+       "underSelectionId": "12257309",
+       "marketId": "734.202700394",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 4.5,
+         "odds": -400,
+         "selectionId": "8981388",
+         "marketId": "734.202695561"
+        },
+        {
+         "line": 9.5,
+         "odds": 136,
+         "selectionId": "8981388",
+         "marketId": "734.202695565"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433829-donovanmitchell-points",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -120,
+       "underPrice": -110,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "15907303",
+       "underSelectionId": "15907304",
+       "marketId": "734.202701580",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 14.5,
+         "odds": -1600,
+         "selectionId": "14921442",
+         "marketId": "734.202695580"
+        },
+        {
+         "line": 19.5,
+         "odds": -350,
+         "selectionId": "14921442",
+         "marketId": "734.202695593"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433829-tobiasharris-rebounds",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "rebounds",
+       "line": 3.5,
+       "overPrice": -114,
+       "underPrice": -114,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "12257308",
+       "underSelectionId": "12257309",
+       "marketId": "734.202700393",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 5.5,
+         "odds": 330,
+         "selectionId": "8981388",
+         "marketId": "734.202695547"
+        },
+        {
+         "line": 7.5,
+         "odds": 900,
+         "selectionId": "8981388",
+         "marketId": "734.202695607"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433829-donovanmitchell-rebounds",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": -114,
+       "underPrice": -114,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "15907303",
+       "underSelectionId": "15907304",
+       "marketId": "734.202701578",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 3.5,
+         "odds": -260,
+         "selectionId": "14921442",
+         "marketId": "734.202695606"
+        },
+        {
+         "line": 5.5,
+         "odds": 180,
+         "selectionId": "14921442",
+         "marketId": "734.202695547"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433829-donovanmitchell-threes_made",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": 114,
+       "underPrice": -152,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "15907303",
+       "underSelectionId": "15907304",
+       "marketId": "734.202701584",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -1800,
+         "selectionId": "14921442",
+         "marketId": "734.202695550"
+        },
+        {
+         "line": 1.5,
+         "odds": -290,
+         "selectionId": "14921442",
+         "marketId": "734.202695555"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433829-tobiasharris-threes_made",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "threes_made",
+       "line": 0.5,
+       "overPrice": -186,
+       "underPrice": 136,
+       "lastUpdate": "2026-12-15T04:56:35.374Z",
+       "overSelectionId": "12257308",
+       "underSelectionId": "12257309",
+       "marketId": "734.202700392",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 255,
+         "selectionId": "8981388",
+         "marketId": "734.202695555"
+        },
+        {
+         "line": 2.5,
+         "odds": 750,
+         "selectionId": "8981388",
+         "marketId": "734.202695609"
+        }
+       ]
+      }
+     ],
+     "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829"
+    },
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "lastUpdate": "2026-12-15T04:56:43.510Z",
+     "props": [
+      {
+       "propId": "draftkings-397871234",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "points",
+       "line": 23.5,
+       "overPrice": -123,
+       "underPrice": -104,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871234#2405938201_13L42648Q1716010109Q20",
+       "underSelectionId": "0QA397871234#2405938202_13L42648Q1-246698947Q20",
+       "rawMarketName": "Donovan Mitchell Points",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 15,
+         "odds": -950,
+         "selectionId": "0QA397871454#2405881917_13L42648Q11337895931Q20",
+         "marketId": "397871454",
+         "kind": "milestone"
+        },
+        {
+         "line": 18,
+         "odds": -432,
+         "selectionId": "0QA397871454#2405881963_13L42648Q1-1088221744Q20",
+         "marketId": "397871454",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871234%232405938201_13L42648Q1716010109Q20",
+       "firstSeenAt": "2026-12-15T03:47:37.495Z",
+       "lineSince": "2026-12-15T04:22:58.173Z"
+      },
+      {
+       "propId": "draftkings-397871637",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "points",
+       "line": 8.5,
+       "overPrice": -116,
+       "underPrice": -110,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871637#2405905369_13L42648Q11720844938Q20",
+       "underSelectionId": "0QA397871637#2405905370_13L42648Q11948178340Q20",
+       "rawMarketName": "Tobias Harris Points",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 6,
+         "odds": -311,
+         "selectionId": "0QA397871236#2405880672_13L42648Q1-1665381124Q20",
+         "marketId": "397871236",
+         "kind": "milestone"
+        },
+        {
+         "line": 8,
+         "odds": -157,
+         "selectionId": "0QA397871236#2405880711_13L42648Q1258387513Q20",
+         "marketId": "397871236",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871637%232405905369_13L42648Q11720844938Q20",
+       "firstSeenAt": "2026-12-15T02:55:20.923Z",
+       "lineSince": "2026-12-15T02:55:20.923Z"
+      },
+      {
+       "propId": "draftkings-397871086",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": -119,
+       "underPrice": -110,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871086#2405880238_13L42648Q1-150170292Q20",
+       "underSelectionId": "0QA397871086#2405880248_13L42648Q1-1659398539Q20",
+       "rawMarketName": "Donovan Mitchell Rebounds",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -630,
+         "selectionId": "0QA397871180#2405880355_13L42648Q1-1997881667Q20",
+         "marketId": "397871180",
+         "kind": "milestone"
+        },
+        {
+         "line": 4,
+         "odds": -247,
+         "selectionId": "0QA397871180#2405880375_13L42648Q1-229357969Q20",
+         "marketId": "397871180",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871086%232405880238_13L42648Q1-150170292Q20",
+       "firstSeenAt": "2026-12-15T03:47:42.503Z",
+       "lineSince": "2026-12-15T03:47:42.503Z"
+      },
+      {
+       "propId": "draftkings-397871244",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "rebounds",
+       "line": 3.5,
+       "overPrice": -113,
+       "underPrice": -116,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871244#2405906125_13L42648Q11299195355Q20",
+       "underSelectionId": "0QA397871244#2405906126_13L42648Q1647990913Q20",
+       "rawMarketName": "Tobias Harris Rebounds",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -243,
+         "selectionId": "0QA397871499#2405880845_13L42648Q1-1997881667Q20",
+         "marketId": "397871499",
+         "kind": "milestone"
+        },
+        {
+         "line": 4,
+         "odds": -113,
+         "selectionId": "0QA397871499#2405880941_13L42648Q1-229357969Q20",
+         "marketId": "397871499",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871244%232405906125_13L42648Q11299195355Q20",
+       "firstSeenAt": "2026-12-15T02:55:20.923Z",
+       "lineSince": "2026-12-15T02:55:20.923Z"
+      },
+      {
+       "propId": "draftkings-397871539",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": 118,
+       "underPrice": -155,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871539#2405914126_13L42648Q1-717019713Q20",
+       "underSelectionId": "0QA397871539#2405914127_13L42648Q1-278668562Q20",
+       "rawMarketName": "Donovan Mitchell Three Pointers Made",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 1,
+         "odds": -1200,
+         "selectionId": "0QA397871296#2405881029_13L42648Q1-1448361665Q20",
+         "marketId": "397871296",
+         "kind": "milestone"
+        },
+        {
+         "line": 2,
+         "odds": -240,
+         "selectionId": "0QA397871296#2405881065_13L42648Q1-1510870681Q20",
+         "marketId": "397871296",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871539%232405914126_13L42648Q1-717019713Q20",
+       "firstSeenAt": "2026-12-15T03:47:37.495Z",
+       "lineSince": "2026-12-15T03:47:37.495Z"
+      },
+      {
+       "propId": "draftkings-397871613",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "threes_made",
+       "line": 0.5,
+       "overPrice": -163,
+       "underPrice": 124,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871613#2405882427_13L42648Q11449290012Q20",
+       "underSelectionId": "0QA397871613#2405882429_13L42648Q1-503844112Q20",
+       "rawMarketName": "Tobias Harris Three Pointers Made",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 1,
+         "odds": -165,
+         "selectionId": "0QA397871395#2405881447_13L42648Q1-1448361665Q20",
+         "marketId": "397871395",
+         "kind": "milestone"
+        },
+        {
+         "line": 2,
+         "odds": 265,
+         "selectionId": "0QA397871395#2405881519_13L42648Q1-1510870681Q20",
+         "marketId": "397871395",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871613%232405882427_13L42648Q11449290012Q20",
+       "firstSeenAt": "2026-12-15T02:55:20.923Z",
+       "lineSince": "2026-12-15T02:55:20.923Z"
+      },
+      {
+       "propId": "draftkings-397871309",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 1220,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871309#2405881018_14L42648Q11108961245Q20",
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871309%232405881018_14L42648Q11108961245Q20",
+       "firstSeenAt": "2026-12-15T03:48:52.549Z",
+       "lineSince": "2026-12-15T03:48:52.549Z"
+      },
+      {
+       "propId": "draftkings-397871656",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 3100,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397871656#2405881857_14L42648Q11108961245Q20",
+       "event_link": "https://sportsbook.draftkings.com/event/35189366?outcomes=0QA397871656%232405881857_14L42648Q11108961245Q20",
+       "firstSeenAt": "2026-12-15T02:55:35.931Z",
+       "lineSince": "2026-12-15T02:55:35.931Z"
+      }
+     ],
+     "event_link": "https://sportsbook.draftkings.com/event/35189366"
+    },
+    {
+     "key": "caesars",
+     "title": "Caesars",
+     "lastUpdate": "2026-12-15T04:55:03.199Z",
+     "props": [
+      {
+       "propId": "caesars-c07f0dff-b32a-3fcd-9b69-866312808862",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "points",
+       "line": 5,
+       "overPrice": -380,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 6,
+         "odds": -275
+        },
+        {
+         "line": 7,
+         "odds": -200
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "0da1b847-3aec-3427-8534-57378b7545d3",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-24e451e4-ed8c-3283-b73a-86b207daba4e",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "points",
+       "line": 15,
+       "overPrice": -2000,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 16,
+         "odds": -1250
+        },
+        {
+         "line": 17,
+         "odds": -950
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "03345e5d-a768-3637-8055-0208eb0d8735",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-e788cd0e-6a2e-3342-91f6-7874f3dc2286",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "rebounds",
+       "line": 3,
+       "overPrice": -750,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 4,
+         "odds": -280
+        },
+        {
+         "line": 5,
+         "odds": -117
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "65f75ef7-76e9-379d-ba4b-9aeaffc52c06",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-bcdc1182-0b1a-3232-a49e-2ba31be21f6d",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "rebounds",
+       "line": 2,
+       "overPrice": -625,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -275
+        },
+        {
+         "line": 4,
+         "odds": -115
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "6f042692-5301-3610-a991-0b05789fb5ed",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-47671967-ade8-3fde-990c-a0b8599595d8",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "threes_made",
+       "line": 1,
+       "overPrice": -176,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": 220
+        },
+        {
+         "line": 3,
+         "odds": 675
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "a0de119a-18b3-3fab-a77c-e71a82bebff3",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-caa0d0e8-90b1-3f08-91b4-5494cdb80d3e",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "threes_made",
+       "line": 1,
+       "overPrice": -1250,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": -310
+        },
+        {
+         "line": 3,
+         "odds": 111
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "16b5c80b-9088-35c0-90d9-c7f4cd3cc30d",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-06094251-9b34-370f-8253-a4115d818a79",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 1000,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-959b40eb-5d24-31cb-9148-4de6461396a4",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 3000,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-782a312a-8b21-3120-8898-7a1cad1d807a",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "points",
+       "line": 8.5,
+       "overPrice": -108,
+       "underPrice": -124,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "39029f83-dcd8-330f-9582-3e1a86b1915f",
+       "underSelectionId": "827eadac-0874-3a30-ae2e-5d6475ba71c7",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-a6abf08a-c89d-35c9-8e1b-f7ef8658670e",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -117,
+       "underPrice": -114,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "7fce36e9-6eae-3f8a-99b4-9a16bbcc67e9",
+       "underSelectionId": "00e8b721-2a60-3c75-80a1-5a7c76f2616f",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-6a0199bf-4853-3953-a7ca-1d57b057ec42",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "rebounds",
+       "line": 3.5,
+       "overPrice": -115,
+       "underPrice": -115,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "14b582f7-d97a-3998-95be-9cde42113b3c",
+       "underSelectionId": "31b4701a-c575-3fc0-a6a5-fe369e22d22d",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-14307f5f-808d-3ab2-af8a-2b65bd28eedd",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": -117,
+       "underPrice": -115,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "d88f43dc-7ad3-3f28-adab-08007289d92d",
+       "underSelectionId": "f05b30d8-0684-36b3-a513-e0200c2f3b5d",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-642b206b-d1ab-3e76-b5dd-f46ed20fdb14",
+       "playerName": "Donovan Mitchell",
+       "team": "Cleveland Cavaliers",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": 111,
+       "underPrice": -148,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "8d91fef2-6dd7-3b78-9992-f0708504d2ff",
+       "underSelectionId": "b131e321-4430-3b82-9cb9-00d7338a0558",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      },
+      {
+       "propId": "caesars-20c1d11c-2b8d-3b26-97a0-ab536901da02",
+       "playerName": "Tobias Harris",
+       "team": "San Antonio Spurs",
+       "category": "threes_made",
+       "line": 0.5,
+       "overPrice": -176,
+       "underPrice": null,
+       "marketStructure": "single_sided",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "d8dff48f-baa0-3147-b731-da63424bf75a",
+       "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+      }
+     ],
+     "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+    },
+    {
+     "key": "kalshi",
+     "title": "Kalshi",
+     "lastUpdate": "2026-12-15T04:56:42.599Z",
+     "props": [
+      {
+       "propId": "kalshi-KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-25",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -100,
+       "underPrice": -104,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 102,
+       "underPriceMid": -102,
+       "overProbability": 0.5,
+       "underProbability": 0.51,
+       "lastUpdate": "2026-12-15T04:56:42.599Z",
+       "alternateLines": [
+        {
+         "line": 14.5,
+         "odds": -900
+        },
+        {
+         "line": 19.5,
+         "odds": -270
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBAPTS-26DEC15SASCLE-SASTHARRIS23-10",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "points",
+       "line": 9.5,
+       "overPrice": 138,
+       "underPrice": -144,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 141,
+       "underPriceMid": -141,
+       "overProbability": 0.42,
+       "underProbability": 0.59,
+       "lastUpdate": "2026-12-15T04:56:42.599Z",
+       "alternateLines": [
+        {
+         "line": 4.5,
+         "odds": -335
+        },
+        {
+         "line": 14.5,
+         "odds": 456
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBAREB-26DEC15SASCLE-CLEDMITCHELL45-6",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "rebounds",
+       "line": 5.5,
+       "overPrice": 178,
+       "underPrice": -194,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 186,
+       "underPriceMid": -186,
+       "overProbability": 0.36,
+       "underProbability": 0.66,
+       "lastUpdate": "2026-12-15T04:56:42.596Z",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -1329
+        },
+        {
+         "line": 3.5,
+         "odds": -213
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBAREB-26DEC15SASCLE-SASTHARRIS23-4",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "rebounds",
+       "line": 3.5,
+       "overPrice": -100,
+       "underPrice": -104,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 102,
+       "underPriceMid": -102,
+       "overProbability": 0.5,
+       "underProbability": 0.51,
+       "lastUpdate": "2026-12-15T04:56:42.596Z",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -488
+        },
+        {
+         "line": 5.5,
+         "odds": 376
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-3",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": 127,
+       "underPrice": -138,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 133,
+       "underPriceMid": -133,
+       "overProbability": 0.44,
+       "underProbability": 0.58,
+       "lastUpdate": "2026-12-15T04:56:43.313Z",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -733
+        },
+        {
+         "line": 1.5,
+         "odds": -223
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-1",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "threes_made",
+       "line": 0.5,
+       "overPrice": -150,
+       "underPrice": 138,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": -144,
+       "underPriceMid": 144,
+       "overProbability": 0.6,
+       "underProbability": 0.42,
+       "lastUpdate": "2026-12-15T04:56:43.313Z",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 270
+        },
+        {
+         "line": 2.5,
+         "odds": 900
+        }
+       ]
+      },
+      {
+       "propId": "kalshi-KXNBA2D-26DEC15SASCLE-CLEDMITCHELL45",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 1329,
+       "underPrice": -2400,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 1718,
+       "underPriceMid": -1718,
+       "overProbability": 0.07,
+       "underProbability": 0.96,
+       "lastUpdate": "2026-12-15T04:56:44.223Z"
+      },
+      {
+       "propId": "kalshi-KXNBA2D-26DEC15SASCLE-SASTHARRIS23",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 3233,
+       "underPrice": -4900,
+       "overPriceBasis": "takeable",
+       "underPriceBasis": "takeable",
+       "overPriceMid": 3900,
+       "underPriceMid": -3900,
+       "overProbability": 0.03,
+       "underProbability": 0.98,
+       "lastUpdate": "2026-12-15T04:56:44.223Z"
+      }
+     ],
+     "event_link": "https://kalshi.com/events/KXNBAPTS-26DEC15SASCLE"
+    },
+    {
+     "key": "novig",
+     "title": "Novig",
+     "lastUpdate": "2026-12-15T04:56:21.634Z",
+     "props": [
+      {
+       "propId": "novig-01a27771-35e1-7bc2-a0b2-d83b6585f0f4",
+       "marketStructure": "over_under",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 1150,
+       "underPrice": -3233,
+       "overProbability": 0.08,
+       "underProbability": 0.97,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27771-35e1-7bc2-a0b2-d83b6585f0f4%3Foutcome_id%3D01a27771-35e1-7bc2-a0b2-d8430f70ef18",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27771-35e1-7bc2-a0b2-d83b6585f0f4%3Foutcome_id%3D01a27771-35e1-7bc2-a0b2-d8588588217b",
+       "overSelectionId": "01a27771-35e1-7bc2-a0b2-d8430f70ef18",
+       "underSelectionId": "01a27771-35e1-7bc2-a0b2-d8588588217b",
+       "firstSeenAt": "2026-12-15T02:12:51.010Z",
+       "lineSince": "2026-12-15T02:12:51.010Z"
+      },
+      {
+       "propId": "novig-01a27771-35e2-7813-8e0a-2f573b8c288c",
+       "marketStructure": "over_under",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 2757,
+       "underPrice": null,
+       "overProbability": 0.035,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27771-35e2-7813-8e0a-2f573b8c288c%3Foutcome_id%3D01a27771-35e2-7813-8e0a-2f60c05c6646",
+       "overSelectionId": "01a27771-35e2-7813-8e0a-2f60c05c6646",
+       "underSelectionId": "01a27771-35e2-7813-8e0a-2f711c33ace4",
+       "firstSeenAt": "2026-12-15T02:11:53.256Z",
+       "lineSince": "2026-12-15T02:11:53.256Z"
+      },
+      {
+       "propId": "novig-01a2776c-2f53-78a2-8b4a-57cf71e58440",
+       "marketStructure": "over_under",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "points",
+       "line": 8.5,
+       "overPrice": -107,
+       "underPrice": -151,
+       "overProbability": 0.518,
+       "underProbability": 0.602,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2776c-2f53-78a2-8b4a-57cf71e58440%3Foutcome_id%3D01a2776c-2f53-78a2-8b4a-57dca5da15ab",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2776c-2f53-78a2-8b4a-57cf71e58440%3Foutcome_id%3D01a2776c-2f53-78a2-8b4a-57e685599b5f",
+       "overSelectionId": "01a2776c-2f53-78a2-8b4a-57dca5da15ab",
+       "underSelectionId": "01a2776c-2f53-78a2-8b4a-57e685599b5f",
+       "alternateLines": [
+        {
+         "line": 7.5,
+         "odds": -135
+        },
+        {
+         "line": 9.5,
+         "odds": 133
+        }
+       ],
+       "firstSeenAt": "2026-12-15T01:56:44.801Z",
+       "lineSince": "2026-12-15T03:54:49.131Z"
+      },
+      {
+       "propId": "novig-01a27764-2ef9-7373-8b63-67b0e93f4123",
+       "marketStructure": "over_under",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -104,
+       "underPrice": -111,
+       "overProbability": 0.51,
+       "underProbability": 0.525,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2ef9-7373-8b63-67b0e93f4123%3Foutcome_id%3D01a27764-2ef9-7373-8b63-67c3ddbe01e4",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2ef9-7373-8b63-67b0e93f4123%3Foutcome_id%3D01a27764-2ef9-7373-8b63-67dbad0a5388",
+       "overSelectionId": "01a27764-2ef9-7373-8b63-67c3ddbe01e4",
+       "underSelectionId": "01a27764-2ef9-7373-8b63-67dbad0a5388",
+       "alternateLines": [
+        {
+         "line": 14.5,
+         "odds": -852
+        },
+        {
+         "line": 19.5,
+         "odds": -285
+        }
+       ],
+       "firstSeenAt": "2026-12-15T01:56:44.801Z",
+       "lineSince": "2026-12-15T03:00:57.986Z"
+      },
+      {
+       "propId": "novig-01a27764-2f18-76b0-ba84-03ab52d9f77a",
+       "marketStructure": "over_under",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "rebounds",
+       "line": 3.5,
+       "overPrice": -106,
+       "underPrice": -113,
+       "overProbability": 0.515,
+       "underProbability": 0.53,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f18-76b0-ba84-03ab52d9f77a%3Foutcome_id%3D01a27764-2f18-76b0-ba84-03ba8e9eed06",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f18-76b0-ba84-03ab52d9f77a%3Foutcome_id%3D01a27764-2f18-76b0-ba84-03cba712f3bf",
+       "overSelectionId": "01a27764-2f18-76b0-ba84-03ba8e9eed06",
+       "underSelectionId": "01a27764-2f18-76b0-ba84-03cba712f3bf",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -567
+        },
+        {
+         "line": 5.5,
+         "odds": 344
+        }
+       ],
+       "firstSeenAt": "2026-12-15T02:18:51.670Z",
+       "lineSince": "2026-12-15T03:05:56.332Z"
+      },
+      {
+       "propId": "novig-01a27764-2f17-7fa3-84ee-3ad3b00dca9a",
+       "marketStructure": "over_under",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": -115,
+       "underPrice": -113,
+       "overProbability": 0.535,
+       "underProbability": 0.53,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f17-7fa3-84ee-3ad3b00dca9a%3Foutcome_id%3D01a27764-2f17-7fa3-84ee-3ae5f585b532",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f17-7fa3-84ee-3ad3b00dca9a%3Foutcome_id%3D01a27764-2f17-7fa3-84ee-3afde13959ff",
+       "overSelectionId": "01a27764-2f17-7fa3-84ee-3ae5f585b532",
+       "underSelectionId": "01a27764-2f17-7fa3-84ee-3afde13959ff",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -1567
+        },
+        {
+         "line": 3.5,
+         "odds": -213
+        }
+       ],
+       "firstSeenAt": "2026-12-15T02:18:51.670Z",
+       "lineSince": "2026-12-15T04:00:49.781Z"
+      },
+      {
+       "propId": "novig-01a27764-2f14-7213-a734-33dedc7009eb",
+       "marketStructure": "over_under",
+       "playerName": "Tobias Harris",
+       "team": "",
+       "category": "threes_made",
+       "line": 0.5,
+       "overPrice": -153,
+       "underPrice": 133,
+       "overProbability": 0.605,
+       "underProbability": 0.43,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f14-7213-a734-33dedc7009eb%3Foutcome_id%3D01a27764-2f14-7213-a734-33e224a43225",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f14-7213-a734-33dedc7009eb%3Foutcome_id%3D01a27764-2f14-7213-a734-33f5704d5493",
+       "overSelectionId": "01a27764-2f14-7213-a734-33e224a43225",
+       "underSelectionId": "01a27764-2f14-7213-a734-33f5704d5493",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 257
+        },
+        {
+         "line": 2.5,
+         "odds": 852
+        }
+       ],
+       "firstSeenAt": "2026-12-15T02:20:22.621Z",
+       "lineSince": "2026-12-15T02:56:39.786Z"
+      },
+      {
+       "propId": "novig-01a27764-2f16-7dc1-98b1-1755d547f39d",
+       "marketStructure": "over_under",
+       "playerName": "Donovan Mitchell",
+       "team": "",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": 130,
+       "underPrice": -150,
+       "overProbability": 0.435,
+       "underProbability": 0.6,
+       "lastUpdate": "2026-12-15T04:56:21.634Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f16-7dc1-98b1-1755d547f39d%3Foutcome_id%3D01a27764-2f16-7dc1-98b1-17636aaaed4e",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f16-7dc1-98b1-1755d547f39d%3Foutcome_id%3D01a27764-2f16-7dc1-98b1-177846e8bb5e",
+       "overSelectionId": "01a27764-2f16-7dc1-98b1-17636aaaed4e",
+       "underSelectionId": "01a27764-2f16-7dc1-98b1-177846e8bb5e",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -900
+        },
+        {
+         "line": 1.5,
+         "odds": -233
+        }
+       ],
+       "firstSeenAt": "2026-12-15T03:40:59.724Z",
+       "lineSince": "2026-12-15T03:48:03.146Z"
+      }
+     ],
+     "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cff-b174-7761-965a-0bada2e9ed59"
+    }
+   ]
+  },
+  {
+   "gameId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+   "sport": "nba",
+   "homeTeam": "Portland Trail Blazers",
+   "awayTeam": "Denver Nuggets",
+   "commenceTime": "2026-12-16T04:10:00.000Z",
+   "isLive": false,
+   "books": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "lastUpdate": "2026-12-15T04:56:35.389Z",
+     "props": [
+      {
+       "propId": "fanduel-scorer-11339195-double_double",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 580,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:35.389Z",
+       "overSelectionId": "11339195",
+       "marketId": "734.202699167",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830"
+      },
+      {
+       "propId": "fanduel-36433830-jamalmurray-points",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -114,
+       "underPrice": -114,
+       "lastUpdate": "2026-12-15T04:56:35.388Z",
+       "overSelectionId": "16127791",
+       "underSelectionId": "16127792",
+       "marketId": "734.202699177",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830",
+       "alternateLines": [
+        {
+         "line": 14.5,
+         "odds": -1800,
+         "selectionId": "11339195",
+         "marketId": "734.202699206"
+        },
+        {
+         "line": 19.5,
+         "odds": -350,
+         "selectionId": "11339195",
+         "marketId": "734.202699215"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433830-jamalmurray-rebounds",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": 118,
+       "underPrice": -158,
+       "lastUpdate": "2026-12-15T04:56:35.388Z",
+       "overSelectionId": "16127791",
+       "underSelectionId": "16127792",
+       "marketId": "734.202699207",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830",
+       "alternateLines": [
+        {
+         "line": 3.5,
+         "odds": -170,
+         "selectionId": "11339195",
+         "marketId": "734.202699155"
+        },
+        {
+         "line": 5.5,
+         "odds": 230,
+         "selectionId": "11339195",
+         "marketId": "734.202699202"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36433830-jamalmurray-threes_made",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": -140,
+       "underPrice": 106,
+       "lastUpdate": "2026-12-15T04:56:35.388Z",
+       "overSelectionId": "16127791",
+       "underSelectionId": "16127792",
+       "marketId": "734.202699233",
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -4000,
+         "selectionId": "11339195",
+         "marketId": "734.202699180"
+        },
+        {
+         "line": 1.5,
+         "odds": -460,
+         "selectionId": "11339195",
+         "marketId": "734.202699229"
+        }
+       ]
+      }
+     ],
+     "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830"
+    },
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "lastUpdate": "2026-12-15T04:56:43.510Z",
+     "props": [
+      {
+       "propId": "draftkings-397881839",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -110,
+       "underPrice": -115,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397881839#2406005528_13L42648Q12126011617Q20",
+       "underSelectionId": "0QA397881839#2406005529_13L42648Q1-237944221Q20",
+       "rawMarketName": "Jamal Murray Points",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 15,
+         "odds": -1220,
+         "selectionId": "0QA397881789#2405942001_13L42648Q11337895931Q20",
+         "marketId": "397881789",
+         "kind": "milestone"
+        },
+        {
+         "line": 18,
+         "odds": -500,
+         "selectionId": "0QA397881789#2405942033_13L42648Q1-1088221744Q20",
+         "marketId": "397881789",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189367?outcomes=0QA397881839%232406005528_13L42648Q12126011617Q20",
+       "firstSeenAt": "2026-12-15T04:50:38.527Z",
+       "lineSince": "2026-12-15T04:50:38.527Z"
+      },
+      {
+       "propId": "draftkings-397881594",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": 100,
+       "underPrice": -131,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397881594#2405941566_13L42648Q1-150170292Q20",
+       "underSelectionId": "0QA397881594#2405941577_13L42648Q1-1659398539Q20",
+       "rawMarketName": "Jamal Murray Rebounds",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -533,
+         "selectionId": "0QA397881461#2405941211_13L42648Q1-1997881667Q20",
+         "marketId": "397881461",
+         "kind": "milestone"
+        },
+        {
+         "line": 4,
+         "odds": -212,
+         "selectionId": "0QA397881461#2405941281_13L42648Q1-229357969Q20",
+         "marketId": "397881461",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189367?outcomes=0QA397881594%232405941566_13L42648Q1-150170292Q20",
+       "firstSeenAt": "2026-12-15T04:50:38.527Z",
+       "lineSince": "2026-12-15T04:50:38.527Z"
+      },
+      {
+       "propId": "draftkings-397881806",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": -143,
+       "underPrice": 108,
+       "lastUpdate": "2026-12-15T04:56:43.502Z",
+       "overSelectionId": "0QA397881806#2405941389_13L42648Q1-717019713Q20",
+       "underSelectionId": "0QA397881806#2405941412_13L42648Q1-278668562Q20",
+       "rawMarketName": "Jamal Murray Three Pointers Made",
+       "marketStructure": "over_under",
+       "alternateLines": [
+        {
+         "line": 1,
+         "odds": -2600,
+         "selectionId": "0QA397881592#2405941143_13L42648Q1-1448361665Q20",
+         "marketId": "397881592",
+         "kind": "milestone"
+        },
+        {
+         "line": 2,
+         "odds": -423,
+         "selectionId": "0QA397881592#2405941196_13L42648Q1-1510870681Q20",
+         "marketId": "397881592",
+         "kind": "milestone"
+        }
+       ],
+       "event_link": "https://sportsbook.draftkings.com/event/35189367?outcomes=0QA397881806%232405941389_13L42648Q1-717019713Q20",
+       "firstSeenAt": "2026-12-15T04:50:38.527Z",
+       "lineSince": "2026-12-15T04:50:38.527Z"
+      }
+     ],
+     "event_link": "https://sportsbook.draftkings.com/event/35189367"
+    },
+    {
+     "key": "caesars",
+     "title": "Caesars",
+     "lastUpdate": "2026-12-15T04:55:03.199Z",
+     "props": [
+      {
+       "propId": "caesars-6c2bccd7-19ca-352c-9617-1ed12548b033",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "points",
+       "line": 15,
+       "overPrice": -2000,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 16,
+         "odds": -1250
+        },
+        {
+         "line": 17,
+         "odds": -950
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "f61203b5-057f-3471-bf02-e2115b7c106d",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      },
+      {
+       "propId": "caesars-650683a6-b84f-3167-bd2e-d9a56df0681d",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "rebounds",
+       "line": 2,
+       "overPrice": -1200,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -440
+        },
+        {
+         "line": 4,
+         "odds": -200
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "b82832bc-cf7e-3081-a56a-306e4a7d9de3",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      },
+      {
+       "propId": "caesars-0053f501-20bb-343f-b21b-dff70272820c",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "threes_made",
+       "line": 1,
+       "overPrice": -2000,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": -460
+        },
+        {
+         "line": 3,
+         "odds": -139
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "3b11bdde-bbfd-3f63-accb-a47a15fec905",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      },
+      {
+       "propId": "caesars-a4835a2d-7cc4-328d-8be9-9196a1edca35",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -113,
+       "underPrice": -118,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "2b03acd0-fa45-34a2-a399-f52bf975054c",
+       "underSelectionId": "ae76f9b8-5d1a-3940-8c8d-0b3294774485",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      },
+      {
+       "propId": "caesars-a112d16f-7e44-3be1-bc8a-f317fbfc1634",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "rebounds",
+       "line": 4.5,
+       "overPrice": 111,
+       "underPrice": -148,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "6c26f555-8c7e-3e5c-8d66-34e4ac98930f",
+       "underSelectionId": "b6e7c968-dfa3-354a-bf8a-11c3c704071e",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      },
+      {
+       "propId": "caesars-5de1609e-1a8e-309c-b6aa-dcc6af778eb8",
+       "playerName": "Jamal Murray",
+       "team": "Denver Nuggets",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": -139,
+       "underPrice": 105,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "b9a2d94a-8d3a-3d54-a5ba-1f930a7d3ca2",
+       "underSelectionId": "a4c31ae6-2b55-3530-8ed8-fabd9a8c0ce8",
+       "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+      }
+     ],
+     "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+    },
+    {
+     "key": "novig",
+     "title": "Novig",
+     "lastUpdate": "2026-12-15T04:56:17.179Z",
+     "props": [
+      {
+       "propId": "novig-01a277fa-81b3-7111-9cf0-128f74fe48bc",
+       "marketStructure": "over_under",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "double_double",
+       "line": 0.5,
+       "overPrice": 308,
+       "underPrice": null,
+       "overProbability": 0.245,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:17.179Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26dad-d3bb-70b0-a5b1-91348e08ac29",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277fa-81b3-7111-9cf0-128f74fe48bc%3Foutcome_id%3D01a277fa-81b3-7111-9cf0-129199dd1165",
+       "overSelectionId": "01a277fa-81b3-7111-9cf0-129199dd1165",
+       "underSelectionId": "01a277fa-81b3-7111-9cf0-12a35091f413",
+       "firstSeenAt": "2026-12-15T04:41:03.945Z",
+       "lineSince": "2026-12-15T04:41:03.945Z"
+      },
+      {
+       "propId": "novig-01a277e8-ea9f-7a13-899f-d23dfa88d3fd",
+       "marketStructure": "over_under",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "points",
+       "line": 24.5,
+       "overPrice": -106,
+       "underPrice": -117,
+       "overProbability": 0.515,
+       "underProbability": 0.54,
+       "lastUpdate": "2026-12-15T04:56:17.179Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26dad-d3bb-70b0-a5b1-91348e08ac29",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277e8-ea9f-7a13-899f-d23dfa88d3fd%3Foutcome_id%3D01a277e8-ea9f-7a13-899f-d24f798b4e2c",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277e8-ea9f-7a13-899f-d23dfa88d3fd%3Foutcome_id%3D01a277e8-ea9f-7a13-899f-d25fd55ba4b1",
+       "overSelectionId": "01a277e8-ea9f-7a13-899f-d24f798b4e2c",
+       "underSelectionId": "01a277e8-ea9f-7a13-899f-d25fd55ba4b1",
+       "alternateLines": [
+        {
+         "line": 14.5,
+         "odds": -2930
+        },
+        {
+         "line": 29.5,
+         "odds": -117
+        }
+       ],
+       "firstSeenAt": "2026-12-15T04:23:02.923Z",
+       "lineSince": "2026-12-15T04:23:02.923Z"
+      },
+      {
+       "propId": "novig-01a277fa-81b5-7493-b32b-1729ea27553b",
+       "marketStructure": "over_under",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "rebounds",
+       "line": 5.5,
+       "overPrice": -100,
+       "underPrice": -733,
+       "overProbability": 0.5,
+       "underProbability": 0.88,
+       "lastUpdate": "2026-12-15T04:56:17.179Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26dad-d3bb-70b0-a5b1-91348e08ac29",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277fa-81b5-7493-b32b-1729ea27553b%3Foutcome_id%3D01a277fa-81b5-7493-b32b-1737434aa7e5",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277fa-81b5-7493-b32b-1729ea27553b%3Foutcome_id%3D01a277fa-81b5-7493-b32b-174e6488d755",
+       "overSelectionId": "01a277fa-81b5-7493-b32b-1737434aa7e5",
+       "underSelectionId": "01a277fa-81b5-7493-b32b-174e6488d755",
+       "alternateLines": [
+        {
+         "line": 4.5,
+         "odds": 108
+        },
+        {
+         "line": 7.5,
+         "odds": 218
+        }
+       ],
+       "firstSeenAt": "2026-12-15T04:32:17.209Z",
+       "lineSince": "2026-12-15T04:56:17.824Z"
+      },
+      {
+       "propId": "novig-01a277e8-eaa0-7983-abf1-511142d20a5b",
+       "marketStructure": "over_under",
+       "playerName": "Jamal Murray",
+       "team": "",
+       "category": "threes_made",
+       "line": 2.5,
+       "overPrice": -133,
+       "underPrice": -100,
+       "overProbability": 0.57,
+       "underProbability": 0.5,
+       "lastUpdate": "2026-12-15T04:56:17.179Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26dad-d3bb-70b0-a5b1-91348e08ac29",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277e8-eaa0-7983-abf1-511142d20a5b%3Foutcome_id%3D01a277e8-eaa0-7983-abf1-5123a9070e50",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277e8-eaa0-7983-abf1-511142d20a5b%3Foutcome_id%3D01a277e8-eaa0-7983-abf1-513081c977b0",
+       "overSelectionId": "01a277e8-eaa0-7983-abf1-5123a9070e50",
+       "underSelectionId": "01a277e8-eaa0-7983-abf1-513081c977b0",
+       "alternateLines": [
+        {
+         "line": 3.5,
+         "odds": 156
+        },
+        {
+         "line": 4.5,
+         "odds": 317
+        }
+       ],
+       "firstSeenAt": "2026-12-15T04:26:16.928Z",
+       "lineSince": "2026-12-15T04:52:09.227Z"
+      }
+     ],
+     "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26dad-d3bb-70b0-a5b1-91348e08ac29"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "sport": "nba",
+  "timestamp": "2026-12-15T04:56:47.542Z",
+  "propsReturned": 63,
+  "gamesReturned": 2,
+  "requestedBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "caesars",
+   "betmgm",
+   "kalshi",
+   "novig",
+   "hardrock"
+  ],
+  "availableBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "caesars",
+   "betmgm",
+   "kalshi",
+   "novig",
+   "hardrock"
+  ],
+  "booksReturned": [
+   "betmgm",
+   "caesars",
+   "draftkings",
+   "fanduel",
+   "kalshi",
+   "novig"
+  ],
+  "books": {
+   "pinnacle": {
+    "lastUpdate": "2026-12-15T04:56:37.450Z",
+    "ageSeconds": 10,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "fanduel": {
+    "lastUpdate": "2026-12-15T04:56:41.164Z",
+    "ageSeconds": 6,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "draftkings": {
+    "lastUpdate": "2026-12-15T04:56:43.526Z",
+    "ageSeconds": 4,
+    "status": "ok",
+    "pullLagSeconds": {
+     "live": 5,
+     "pregame": 180
+    }
+   },
+   "caesars": {
+    "lastUpdate": "2026-12-15T04:56:46.839Z",
+    "ageSeconds": 1,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "betmgm": {
+    "lastUpdate": "2026-12-15T04:56:47.130Z",
+    "ageSeconds": 0,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "kalshi": {
+    "lastUpdate": "2026-12-15T04:56:45.341Z",
+    "ageSeconds": 2,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "novig": {
+    "lastUpdate": "2026-12-15T04:56:46.883Z",
+    "ageSeconds": 1,
+    "status": "ok",
+    "pullLagSeconds": {
+     "live": 3,
+     "soon": 6,
+     "pregame": 90
+    }
+   },
+   "hardrock": {
+    "lastUpdate": null,
+    "ageSeconds": null,
+    "status": "no-data",
+    "pullLagSeconds": null
+   }
+  }
+ }
+}

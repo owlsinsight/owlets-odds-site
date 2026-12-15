@@ -1,0 +1,16 @@
+{
+  "name": "owlets-odds-site",
+  "version": "1.0.0",
+  "description": "A website starter for an Owlets server: an odds board and a player props board, fed by Owls Insight data.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --permission --allow-fs-read=. server.js",
+    "demo": "node demo.js",
+    "test": "node --test"
+  }
+}

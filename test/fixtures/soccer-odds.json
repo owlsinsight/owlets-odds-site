@@ -1,0 +1,1197 @@
+{
+ "success": true,
+ "data": {
+  "pinnacle": [
+   {
+    "id": "1641783674",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:57:03.997Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:03.997Z",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": -403
+         },
+         {
+          "name": "Hull City",
+          "price": 897
+         },
+         {
+          "name": "Draw",
+          "price": 617
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:57:03.997Z",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": 115,
+          "point": -2
+         },
+         {
+          "name": "Hull City",
+          "price": -129,
+          "point": 2
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:57:03.997Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": 106,
+          "point": 3.5
+         },
+         {
+          "name": "Under",
+          "price": -122,
+          "point": 3.5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/soccer/england---premier-league/city-vs-city/1641783674/"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "England - Premier League",
+    "country_code": "GB",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   },
+   {
+    "id": "1641985816",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2027-01-20T20:00:00Z",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:57:03.999Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:03.999Z",
+        "outcomes": [
+         {
+          "name": "Sporting CP",
+          "price": 391
+         },
+         {
+          "name": "Barcelona",
+          "price": -189
+         },
+         {
+          "name": "Draw",
+          "price": 381
+         }
+        ],
+        "limits": [
+         {
+          "amount": 1000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:57:03.999Z",
+        "outcomes": [
+         {
+          "name": "Sporting CP",
+          "price": 101,
+          "point": 1
+         },
+         {
+          "name": "Barcelona",
+          "price": -122,
+          "point": -1
+         }
+        ],
+        "limits": [
+         {
+          "amount": 1000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:57:03.999Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -127,
+          "point": 3.5
+         },
+         {
+          "name": "Under",
+          "price": 103,
+          "point": 3.5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 500,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/soccer/uefa---champions-league/barcelona-vs-cp/1641985816/"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "UEFA - Champions League",
+    "eventId": "soccer:Barcelona@Sporting CP-20270120",
+    "home_team_id": "soccer-sporting-cp",
+    "away_team_id": "soccer-barcelona"
+   },
+   {
+    "id": "1641690713",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-18T17:30:00Z",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:57:04.001Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:04.001Z",
+        "outcomes": [
+         {
+          "name": "Frosinone",
+          "price": 204
+         },
+         {
+          "name": "Lazio",
+          "price": 124
+         },
+         {
+          "name": "Draw",
+          "price": 290
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:57:04.001Z",
+        "outcomes": [
+         {
+          "name": "Frosinone",
+          "price": -107,
+          "point": 0.25
+         },
+         {
+          "name": "Lazio",
+          "price": -103,
+          "point": -0.25
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:57:04.001Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -108,
+          "point": 3.5
+         },
+         {
+          "name": "Under",
+          "price": -104,
+          "point": 3.5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/soccer/italy---serie-a/lazio-vs-frosinone/1641690713/"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "Italy - Serie A",
+    "country_code": "IT",
+    "eventId": "soccer:Lazio@Frosinone-20261218",
+    "away_team_id": "soccer-lazio"
+   }
+  ],
+  "fanduel": [
+   {
+    "id": "36405511",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-19T15:00:00.000Z",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:57:00.638Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:00.638Z",
+        "outcomes": [
+         {
+          "name": "Man City",
+          "price": -475,
+          "marketId": "734.201318527",
+          "selectionId": 47999,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201318527&selectionId=47999"
+         },
+         {
+          "name": "Draw",
+          "price": 550,
+          "marketId": "734.201318527",
+          "selectionId": 58805,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201318527&selectionId=58805"
+         },
+         {
+          "name": "Hull",
+          "price": 850,
+          "marketId": "734.201318527",
+          "selectionId": 70385,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201318527&selectionId=70385"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/soccer/soccer/hull-city-@-manchester-city-36405511"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "English Premier League",
+    "country_code": "GB",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   },
+   {
+    "id": "36409441",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-18T17:30:00.000Z",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:57:00.639Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:00.639Z",
+        "outcomes": [
+         {
+          "name": "Frosinone",
+          "price": 185,
+          "marketId": "734.201466244",
+          "selectionId": 924268,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201466244&selectionId=924268"
+         },
+         {
+          "name": "Draw",
+          "price": 290,
+          "marketId": "734.201466244",
+          "selectionId": 58805,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201466244&selectionId=58805"
+         },
+         {
+          "name": "Lazio",
+          "price": 115,
+          "marketId": "734.201466244",
+          "selectionId": 56966,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201466244&selectionId=56966"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/soccer/soccer/lazio-@-frosinone-36409441"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "Italian Serie A",
+    "country_code": "IT",
+    "eventId": "soccer:Lazio@Frosinone-20261218",
+    "away_team_id": "soccer-lazio"
+   },
+   {
+    "id": "36421586",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2027-01-20T20:00:00.000Z",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:57:00.640Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:57:00.640Z",
+        "outcomes": [
+         {
+          "name": "Sporting Lisbon",
+          "price": 400,
+          "marketId": "734.201992634",
+          "selectionId": 52495073,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201992634&selectionId=52495073"
+         },
+         {
+          "name": "Draw",
+          "price": 390,
+          "marketId": "734.201992634",
+          "selectionId": 58805,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201992634&selectionId=58805"
+         },
+         {
+          "name": "Barcelona",
+          "price": -200,
+          "marketId": "734.201992634",
+          "selectionId": 52480964,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.201992634&selectionId=52480964"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/soccer/soccer/barcelona-@-sporting-cp-36421586"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "UEFA Champions League",
+    "eventId": "soccer:Barcelona@Sporting CP-20270120",
+    "home_team_id": "soccer-sporting-cp",
+    "away_team_id": "soccer-barcelona"
+   }
+  ],
+  "draftkings": [
+   {
+    "id": "35156255",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-19T15:00:00.0000000Z",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:56:40.643Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.643Z",
+        "outcomes": [
+         {
+          "name": "Hull City",
+          "price": 900,
+          "marketId": "1_87590217",
+          "selectionId": "0ML87590217_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156255?outcomes=0ML87590217_3"
+         },
+         {
+          "name": "Manchester City",
+          "price": -425,
+          "marketId": "1_87590217",
+          "selectionId": "0ML87590217_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156255?outcomes=0ML87590217_1"
+         },
+         {
+          "name": "Draw",
+          "price": 600,
+          "marketId": "1_87590217",
+          "selectionId": "0ML87590217_2",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156255?outcomes=0ML87590217_2"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35156255"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "England - Premier League",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   },
+   {
+    "id": "35156409",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-18T17:30:00.0000000Z",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:56:40.644Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.644Z",
+        "outcomes": [
+         {
+          "name": "Lazio",
+          "price": 115,
+          "marketId": "1_87590701",
+          "selectionId": "0ML87590701_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156409?outcomes=0ML87590701_3"
+         },
+         {
+          "name": "Frosinone",
+          "price": 180,
+          "marketId": "1_87590701",
+          "selectionId": "0ML87590701_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156409?outcomes=0ML87590701_1"
+         },
+         {
+          "name": "Draw",
+          "price": 270,
+          "marketId": "1_87590701",
+          "selectionId": "0ML87590701_2",
+          "deepLink": "https://sportsbook.draftkings.com/event/35156409?outcomes=0ML87590701_2"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35156409"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "Italy - Serie A",
+    "eventId": "soccer:Lazio@Frosinone-20261218",
+    "away_team_id": "soccer-lazio"
+   },
+   {
+    "id": "35173654",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2027-01-20T20:00:00.0000000Z",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:56:40.644Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.644Z",
+        "outcomes": [
+         {
+          "name": "Barcelona",
+          "price": -185,
+          "marketId": "1_87633434",
+          "selectionId": "0ML87633434_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35173654?outcomes=0ML87633434_3"
+         },
+         {
+          "name": "Sporting CP",
+          "price": 380,
+          "marketId": "1_87633434",
+          "selectionId": "0ML87633434_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35173654?outcomes=0ML87633434_1"
+         },
+         {
+          "name": "Draw",
+          "price": 380,
+          "marketId": "1_87633434",
+          "selectionId": "0ML87633434_2",
+          "deepLink": "https://sportsbook.draftkings.com/event/35173654?outcomes=0ML87633434_2"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35173654"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "UEFA - Champions League",
+    "eventId": "soccer:Barcelona@Sporting CP-20270120",
+    "home_team_id": "soccer-sporting-cp",
+    "away_team_id": "soccer-barcelona"
+   }
+  ],
+  "novig": [
+   {
+    "id": "01a27567-1eae-7931-aab1-8c066730c36d",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "sport": "soccer",
+    "commence_time": "2026-12-19T15:00:00+00:00",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "novig",
+      "title": "Novig",
+      "last_update": "2026-12-15T04:55:42.815Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:55:42.815Z",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": -365,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -335,
+             "size": 72384
+            },
+            {
+             "price": -335,
+             "size": 1000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-5964431b6e47%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-59793b05cf9b"
+         },
+         {
+          "name": "Hull City",
+          "price": 953,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 1011,
+             "size": 1300
+            },
+            {
+             "price": 1011,
+             "size": 110
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-59cb1c897207%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-59d5147e35e1"
+         },
+         {
+          "name": "Draw",
+          "price": 614,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 700,
+             "size": 1300
+            },
+            {
+             "price": 700,
+             "size": 1000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-59902696dc42%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-59af8ac2a799"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:55:42.815Z",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": -133,
+          "point": -1.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -125,
+             "size": 36189
+            },
+            {
+             "price": -125,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-5ed313d140ce%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-5ee23297ad3e"
+         },
+         {
+          "name": "Hull City",
+          "price": 125,
+          "point": 1.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 133,
+             "size": 200
+            },
+            {
+             "price": 133,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-5ed313d140ce%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-5effe0dc230e"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:55:42.815Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": 113,
+          "point": 3.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 120,
+             "size": 36187
+            },
+            {
+             "price": 120,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-5934b539ab95%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-594c581c6142"
+         },
+         {
+          "name": "Under",
+          "price": -120,
+          "point": 3.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -113,
+             "size": 5000
+            },
+            {
+             "price": -113,
+             "size": 200
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27567-1ef6-7ab2-9dae-5934b539ab95%3Foutcome_id%3D01a27567-1ef6-7ab2-9dae-5950fcd315ab"
+         }
+        ]
+       }
+      ],
+      "exchange": true
+     }
+    ],
+    "status": "scheduled",
+    "league": "England - Premier League",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   }
+  ],
+  "caesars": [
+   {
+    "id": "ea2aae89-7d50-46fd-b185-087c565eb8ac",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:15.403Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:15.403Z",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": -460,
+          "selectionId": "66838b5c-59c8-37ee-9636-8e793913d09e",
+          "marketId": "1ec57b70-dfee-3ebb-ae2f-8f4ff66b1592"
+         },
+         {
+          "name": "Draw",
+          "price": 550,
+          "selectionId": "c6e6dc72-3a67-31e0-be72-0dd1f3a17a15",
+          "marketId": "1ec57b70-dfee-3ebb-ae2f-8f4ff66b1592"
+         },
+         {
+          "name": "Hull City",
+          "price": 950,
+          "selectionId": "1ed2b5f0-3ecb-3863-abdc-3037dd200864",
+          "marketId": "1ec57b70-dfee-3ebb-ae2f-8f4ff66b1592"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/football/ea2aae89-7d50-46fd-b185-087c565eb8ac/man-city-vs-hull-city"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "England Premier League",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   },
+   {
+    "id": "c73191e7-79e4-461d-9e77-6778340c514b",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2026-12-18T17:30:00Z",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:15.403Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:15.403Z",
+        "outcomes": [
+         {
+          "name": "Frosinone",
+          "price": 185,
+          "selectionId": "48341133-9519-30ac-be8e-ffdc0f281bb8",
+          "marketId": "5e736bca-62e2-34dd-9afe-3418a0a02b9e"
+         },
+         {
+          "name": "Draw",
+          "price": 285,
+          "selectionId": "8a39c692-65be-36df-ae4e-03efdef8bb4d",
+          "marketId": "5e736bca-62e2-34dd-9afe-3418a0a02b9e"
+         },
+         {
+          "name": "Lazio",
+          "price": 117,
+          "selectionId": "0fa2b7cb-56b6-334f-a35c-325cba91d2d0",
+          "marketId": "5e736bca-62e2-34dd-9afe-3418a0a02b9e"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/football/c73191e7-79e4-461d-9e77-6778340c514b/frosinone-vs-lazio"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "Italian Serie A",
+    "eventId": "soccer:Lazio@Frosinone-20261218",
+    "away_team_id": "soccer-lazio"
+   },
+   {
+    "id": "abbdadbc-2907-4fb1-a840-ed4f364af450",
+    "sport_key": "soccer",
+    "sport_title": "Soccer",
+    "commence_time": "2027-01-20T20:00:00Z",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:15.403Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:15.403Z",
+        "outcomes": [
+         {
+          "name": "Sporting CP",
+          "price": 380,
+          "selectionId": "dd1fb7fb-9fb2-38b3-8429-459d23c9336e",
+          "marketId": "22621fa1-62ba-375c-91ea-bc727691279f"
+         },
+         {
+          "name": "Draw",
+          "price": 340,
+          "selectionId": "d7ffe0dc-f293-3fd7-9a7a-3978c923b1d8",
+          "marketId": "22621fa1-62ba-375c-91ea-bc727691279f"
+         },
+         {
+          "name": "Barcelona",
+          "price": -180,
+          "selectionId": "dee60c9e-2cfc-3193-9f74-d2a5d624b5db",
+          "marketId": "22621fa1-62ba-375c-91ea-bc727691279f"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/football/abbdadbc-2907-4fb1-a840-ed4f364af450/sporting-lisbon-vs-barcelona"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "UEFA Champions League",
+    "eventId": "soccer:Barcelona@Sporting CP-20270120",
+    "home_team_id": "soccer-sporting-cp",
+    "away_team_id": "soccer-barcelona"
+   }
+  ],
+  "hardrock": [
+   {
+    "id": "8920059007341822356",
+    "sport_key": "soccer",
+    "sport_title": "SOCCER",
+    "commence_time": "2026-12-18T17:30:00.000Z",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "bookmakers": [
+     {
+      "key": "hardrock",
+      "title": "Hard Rock",
+      "last_update": "2026-12-15T04:56:20.965Z",
+      "markets": [
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "Lazio",
+          "price": -240,
+          "point": 0.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F7238616135554433412&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-7238616135554433412"
+         },
+         {
+          "name": "Frosinone",
+          "price": 180,
+          "point": -0.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F3496124845209551236&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-3496124845209551236"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": 2000,
+          "point": 7.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F5652786116766597507&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-5652786116766597507"
+         }
+        ]
+       },
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "Lazio",
+          "price": 120,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F5086823501485179278&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-5086823501485179278"
+         },
+         {
+          "name": "Frosinone",
+          "price": 180,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F3053448269727400334&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-3053448269727400334"
+         },
+         {
+          "name": "Draw",
+          "price": 300,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F2301347131956527502&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-2301347131956527502"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://app.hardrock.bet/competition/soccer/8920059007341822356"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "Italy - Serie A",
+    "eventId": "soccer:Lazio@Frosinone-20261218",
+    "away_team_id": "soccer-lazio"
+   },
+   {
+    "id": "2347114886957498775",
+    "sport_key": "soccer",
+    "sport_title": "SOCCER",
+    "commence_time": "2026-12-19T15:00:00.000Z",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "bookmakers": [
+     {
+      "key": "hardrock",
+      "title": "Hard Rock",
+      "last_update": "2026-12-15T04:56:20.971Z",
+      "markets": [
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": 2250,
+          "point": 7.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F1763716934112772494&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-1763716934112772494"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "Manchester City",
+          "price": -175,
+          "point": -1.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F2366931003343241615&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-2366931003343241615"
+         },
+         {
+          "name": "Hull City",
+          "price": 125,
+          "point": 1.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F5392224053029372303&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-5392224053029372303"
+         }
+        ]
+       },
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "Hull City",
+          "price": 1100,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F8270727902360895875&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-8270727902360895875"
+         },
+         {
+          "name": "Manchester City",
+          "price": -475,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F5054031868511519107&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-5054031868511519107"
+         },
+         {
+          "name": "Draw",
+          "price": 600,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F5776859608704483715&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-5776859608704483715"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://app.hardrock.bet/competition/soccer/2347114886957498775"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "England - Premier League",
+    "eventId": "soccer:Hull City@Manchester City-20261219",
+    "home_team_id": "soccer-man-city",
+    "away_team_id": "soccer-hull"
+   },
+   {
+    "id": "8806676572458320268",
+    "sport_key": "soccer",
+    "sport_title": "SOCCER",
+    "commence_time": "2027-01-20T20:00:00.000Z",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "bookmakers": [
+     {
+      "key": "hardrock",
+      "title": "Hard Rock",
+      "last_update": "2026-12-15T04:56:20.996Z",
+      "markets": [
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "Barcelona",
+          "price": 275,
+          "point": -2.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F904759182515896711&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-904759182515896711"
+         },
+         {
+          "name": "Sporting CP",
+          "price": -500,
+          "point": 2.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F4964754246590398855&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-4964754246590398855"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Under",
+          "price": 550,
+          "point": 1.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F7003583056021946764&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-7003583056021946764"
+         },
+         {
+          "name": "Over",
+          "price": -1000,
+          "point": 1.5,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F8233065754294092172&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-8233065754294092172"
+         }
+        ]
+       },
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "Draw",
+          "price": 375,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F1870688943610134921&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-1870688943610134921"
+         },
+         {
+          "name": "Sporting CP",
+          "price": 400,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F8009095235716120969&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-8009095235716120969"
+         },
+         {
+          "name": "Barcelona",
+          "price": -180,
+          "deepLink": "https://share.hardrock.bet/Pt0T/landing?deep_link_value=hardrock%3A%2F%2Fbetslip%2F8132944225468809609&af_web_dp=https%3A%2F%2Fapp.hardrock.bet%2F%3Fdeeplink%3Dbetslip-8132944225468809609"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://app.hardrock.bet/competition/soccer/8806676572458320268"
+     }
+    ],
+    "sport": "soccer",
+    "status": "scheduled",
+    "league": "UEFA - Champions League",
+    "eventId": "soccer:Barcelona@Sporting CP-20270120",
+    "home_team_id": "soccer-sporting-cp",
+    "away_team_id": "soccer-barcelona"
+   }
+  ]
+ },
+ "meta": {
+  "sport": "soccer",
+  "sport_key": "soccer",
+  "market": "all",
+  "alternates": false,
+  "timestamp": "2026-12-15T04:57:07.191Z",
+  "requestedBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "betmgm",
+   "bet365",
+   "caesars",
+   "kalshi",
+   "polymarket",
+   "novig",
+   "1xbet",
+   "betonline",
+   "circa",
+   "south_point",
+   "westgate",
+   "wynn",
+   "stations",
+   "hardrock",
+   "betr",
+   "bovada"
+  ],
+  "availableBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "betmgm",
+   "caesars",
+   "novig",
+   "1xbet",
+   "south_point",
+   "westgate",
+   "wynn",
+   "stations",
+   "hardrock",
+   "betr",
+   "bovada"
+  ],
+  "exchangeBooks": [
+   "novig"
+  ],
+  "excludeExchanges": false,
+  "booksReturned": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "novig",
+   "caesars",
+   "hardrock"
+  ],
+  "freshness": {
+   "ageSeconds": 3,
+   "stale": false
+  },
+  "last_odds_change": "2026-12-15T04:57:07.289Z"
+ }
+}

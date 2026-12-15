@@ -1,0 +1,1889 @@
+{
+ "success": true,
+ "data": {
+  "pinnacle": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:56:04.018Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": 103
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -116
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": -107,
+          "point": 1.5
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -105,
+          "point": -1.5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -105,
+          "point": 232
+         },
+         {
+          "name": "Under",
+          "price": -109,
+          "point": 232
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/basketball/nba/nuggets-vs-blazers/1641916018/"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:56:04.018Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -130
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": -102
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2500,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -115,
+          "point": -1.5
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": -115,
+          "point": 1.5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3350,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:04.018Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -114,
+          "point": 214
+         },
+         {
+          "name": "Under",
+          "price": -117,
+          "point": 214
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/basketball/nba/pelicans-vs-lakers/1642212905/"
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "pinnacle",
+      "title": "Pinnacle",
+      "last_update": "2026-12-15T04:56:04.019Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:04.019Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 172
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -198
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:04.019Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": -105,
+          "point": 5
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -107,
+          "point": -5
+         }
+        ],
+        "limits": [
+         {
+          "amount": 3000,
+          "type": "maxRiskStake"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:04.019Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -105,
+          "point": 226
+         },
+         {
+          "name": "Under",
+          "price": -109,
+          "point": 226
+         }
+        ],
+        "limits": [
+         {
+          "amount": 2000,
+          "type": "maxRiskStake"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://www.pinnacle.com/en/basketball/nba/spurs-vs-cavaliers/1641919736/"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ],
+  "fanduel": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:56:18.267Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -120,
+          "marketId": "734.202472628",
+          "selectionId": 237492,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472628&selectionId=237492"
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": 102,
+          "marketId": "734.202472628",
+          "selectionId": 237480,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472628&selectionId=237480"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -110,
+          "point": -1.5,
+          "marketId": "734.202472627",
+          "selectionId": 237492,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472627&selectionId=237492"
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": -110,
+          "point": 1.5,
+          "marketId": "734.202472627",
+          "selectionId": 237480,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472627&selectionId=237480"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -110,
+          "point": 230.5,
+          "marketId": "734.202694256",
+          "selectionId": 7017823,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202694256&selectionId=7017823"
+         },
+         {
+          "name": "Under",
+          "price": -110,
+          "point": 230.5,
+          "marketId": "734.202694256",
+          "selectionId": 7017824,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202694256&selectionId=7017824"
+         }
+        ]
+       },
+       {
+        "key": "to_score_10_points",
+        "outcomes": [
+         {
+          "name": "Christian Braun",
+          "price": -225,
+          "point": 0,
+          "marketId": "734.202699169",
+          "selectionId": 42683087,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202699169&selectionId=42683087"
+         },
+         {
+          "name": "Cam Johnson",
+          "price": -188,
+          "point": 0,
+          "marketId": "734.202699169",
+          "selectionId": 44674939,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202699169&selectionId=44674939"
+         },
+         {
+          "name": "DeMar DeRozan",
+          "price": -130,
+          "point": 0,
+          "marketId": "734.202699169",
+          "selectionId": 3910850,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202699169&selectionId=3910850"
+         },
+         {
+          "name": "Aaron Gordon",
+          "price": -115,
+          "point": 0,
+          "marketId": "734.202699169",
+          "selectionId": 8659734,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202699169&selectionId=8659734"
+         }
+        ],
+        "last_update": "2026-12-15T04:56:18.266Z"
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:56:20.544Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:20.544Z",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": 180,
+          "marketId": "734.202418767",
+          "selectionId": 7379341,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202418767&selectionId=7379341"
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -235,
+          "marketId": "734.202418767",
+          "selectionId": 5368712,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202418767&selectionId=5368712"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:20.544Z",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": -112,
+          "point": 3.5,
+          "marketId": "734.202418769",
+          "selectionId": 7379341,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202418769&selectionId=7379341"
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -118,
+          "point": -3.5,
+          "marketId": "734.202418769",
+          "selectionId": 5368712,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202418769&selectionId=5368712"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:20.544Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -114,
+          "point": 216.5,
+          "marketId": "734.202570959",
+          "selectionId": 7017823,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202570959&selectionId=7017823"
+         },
+         {
+          "name": "Under",
+          "price": -114,
+          "point": 216.5,
+          "marketId": "734.202570959",
+          "selectionId": 7017824,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202570959&selectionId=7017824"
+         }
+        ]
+       },
+       {
+        "key": "to_score_10_points",
+        "outcomes": [
+         {
+          "name": "Walker Kessler",
+          "price": -440,
+          "point": 0,
+          "marketId": "734.202592027",
+          "selectionId": 43122149,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202592027&selectionId=43122149"
+         },
+         {
+          "name": "Collin Sexton",
+          "price": -160,
+          "point": 0,
+          "marketId": "734.202592027",
+          "selectionId": 18970810,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202592027&selectionId=18970810"
+         },
+         {
+          "name": "Saddiq Bey",
+          "price": 750,
+          "point": 0,
+          "marketId": "734.202592027",
+          "selectionId": 36740041,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202592027&selectionId=36740041"
+         }
+        ],
+        "last_update": "2026-12-15T04:56:20.544Z"
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-los-angeles-lakers-36432466"
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "fanduel",
+      "title": "FanDuel",
+      "last_update": "2026-12-15T04:56:18.266Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "San Antonio Spurs",
+          "price": -198,
+          "marketId": "734.202472626",
+          "selectionId": 237471,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472626&selectionId=237471"
+         },
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 166,
+          "marketId": "734.202472626",
+          "selectionId": 60424,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472626&selectionId=60424"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "San Antonio Spurs",
+          "price": -112,
+          "point": -4.5,
+          "marketId": "734.202472625",
+          "selectionId": 237471,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472625&selectionId=237471"
+         },
+         {
+          "name": "Cleveland Cavaliers",
+          "price": -108,
+          "point": 4.5,
+          "marketId": "734.202472625",
+          "selectionId": 60424,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202472625&selectionId=60424"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:18.266Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -110,
+          "point": 226.5,
+          "marketId": "734.202693871",
+          "selectionId": 7017823,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202693871&selectionId=7017823"
+         },
+         {
+          "name": "Under",
+          "price": -110,
+          "point": 226.5,
+          "marketId": "734.202693871",
+          "selectionId": 7017824,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202693871&selectionId=7017824"
+         }
+        ]
+       },
+       {
+        "key": "to_score_10_points",
+        "outcomes": [
+         {
+          "name": "Dylan Harper",
+          "price": -2500,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 76042495,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=76042495"
+         },
+         {
+          "name": "Stephon Castle",
+          "price": -1450,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 64155911,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=64155911"
+         },
+         {
+          "name": "James Harden",
+          "price": -1000,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 3910853,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=3910853"
+         },
+         {
+          "name": "Evan Mobley",
+          "price": -670,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 36981588,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=36981588"
+         },
+         {
+          "name": "Devin Vassell",
+          "price": -205,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 28305700,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=28305700"
+         },
+         {
+          "name": "Jarrett Allen",
+          "price": -162,
+          "point": 0,
+          "marketId": "734.202695565",
+          "selectionId": 17008025,
+          "deepLink": "https://nj.sportsbook.fanduel.com/addToBetslip?marketId=734.202695565&selectionId=17008025"
+         }
+        ],
+        "last_update": "2026-12-15T04:56:18.266Z"
+       }
+      ],
+      "event_link": "https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ],
+  "draftkings": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:55:42.818Z",
+      "markets": [
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:55:42.818Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -112,
+          "point": 231.5,
+          "marketId": "3_87672017",
+          "selectionId": "0OU87672017O23150_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0OU87672017O23150_1"
+         },
+         {
+          "name": "Under",
+          "price": -108,
+          "point": 231.5,
+          "marketId": "3_87672017",
+          "selectionId": "0OU87672017U23150_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0OU87672017U23150_3"
+         }
+        ]
+       },
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:54:34.676Z",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -121,
+          "marketId": "1_87672017",
+          "selectionId": "0ML87672017_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0ML87672017_3"
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": 102,
+          "marketId": "1_87672017",
+          "selectionId": "0ML87672017_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0ML87672017_1"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:54:34.676Z",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -107,
+          "point": -1.5,
+          "marketId": "2_87672017",
+          "selectionId": "0HC87672017N150_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0HC87672017N150_3"
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": -113,
+          "point": 1.5,
+          "marketId": "2_87672017",
+          "selectionId": "0HC87672017P150_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0HC87672017P150_1"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35189367"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:56:40.829Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.828Z",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": 158,
+          "marketId": "1_87681343",
+          "selectionId": "0ML87681343_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0ML87681343_3"
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -207,
+          "marketId": "1_87681343",
+          "selectionId": "0ML87681343_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0ML87681343_1"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:40.828Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -106,
+          "point": 216.5,
+          "marketId": "3_87681343",
+          "selectionId": "0OU87681343O21650_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0OU87681343O21650_1"
+         },
+         {
+          "name": "Under",
+          "price": -122,
+          "point": 216.5,
+          "marketId": "3_87681343",
+          "selectionId": "0OU87681343U21650_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0OU87681343U21650_3"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:40.828Z",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": -127,
+          "point": 3.5,
+          "marketId": "2_87681343",
+          "selectionId": "0HC87681343P350_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0HC87681343P350_3"
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -102,
+          "point": -3.5,
+          "marketId": "2_87681343",
+          "selectionId": "0HC87681343N350_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35183921?outcomes=0HC87681343N350_1"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35183921"
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "draftkings",
+      "title": "DraftKings",
+      "last_update": "2026-12-15T04:55:51.817Z",
+      "markets": [
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:55:51.817Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -114,
+          "point": 225.5,
+          "marketId": "3_87672016",
+          "selectionId": "0OU87672016O22550_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189366?outcomes=0OU87672016O22550_1"
+         },
+         {
+          "name": "Under",
+          "price": -106,
+          "point": 225.5,
+          "marketId": "3_87672016",
+          "selectionId": "0OU87672016U22550_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189366?outcomes=0OU87672016U22550_3"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:55:51.817Z",
+        "outcomes": [
+         {
+          "name": "San Antonio Spurs",
+          "price": -115,
+          "point": -4.5,
+          "marketId": "2_87672016",
+          "selectionId": "0HC87672016N450_3",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189366?outcomes=0HC87672016N450_3"
+         },
+         {
+          "name": "Cleveland Cavaliers",
+          "price": -105,
+          "point": 4.5,
+          "marketId": "2_87672016",
+          "selectionId": "0HC87672016P450_1",
+          "deepLink": "https://sportsbook.draftkings.com/event/35189366?outcomes=0HC87672016P450_1"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.draftkings.com/event/35189366"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ],
+  "novig": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "novig",
+      "title": "Novig",
+      "last_update": "2026-12-15T04:56:40.399Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": 113,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 115,
+             "size": 9915
+            },
+            {
+             "price": 115,
+             "size": 10644
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26dad-d3f6-7373-9a88-6b029182104c%3Foutcome_id%3D01a26dad-d3f6-7373-9a88-6b1513441668"
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -115,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -113,
+             "size": 1000
+            },
+            {
+             "price": -111,
+             "size": 1784941
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26dad-d3f6-7373-9a88-6b029182104c%3Foutcome_id%3D01a26dad-d3f6-7373-9a88-6b23b34a972c"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": -100,
+          "point": 1.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 102,
+             "size": 308554
+            },
+            {
+             "price": 102,
+             "size": 1486
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277b5-b149-7611-99d8-0b8fa7124267%3Foutcome_id%3D01a277b5-b149-7611-99d8-0b921a2e9b25"
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -102,
+          "point": -1.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -100,
+             "size": 1545281
+            },
+            {
+             "price": 104,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277b5-b149-7611-99d8-0b8fa7124267%3Foutcome_id%3D01a277b5-b149-7611-99d8-0ba1c93de95b"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -104,
+          "point": 231.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -100,
+             "size": 305000
+            },
+            {
+             "price": -100,
+             "size": 2500
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277b5-b149-7611-99d8-0a9616a9df45%3Foutcome_id%3D01a277b5-b149-7611-99d8-0aa86ef6acaf"
+         },
+         {
+          "name": "Under",
+          "price": -100,
+          "point": 231.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 104,
+             "size": 104600
+            },
+            {
+             "price": 104,
+             "size": 2500
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a277b5-b149-7611-99d8-0a9616a9df45%3Foutcome_id%3D01a277b5-b149-7611-99d8-0ab45e7e8025"
+         }
+        ]
+       }
+      ],
+      "exchange": true
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "novig",
+      "title": "Novig",
+      "last_update": "2026-12-15T04:56:40.399Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -167,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -135,
+             "size": 6956
+            },
+            {
+             "price": -133,
+             "size": 50000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26847-28bd-7490-825e-73570c28bf49%3Foutcome_id%3D01a26847-28bd-7490-825e-7363f1bba138"
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": 135,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 167,
+             "size": 1400
+            },
+            {
+             "price": 170,
+             "size": 1351
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26847-28bd-7490-825e-73570c28bf49%3Foutcome_id%3D01a26847-28bd-7490-825e-737c036c0127"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -108,
+          "point": -3.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 144,
+             "size": 30000
+            },
+            {
+             "price": 144,
+             "size": 50000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a272e2-6be7-7b93-afa0-4f50912019f4%3Foutcome_id%3D01a272e2-6be7-7b93-afa0-4f6b55e67a43"
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": -144,
+          "point": 3.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 108,
+             "size": 30000
+            },
+            {
+             "price": 108,
+             "size": 50000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a272e2-6be7-7b93-afa0-4f50912019f4%3Foutcome_id%3D01a272e2-6be7-7b93-afa0-4f7853c85745"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -130,
+          "point": 215.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 120,
+             "size": 50000
+            },
+            {
+             "price": 122,
+             "size": 50000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a272ef-728e-7190-9b57-19c677629543%3Foutcome_id%3D01a272ef-728e-7190-9b57-19da0bd32f22"
+         },
+         {
+          "name": "Under",
+          "price": -120,
+          "point": 215.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 130,
+             "size": 50000
+            },
+            {
+             "price": 130,
+             "size": 10000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a272ef-728e-7190-9b57-19c677629543%3Foutcome_id%3D01a272ef-728e-7190-9b57-19e900231cce"
+         }
+        ]
+       }
+      ],
+      "exchange": true
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "novig",
+      "title": "Novig",
+      "last_update": "2026-12-15T04:56:40.399Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 182,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 186,
+             "size": 575139
+            },
+            {
+             "price": 186,
+             "size": 1000000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26cff-b1b1-7cb1-8740-7c049f67bbaf%3Foutcome_id%3D01a26cff-b1b1-7cb1-8740-7c145835c53a"
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -186,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -182,
+             "size": 1000
+            },
+            {
+             "price": -178,
+             "size": 17600
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a26cff-b1b1-7cb1-8740-7c049f67bbaf%3Foutcome_id%3D01a26cff-b1b1-7cb1-8740-7c2e4550c9c7"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 106,
+          "point": 4.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 113,
+             "size": 251641
+            },
+            {
+             "price": 113,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2ee3-7e30-9217-03c19afc0b53%3Foutcome_id%3D01a27764-2ee3-7e30-9217-03d920d5e454"
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -113,
+          "point": -4.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -106,
+             "size": 287217
+            },
+            {
+             "price": -106,
+             "size": 150873
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2ee3-7e30-9217-03c19afc0b53%3Foutcome_id%3D01a27764-2ee3-7e30-9217-03ea395439fc"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:40.399Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": 108,
+          "point": 226.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": 111,
+             "size": 19633
+            },
+            {
+             "price": 111,
+             "size": 5000
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f16-7dc1-98b1-190c97468cba%3Foutcome_id%3D01a27764-2f16-7dc1-98b1-191fcfdd4027"
+         },
+         {
+          "name": "Under",
+          "price": -111,
+          "point": 226.5,
+          "liquidity": {
+           "bids": [
+            {
+             "price": -108,
+             "size": 282049
+            },
+            {
+             "price": -108,
+             "size": 2500
+            }
+           ],
+           "asks": []
+          },
+          "deepLink": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27764-2f16-7dc1-98b1-190c97468cba%3Foutcome_id%3D01a27764-2f16-7dc1-98b1-19241d8b61b7"
+         }
+        ]
+       }
+      ],
+      "exchange": true
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ],
+  "caesars": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:04.910Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": 104,
+          "selectionId": "74a93958-83fc-3b58-8dec-85a25d0a4438",
+          "marketId": "e7806b2e-2d50-39a5-8f41-0fc8099082bf"
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -122,
+          "selectionId": "882d2371-f8bd-3d43-8651-e06a8d939d22",
+          "marketId": "e7806b2e-2d50-39a5-8f41-0fc8099082bf"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Portland Trail Blazers",
+          "price": -108,
+          "point": 1.5,
+          "selectionId": "f9bd3c5b-3ffe-36e7-903b-e536045fadc4",
+          "marketId": "a3ec5ae5-deba-3bb1-9bcc-a5dcf72f9bf6"
+         },
+         {
+          "name": "Denver Nuggets",
+          "price": -110,
+          "point": -1.5,
+          "selectionId": "c751051c-2240-34da-82dd-9b96b67f65df",
+          "marketId": "a3ec5ae5-deba-3bb1-9bcc-a5dcf72f9bf6"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -109,
+          "point": 231.5,
+          "selectionId": "86bb37eb-88fe-38fe-9462-53d9bfa4f070",
+          "marketId": "0acbf552-a43f-3c75-a49c-3f404c72aa85"
+         },
+         {
+          "name": "Under",
+          "price": -110,
+          "point": 231.5,
+          "selectionId": "e662b115-240d-314b-924a-8973d1ce3498",
+          "marketId": "0acbf552-a43f-3c75-a49c-3f404c72aa85"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/basketball/95090e8d-97a3-47ec-9da4-c1ffa10f1b7b/denver-nuggets-at-portland-trail-blazers"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:31.621Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:31.621Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -209,
+          "selectionId": "30b645cf-77e7-3393-88d8-9f1e515b8b4b",
+          "marketId": "13f830c1-9a95-3ef0-863d-15dd5aaad00c"
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": 153,
+          "selectionId": "e4d0178c-02ba-340d-90c2-dd653555f176",
+          "marketId": "13f830c1-9a95-3ef0-863d-15dd5aaad00c"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:25.403Z",
+        "outcomes": [
+         {
+          "name": "Los Angeles Lakers",
+          "price": -109,
+          "point": -3.5,
+          "selectionId": "e667db4a-4415-377c-9d7e-811ee08700a6",
+          "marketId": "110a7aa6-5fef-36ad-8d93-d7cd642ab6eb"
+         },
+         {
+          "name": "New Orleans Pelicans",
+          "price": -122,
+          "point": 3.5,
+          "selectionId": "11899790-1add-367d-8cdd-3b0ba6084223",
+          "marketId": "110a7aa6-5fef-36ad-8d93-d7cd642ab6eb"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:29.916Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -112,
+          "point": 216.5,
+          "selectionId": "011991ba-f842-35d6-bfaf-3298b750c82a",
+          "marketId": "99a2aa1f-c9fc-337d-8a15-6551b09ab11d"
+         },
+         {
+          "name": "Under",
+          "price": -120,
+          "point": 216.5,
+          "selectionId": "38539732-55ab-3a91-93aa-04416cee6534",
+          "marketId": "99a2aa1f-c9fc-337d-8a15-6551b09ab11d"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/basketball/bd80f90d-1566-43bf-b026-3f9f917d24a1/new-orleans-pelicans-at-los-angeles-lakers"
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "caesars",
+      "title": "Caesars",
+      "last_update": "2026-12-15T04:56:04.910Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 166,
+          "selectionId": "196905e5-dc54-30d7-8849-a08baa5fd76a",
+          "marketId": "ba8d1cdb-085d-3ef7-aa42-bba330e824d3"
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -197,
+          "selectionId": "b9404103-f8a1-38c7-8dff-886a11cf1230",
+          "marketId": "ba8d1cdb-085d-3ef7-aa42-bba330e824d3"
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Cleveland Cavaliers",
+          "price": -109,
+          "point": 4.5,
+          "selectionId": "a3b8e875-763b-382b-8f46-11068457a3f1",
+          "marketId": "b1092221-80e7-30b6-978f-d7da444a1036"
+         },
+         {
+          "name": "San Antonio Spurs",
+          "price": -109,
+          "point": -4.5,
+          "selectionId": "9403e2a7-4ec3-37d0-8fae-18cbf2bbcf35",
+          "marketId": "b1092221-80e7-30b6-978f-d7da444a1036"
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "last_update": "2026-12-15T04:56:04.910Z",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -108,
+          "point": 226.5,
+          "selectionId": "f3bf20ff-2a29-32b5-9c21-490e464e5434",
+          "marketId": "d01648c7-56b0-3e6c-b1e7-333a3783bea0"
+         },
+         {
+          "name": "Under",
+          "price": -111,
+          "point": 226.5,
+          "selectionId": "1643cf82-d039-3795-9d3c-3694cf839d6a",
+          "marketId": "d01648c7-56b0-3e6c-b1e7-333a3783bea0"
+         }
+        ]
+       }
+      ],
+      "event_link": "https://sportsbook.caesars.com/basketball/054363ba-f3c1-4006-b665-24b896a69185/san-antonio-spurs-at-cleveland-cavaliers"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ],
+  "betmgm": [
+   {
+    "id": "1641916018",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T04:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+     {
+      "key": "betmgm",
+      "title": "BetMGM",
+      "markets": [
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -120
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": 100
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "Denver Nuggets",
+          "price": -105,
+          "point": -1.5
+         },
+         {
+          "name": "Portland Trail Blazers",
+          "price": -112,
+          "point": 1.5
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -108,
+          "point": 231.5
+         },
+         {
+          "name": "Under",
+          "price": -110,
+          "point": 231.5
+         }
+        ]
+       }
+      ],
+      "last_update": "2026-12-15T04:56:37.612Z",
+      "event_link": "https://www.nj.betmgm.com/en/sports/events/6:52737"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:Denver Nuggets@Portland Trail Blazers-20261216",
+    "home_team_id": "portland-trail-blazers",
+    "away_team_id": "denver-nuggets"
+   },
+   {
+    "id": "1642212905",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-15T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "New Orleans Pelicans",
+    "bookmakers": [
+     {
+      "key": "betmgm",
+      "title": "BetMGM",
+      "markets": [
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": 165
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -220
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "New Orleans Pelicans",
+          "price": -110,
+          "point": 3.5
+         },
+         {
+          "name": "Los Angeles Lakers",
+          "price": -110,
+          "point": -3.5
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -110,
+          "point": 215.5
+         },
+         {
+          "name": "Under",
+          "price": -108,
+          "point": 215.5
+         }
+        ]
+       }
+      ],
+      "last_update": "2026-12-15T04:56:33.627Z",
+      "event_link": "https://www.nj.betmgm.com/en/sports/events/6:52656"
+     }
+    ],
+    "sport": "nba",
+    "status": "live",
+    "league": "NBA",
+    "eventId": "nba:New Orleans Pelicans@Los Angeles Lakers-20261215",
+    "home_team_id": "la-lakers",
+    "away_team_id": "new-orleans-pelicans"
+   },
+   {
+    "id": "1641919736",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-16T01:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+     {
+      "key": "betmgm",
+      "title": "BetMGM",
+      "markets": [
+       {
+        "key": "h2h",
+        "outcomes": [
+         {
+          "name": "San Antonio Spurs",
+          "price": -200
+         },
+         {
+          "name": "Cleveland Cavaliers",
+          "price": 165
+         }
+        ]
+       },
+       {
+        "key": "spreads",
+        "outcomes": [
+         {
+          "name": "San Antonio Spurs",
+          "price": -115,
+          "point": -4.5
+         },
+         {
+          "name": "Cleveland Cavaliers",
+          "price": -105,
+          "point": 4.5
+         }
+        ]
+       },
+       {
+        "key": "totals",
+        "outcomes": [
+         {
+          "name": "Over",
+          "price": -105,
+          "point": 226.5
+         },
+         {
+          "name": "Under",
+          "price": -112,
+          "point": 226.5
+         }
+        ]
+       }
+      ],
+      "last_update": "2026-12-15T04:56:36.001Z",
+      "event_link": "https://www.nj.betmgm.com/en/sports/events/6:52736"
+     }
+    ],
+    "sport": "nba",
+    "status": "scheduled",
+    "league": "NBA",
+    "eventId": "nba:San Antonio Spurs@Cleveland Cavaliers-20261216",
+    "home_team_id": "cleveland-cavaliers",
+    "away_team_id": "san-antonio-spurs"
+   }
+  ]
+ },
+ "meta": {
+  "sport": "nba",
+  "sport_key": "basketball_nba",
+  "market": "all",
+  "alternates": false,
+  "timestamp": "2026-12-15T04:56:41.548Z",
+  "requestedBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "betmgm",
+   "bet365",
+   "caesars",
+   "kalshi",
+   "polymarket",
+   "novig",
+   "1xbet",
+   "betonline",
+   "circa",
+   "south_point",
+   "westgate",
+   "wynn",
+   "stations",
+   "hardrock",
+   "betr",
+   "bovada"
+  ],
+  "availableBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "betmgm",
+   "caesars",
+   "novig",
+   "1xbet",
+   "south_point",
+   "westgate",
+   "wynn",
+   "stations",
+   "hardrock",
+   "betr",
+   "bovada"
+  ],
+  "exchangeBooks": [
+   "novig"
+  ],
+  "excludeExchanges": false,
+  "booksReturned": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "novig",
+   "caesars",
+   "betmgm",
+   "hardrock",
+   "betr",
+   "bovada",
+   "circa",
+   "westgate",
+   "stations",
+   "south_point",
+   "wynn"
+  ],
+  "freshness": {
+   "ageSeconds": 3,
+   "stale": false
+  },
+  "last_odds_change": "2026-12-15T04:56:41.642Z"
+ }
+}

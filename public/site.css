@@ -1,0 +1,732 @@
+/* The whole look of the site. To restyle it, start with the variables in :root below
+   (and the same names in dark.css for the dark theme). */
+
+@font-face {
+  font-family: Figtree;
+  src: url(fonts/figtree-latin.woff2) format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Mono';
+  src: url(fonts/dmmono-400-latin.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Mono';
+  src: url(fonts/dmmono-500-latin.woff2) format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #fbfaf7; /* the page */
+  --band: #f1efe9; /* day rows and table heads */
+  --ink: #17191c; /* text */
+  --muted: #595e65; /* labels, book names, times */
+  --line: #dfdcd4; /* hairlines between rows */
+  --rule: #17191c; /* the heavy rule on top of a table */
+  --accent: #0b6e4f; /* the one colour: best prices, the current tab, focus (ACCENT replaces it) */
+  --accent-tint: #e0eee6; /* the quiet background of a best price */
+  --notice-bg: #fdf2cf; /* "prices are not updating" */
+  --notice-line: #d6b53a;
+  --notice-ink: #3b2e00;
+  --text: Figtree, ui-sans-serif, system-ui, sans-serif; /* words */
+  --mono: 'DM Mono', ui-monospace, Menlo, Consolas, monospace; /* numbers */
+  --page: 75rem; /* widest the content gets */
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.45 var(--text);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+a {
+  color: inherit;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+abbr {
+  text-decoration: none;
+}
+.game-head time,
+.status time,
+.pt,
+.px,
+.prices td,
+.prices tbody .line {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -4rem;
+  z-index: 10;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: var(--bg);
+}
+.skip:focus {
+  top: 8px;
+  color: var(--bg);
+}
+.wrap {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 0 14px;
+}
+
+/* Top of the page: the site's name and the sports. */
+.top {
+  border-bottom: 1px solid var(--line);
+}
+.top .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 28px;
+}
+.name {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.top nav {
+  min-width: 0;
+  margin-left: -10px;
+}
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 10px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: inset 0 -2px 0 transparent;
+}
+nav a:hover {
+  color: var(--ink);
+}
+nav a[aria-current] {
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+/* Page title, the odds / player props switch, the line under it. */
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 24px;
+  margin-top: 22px;
+}
+.head nav {
+  display: flex;
+  margin-left: -10px;
+}
+.head nav a {
+  min-height: 44px;
+}
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+h2 {
+  margin: 30px 0 8px;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  font-weight: 700;
+  scroll-margin-top: 16px;
+}
+h3 {
+  margin: 22px 0 6px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+p {
+  margin: 0 0 12px;
+}
+.head + p {
+  margin-top: 8px;
+}
+.crumb {
+  margin: 18px 0 -14px;
+  font-size: 0.875rem;
+}
+.crumb a,
+.intro a,
+.status a,
+.note a,
+.empty a,
+.notice a {
+  display: inline-block;
+  padding: 12px 0;
+  margin: -12px 0;
+}
+.intro,
+.status,
+.note {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.intro {
+  margin: 4px 0 14px;
+  max-width: 44rem;
+}
+.status {
+  display: flex;
+  gap: 16px;
+  margin: 0 0 6px;
+}
+.status time {
+  font-size: 0.8125rem;
+}
+.js #reload {
+  display: none; /* the script refreshes the page by itself */
+}
+.note {
+  margin: 10px 0;
+  max-width: 44rem;
+}
+.empty {
+  margin: 18px 0;
+  padding: 18px 0;
+  border-top: 2px solid var(--rule);
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+}
+.notice {
+  margin: 12px 0 14px;
+  padding: 12px 14px;
+  max-width: 44rem;
+  background: var(--notice-bg);
+  border: 1px solid var(--notice-line);
+  color: var(--notice-ink);
+  font-size: 0.9375rem;
+}
+.notice a:hover {
+  color: inherit;
+}
+[hidden] {
+  display: none !important;
+}
+.live {
+  margin-left: 8px;
+  color: var(--accent);
+  font: 700 0.75rem var(--text);
+  letter-spacing: 0.02em;
+}
+.league {
+  margin-left: 8px;
+}
+
+/* One price with the book that has it: the cells of the odds board and the "Best" column. */
+.offer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'pt px' 'bk bk';
+  align-content: center;
+  column-gap: 8px;
+  min-height: 44px;
+  text-align: right;
+  text-decoration: none;
+  color: inherit;
+}
+.offer .pt {
+  grid-area: pt;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  align-self: baseline;
+}
+.offer .px {
+  grid-area: px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.offer .bk {
+  grid-area: bk;
+  overflow: hidden;
+  color: var(--muted);
+  font-family: var(--text);
+  font-size: 0.75rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+a.offer .bk {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.18em;
+}
+a.offer:hover .px,
+a.offer:hover .bk {
+  color: var(--accent);
+}
+.offer.none {
+  align-content: start;
+  padding-top: 4px;
+  color: var(--muted);
+}
+
+/* The odds board. On a phone each game is a block: the team on its own line, its three prices under it. */
+.board {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.board th {
+  font-weight: 600;
+}
+.board thead th {
+  padding: 8px 0 6px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+.board thead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg);
+  box-shadow: 0 2px 0 var(--rule);
+}
+.board .day th {
+  padding: 22px 0 6px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.board .game {
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 44px;
+}
+.board .day + .game {
+  border-top-color: var(--rule);
+}
+.game-head th {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+.more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: auto;
+  padding-left: 16px;
+  font-family: var(--text);
+}
+.board th[scope='row'] {
+  font-size: 0.9375rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.board td {
+  padding: 0;
+  vertical-align: top;
+}
+.board td.started {
+  padding: 4px 0 10px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: right;
+  vertical-align: middle;
+}
+
+@media (max-width: 719.98px) {
+  .board,
+  .board thead,
+  .board tbody,
+  .board tr,
+  .board th,
+  .board td {
+    display: block;
+  }
+  .board tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 10px;
+  }
+  .board th[scope='row'],
+  .board th[colspan],
+  .board td.started {
+    grid-column: 1 / -1;
+  }
+  .board td.started {
+    text-align: left;
+  }
+  .board thead th:first-child {
+    display: none;
+  }
+  .board th[scope='row'] {
+    padding-top: 2px;
+  }
+  .board .game {
+    padding-bottom: 8px;
+  }
+  .game-head th {
+    display: flex;
+  }
+}
+
+@media (min-width: 720px) {
+  .wrap {
+    padding: 0 24px;
+  }
+  .board {
+    table-layout: fixed;
+  }
+  .board thead th {
+    text-align: left;
+    padding: 10px 0 8px 20px;
+  }
+  .board thead th:first-child {
+    padding-left: 0;
+  }
+  .board thead th:nth-child(2) {
+    width: 13.5rem;
+  }
+  .board thead th:nth-child(n + 3) {
+    width: 18.5rem;
+  }
+  .board td {
+    padding-left: 20px;
+    vertical-align: middle;
+  }
+  .board th[scope='row'] {
+    padding: 2px 0;
+  }
+  .board .game tr:last-child > * {
+    padding-bottom: 8px;
+  }
+  .game-head th {
+    display: table-cell;
+    min-height: 0;
+    padding: 9px 0 1px;
+  }
+  .more {
+    float: right;
+    display: inline;
+    min-height: 0;
+    padding: 0;
+  }
+  .offer.none {
+    align-content: center;
+    padding-top: 0;
+  }
+  /* On a wide screen a price sits on one line: line, price, book. */
+  .offer {
+    grid-template-columns: 4rem 3.25rem minmax(0, 1fr);
+    grid-template-areas: 'pt px bk';
+    align-items: baseline;
+    column-gap: 10px;
+    min-height: 32px;
+    text-align: left;
+  }
+  .offer .pt,
+  .offer .px {
+    text-align: right;
+  }
+  .board td:nth-child(2) .offer {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    grid-template-areas: 'px bk';
+  }
+  .offer .bk {
+    font-size: 0.8125rem;
+  }
+}
+
+/* Comparison tables: one row a book (a game's odds) or one column a book (player props).
+   A table is as wide as its columns; wider than the screen, it scrolls sideways inside
+   .scroll with the first column (.pin) staying in place. */
+.scroll {
+  overflow-x: auto;
+}
+.prices {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+}
+.prices th,
+.prices td {
+  padding: 0 12px;
+  height: 36px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+.prices thead th {
+  height: 34px;
+  padding-bottom: 7px;
+  background: var(--band);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  vertical-align: bottom;
+  white-space: normal;
+}
+.prices thead tr:first-child th {
+  border-top: 2px solid var(--rule);
+}
+.prices thead th[colspan] {
+  padding-bottom: 0;
+  border-bottom: 0;
+  color: var(--ink);
+  text-align: center;
+}
+.prices .pin {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 7rem;
+  min-width: 7rem;
+  max-width: 7rem;
+  background: var(--bg);
+  box-shadow: inset -1px 0 0 var(--line);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.prices thead .pin {
+  background: var(--band);
+}
+.prices .pin a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+.prices td a {
+  display: inline-block;
+  padding: 8px 0;
+  text-decoration-color: var(--line);
+}
+.prices .pt {
+  margin-right: 8px;
+  color: var(--muted);
+}
+.prices .none {
+  color: var(--muted);
+}
+.prices .best {
+  background: var(--accent-tint);
+}
+.prices b {
+  font-weight: 500;
+}
+.mark {
+  margin-right: 8px;
+  color: var(--accent);
+  font: 700 0.6875rem var(--text);
+  letter-spacing: 0.02em;
+}
+.odds {
+  min-width: 100%;
+}
+.odds thead th {
+  max-width: 8.5rem;
+}
+
+/* Player props: the player once, then a row for each side of each line. Every props table
+   uses the same column widths, so the tables on a page line up under each other. */
+.props .line {
+  width: 4.75rem;
+  min-width: 4.75rem;
+  padding-right: 4px;
+  font-weight: 400;
+  text-align: left;
+}
+.props .lead {
+  width: 8.75rem;
+  min-width: 8.75rem;
+  max-width: 8.75rem;
+  padding-left: 4px;
+}
+.props thead th:not([class]),
+.props td:not([class]),
+.props td.best,
+.props td.none {
+  width: 6.25rem;
+  min-width: 6.25rem;
+}
+.props .lead .offer {
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  grid-template-areas: 'px bk';
+  align-items: baseline;
+  min-height: 0;
+  text-align: left;
+}
+.props .lead .px {
+  text-align: right;
+}
+.props .lead .bk {
+  font-size: 0.8125rem;
+}
+.props thead .lead {
+  padding-left: calc(3.25rem + 12px);
+  text-align: left;
+}
+.props .who {
+  vertical-align: top;
+  padding-top: 9px;
+}
+.props tr.pair > :not(.who) {
+  border-bottom-color: transparent; /* an over and its under read as one line */
+}
+.category {
+  margin-bottom: 6px;
+}
+
+/* The game / category / player filters on the props board. */
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  margin: 0 0 16px;
+}
+.filters .wide {
+  grid-column: 1 / -1;
+}
+.filters label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.filters select,
+.filters input,
+.filters button {
+  width: 100%;
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--muted);
+  border-radius: 3px;
+  background-color: var(--bg);
+  color: var(--ink);
+  font: 400 1rem var(--text);
+}
+.filters button {
+  width: auto;
+  padding: 0 18px;
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+  cursor: pointer;
+}
+.filters button:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+@media (min-width: 720px) {
+  .prices .pin {
+    width: 11rem;
+    min-width: 11rem;
+    max-width: 11rem;
+  }
+  .props .lead {
+    width: 12rem;
+    min-width: 12rem;
+    max-width: 12rem;
+  }
+  .filters {
+    grid-template-columns: minmax(0, 24rem) 13rem 11rem auto;
+    justify-content: start;
+    gap: 14px;
+  }
+  .filters .wide {
+    grid-column: auto;
+  }
+}
+
+footer.wrap {
+  margin-top: 48px;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+footer p {
+  margin: 0 0 6px;
+  max-width: 44rem;
+}
+footer a {
+  display: inline-block;
+  padding: 12px 0;
+  margin: -12px 0;
+}
+
+@media (pointer: coarse) {
+  .prices th,
+  .prices td {
+    height: 44px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  .filters button {
+    transition: color 0.12s, background-color 0.12s, border-color 0.12s;
+  }
+}

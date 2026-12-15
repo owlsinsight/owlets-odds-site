@@ -1,0 +1,1162 @@
+{
+ "success": true,
+ "data": [
+  {
+   "gameId": "nhl:Carolina Hurricanes@Columbus Blue Jackets-20261216",
+   "sport": "nhl",
+   "homeTeam": "Columbus Blue Jackets",
+   "awayTeam": "Carolina Hurricanes",
+   "commenceTime": "2026-12-16T00:00:00.000Z",
+   "isLive": false,
+   "books": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "lastUpdate": "2026-12-15T04:56:56.692Z",
+     "props": [
+      {
+       "propId": "fanduel-scorer-20852677-first_goal_scorer",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1000,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "20852677",
+       "marketId": "734.202682832",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-scorer-41327984-first_goal_scorer",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1000,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "41327984",
+       "marketId": "734.202682832",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-scorer-67592637-first_goal_scorer",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1400,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "67592637",
+       "marketId": "734.202682832",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-36420794-sebastianahocar-goals",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 150,
+       "underPrice": -210,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "61764756",
+       "underSelectionId": "61764767",
+       "marketId": "734.202682861",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1000,
+         "selectionId": "41327984",
+         "marketId": "734.202682821"
+        },
+        {
+         "line": 2.5,
+         "odds": 6000,
+         "selectionId": "41327984",
+         "marketId": "734.202682835"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36420794-andreisvechnikov-goals",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 150,
+       "underPrice": -210,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "62204206",
+       "underSelectionId": "62204205",
+       "marketId": "734.202682859",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1000,
+         "selectionId": "20852677",
+         "marketId": "734.202682821"
+        },
+        {
+         "line": 2.5,
+         "odds": 6500,
+         "selectionId": "20852677",
+         "marketId": "734.202682835"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36420794-jacksonblake-goals",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 200,
+       "underPrice": -270,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "76339534",
+       "underSelectionId": "76339535",
+       "marketId": "734.202682858",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1600,
+         "selectionId": "67592637",
+         "marketId": "734.202682821"
+        },
+        {
+         "line": 2.5,
+         "odds": 10000,
+         "selectionId": "67592637",
+         "marketId": "734.202682835"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36420794-sebastianahocar-shots_on_goal",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": 106,
+       "underPrice": -138,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "61764756",
+       "underSelectionId": "61764767",
+       "marketId": "734.202683668",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -2200,
+         "selectionId": "41327984",
+         "marketId": "734.202683592"
+        },
+        {
+         "line": 1.5,
+         "odds": -295,
+         "selectionId": "41327984",
+         "marketId": "734.202683582"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36420794-jacksonblake-shots_on_goal",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": 126,
+       "underPrice": -165,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "76339534",
+       "underSelectionId": "76339535",
+       "marketId": "734.202683667",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 0.5,
+         "odds": -1600,
+         "selectionId": "67592637",
+         "marketId": "734.202683592"
+        },
+        {
+         "line": 1.5,
+         "odds": -250,
+         "selectionId": "67592637",
+         "marketId": "734.202683582"
+        }
+       ]
+      },
+      {
+       "propId": "fanduel-36420794-sebastianahocar-points",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -250,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "41327984",
+       "marketId": "734.202684575",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-36420794-andreisvechnikov-points",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -210,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "20852677",
+       "marketId": "734.202684575",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-36420794-jacksonblake-points",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -196,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:56.692Z",
+       "overSelectionId": "67592637",
+       "marketId": "734.202684575",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+      },
+      {
+       "propId": "fanduel-36420794-andreisvechnikov-shots_on_goal",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": -110,
+       "underPrice": -118,
+       "lastUpdate": "2026-12-15T04:56:56.691Z",
+       "overSelectionId": "62204206",
+       "underSelectionId": "62204205",
+       "marketId": "734.202683670",
+       "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -345,
+         "selectionId": "20852677",
+         "marketId": "734.202683582"
+        },
+        {
+         "line": 3.5,
+         "odds": 230,
+         "selectionId": "20852677",
+         "marketId": "734.202683590"
+        }
+       ]
+      }
+     ],
+     "event_link": "https://sportsbook.fanduel.com/hockey/nhl/carolina-hurricanes-@-columbus-blue-jackets-36420794"
+    },
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "lastUpdate": "2026-12-15T04:56:58.528Z",
+     "props": [
+      {
+       "propId": "draftkings-397823173",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 165,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823173#2405611919_13L42133Q1300386576Q20",
+       "rawMarketName": "Anytime Goalscorer",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823173%232405611919_13L42133Q1300386576Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823173",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 175,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823173#2405611939_13L42133Q11164632588Q20",
+       "rawMarketName": "Anytime Goalscorer",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823173%232405611939_13L42133Q11164632588Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823173",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 210,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823173#2405611949_13L42133Q12034300431Q20",
+       "rawMarketName": "Anytime Goalscorer",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823173%232405611949_13L42133Q12034300431Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823244",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 1200,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823244#2405612140_13L42133Q12001970812Q20",
+       "rawMarketName": "2+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823244%232405612140_13L42133Q12001970812Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823244",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 1200,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823244#2405612366_13L42133Q1468066603Q20",
+       "rawMarketName": "2+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823244%232405612366_13L42133Q1468066603Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823244",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 1700,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823244#2405612416_13L42133Q11365922922Q20",
+       "rawMarketName": "2+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823244%232405612416_13L42133Q11365922922Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823339",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 3,
+       "overPrice": 6500,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823339#2405612434_13L42133Q1391062633Q20",
+       "rawMarketName": "3+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823339%232405612434_13L42133Q1391062633Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823339",
+       "playerName": "Sebastian Aho (CAR)",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 3,
+       "overPrice": 7500,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823339#2405612568_13L42133Q11640742641Q20",
+       "rawMarketName": "3+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823339%232405612568_13L42133Q11640742641Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      },
+      {
+       "propId": "draftkings-397823339",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "goals",
+       "line": 3,
+       "overPrice": 10000,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:56:58.517Z",
+       "overSelectionId": "0QA397823339#2405612631_13L42133Q11252449193Q20",
+       "rawMarketName": "3+ Goals",
+       "marketStructure": "milestone",
+       "event_link": "https://sportsbook.draftkings.com/event/35186105?outcomes=0QA397823339%232405612631_13L42133Q11252449193Q20",
+       "firstSeenAt": "2026-12-15T03:29:46.974Z",
+       "lineSince": "2026-12-15T03:29:46.974Z"
+      }
+     ],
+     "event_link": "https://sportsbook.draftkings.com/event/35186105"
+    },
+    {
+     "key": "caesars",
+     "title": "Caesars",
+     "lastUpdate": "2026-12-15T04:55:03.199Z",
+     "props": [
+      {
+       "propId": "caesars-9c4e848d-4564-32b0-9ae4-9ea2d685d907",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 152,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-00f5a14c-e426-3a52-b002-e6b710ae0003",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 156,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-43cd4d03-831a-32b6-a294-13f0522680a3",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 196,
+       "underPrice": null,
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-4fdcf035-c365-3bce-a896-bec62ce573c9",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1000,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-52c3886f-7ec5-380c-9049-98c8cc2a05ca",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1000,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-c86f6b7e-d387-347d-b36e-76c61a684da2",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0.5,
+       "overPrice": 1200,
+       "underPrice": null,
+       "marketStructure": "pick_one",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-a0e07041-9a3d-33d8-911c-3e09fd444f92",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 950,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-f5e99716-b8b7-3e02-b1ee-d8d93671e47e",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 1000,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-1500e67a-76b2-3e06-a03b-947a606a64e0",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "goals",
+       "line": 2,
+       "overPrice": 1300,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-4eafdc9b-59ce-3714-9c79-b0da6fa7e879",
+       "playerName": "Sebastian Aho",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 2,
+       "overPrice": -280,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": 103
+        },
+        {
+         "line": 4,
+         "odds": 220
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "579afdbc-cf31-39ba-96eb-1cf72fc882ee",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-d428d7a0-3250-36d1-a701-fedf16b238f7",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 2,
+       "overPrice": -335,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 3,
+         "odds": -113
+        },
+        {
+         "line": 4,
+         "odds": 185
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "3e2f11ea-06db-3fbd-80ad-d6639b38e99d",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-16d944a4-d67d-3dc0-9aaf-dffe15a5a022",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 1,
+       "overPrice": -1700,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": -235
+        },
+        {
+         "line": 3,
+         "odds": 125
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "61e2e4ea-ca6c-3d4a-8b83-0f35f5fe7032",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-cf434fb4-e83f-34b2-9356-72b4f8e95cee",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 1,
+       "overPrice": -205,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": 215
+        },
+        {
+         "line": 3,
+         "odds": 800
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "b393f621-1587-3f42-9f55-f5f8d055ed94",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-1a188499-2816-39cc-b498-1f8c94e41bb8",
+       "playerName": "Sebastian Aho",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 1,
+       "overPrice": -250,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": 166
+        },
+        {
+         "line": 3,
+         "odds": 575
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "4f3eb8da-3954-35c8-8d16-76e4ef0bc0ef",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-7d1ef13d-a1f2-39aa-bdeb-0ea7927f1349",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 1,
+       "overPrice": -193,
+       "underPrice": null,
+       "marketStructure": "milestone",
+       "alternateLines": [
+        {
+         "line": 2,
+         "odds": 220
+        },
+        {
+         "line": 3,
+         "odds": 850
+        }
+       ],
+       "lastUpdate": "2026-12-15T04:55:03.199Z",
+       "overSelectionId": "1d7e2d9b-d759-345c-ad9f-5cc99697ee28",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-67e9d6cb-6302-387b-84e1-7d3ba69ee119",
+       "playerName": "Sebastian Aho",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": 103,
+       "underPrice": -137,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "88599d8c-8c76-3157-ba7e-e48b24516294",
+       "underSelectionId": "ac23f21d-af79-35fe-a44a-1ba7166c28db",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-eef8db2b-d4f6-32ca-ba7c-f098a9e48dce",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": 125,
+       "underPrice": -170,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "ee1904ad-7453-371e-bf08-0b73a9581e86",
+       "underSelectionId": "f359b75d-1878-354b-b88f-352f260b9146",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-359a0e12-e781-3524-8f8f-6219e7d71723",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": -113,
+       "underPrice": -118,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "1984a8da-cd25-389f-a4dd-ab6ec80119b1",
+       "underSelectionId": "322efce3-f85a-3edc-ac98-8ec47133dcb0",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-81b8beb7-8ff0-3558-9f73-8fccc60ad8c6",
+       "playerName": "Sebastian Aho",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -250,
+       "underPrice": 179,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "f4080b3d-b103-3a78-9c1b-a2b76959a4fa",
+       "underSelectionId": "a4cb07fd-4c96-371d-b68f-c3a85330587a",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-ad72ed31-12f5-3ac9-b63e-a2b959305232",
+       "playerName": "Andrei Svechnikov",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -205,
+       "underPrice": 150,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "9eb1dce1-ee56-3f44-adc3-18f2c2a316d3",
+       "underSelectionId": "076dfbfe-3317-3d97-8bc8-65bb006818b4",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      },
+      {
+       "propId": "caesars-4f997ebe-1b0f-39a0-a040-fe7d7a36002a",
+       "playerName": "Jackson Blake",
+       "team": "Carolina Hurricanes",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -193,
+       "underPrice": 143,
+       "marketStructure": "over_under",
+       "lastUpdate": "2026-12-15T04:53:09.566Z",
+       "overSelectionId": "d76a4ea4-5849-3313-a380-f169c3b1572e",
+       "underSelectionId": "6808bd98-4ce6-32d1-802a-118b5f817133",
+       "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+      }
+     ],
+     "event_link": "https://sportsbook.caesars.com/icehockey/ecea6004-09c0-4467-aeb8-7fec1234fdc8/carolina-hurricanes-at-columbus-blue-jackets"
+    },
+    {
+     "key": "novig",
+     "title": "Novig",
+     "lastUpdate": "2026-12-15T04:56:34.896Z",
+     "props": [
+      {
+       "propId": "novig-01a2765e-7bc0-7990-a335-25d39dd80c98",
+       "marketStructure": "pick_one",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0,
+       "overPrice": 614,
+       "underPrice": null,
+       "overProbability": 0.14,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc0-7990-a335-25d39dd80c98%3Foutcome_id%3D01a2765e-7bc0-7990-a335-25ee412bd9db",
+       "overSelectionId": "01a2765e-7bc0-7990-a335-25ee412bd9db",
+       "underSelectionId": "01a2765e-7bc0-7990-a335-25f12381bbbf",
+       "firstSeenAt": "2026-12-14T21:33:07.210Z",
+       "lineSince": "2026-12-14T21:33:07.210Z"
+      },
+      {
+       "propId": "novig-01a2765e-7bc1-7a02-a573-4ce2051a6154",
+       "marketStructure": "pick_one",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0,
+       "overPrice": 733,
+       "underPrice": null,
+       "overProbability": 0.12,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc1-7a02-a573-4ce2051a6154%3Foutcome_id%3D01a2765e-7bc1-7a02-a573-4cf8af086289",
+       "overSelectionId": "01a2765e-7bc1-7a02-a573-4cf8af086289",
+       "underSelectionId": "01a2765e-7bc1-7a02-a573-4d0e210b71c5",
+       "firstSeenAt": "2026-12-14T21:33:07.210Z",
+       "lineSince": "2026-12-14T21:33:07.210Z"
+      },
+      {
+       "propId": "novig-01a2765e-7bc1-7a02-a573-510fe912f18a",
+       "marketStructure": "pick_one",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "first_goal_scorer",
+       "line": 0,
+       "overPrice": 614,
+       "underPrice": null,
+       "overProbability": 0.14,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc1-7a02-a573-510fe912f18a%3Foutcome_id%3D01a2765e-7bc1-7a02-a573-5110ac540ca5",
+       "overSelectionId": "01a2765e-7bc1-7a02-a573-5110ac540ca5",
+       "underSelectionId": "01a2765e-7bc1-7a02-a573-51293b750f27",
+       "firstSeenAt": "2026-12-14T21:33:07.210Z",
+       "lineSince": "2026-12-14T21:33:07.210Z"
+      },
+      {
+       "propId": "novig-01a2765e-7bc0-7990-a335-2332a5107233",
+       "marketStructure": "over_under",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 186,
+       "underPrice": -318,
+       "overProbability": 0.35,
+       "underProbability": 0.761,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc0-7990-a335-2332a5107233%3Foutcome_id%3D01a2765e-7bc0-7990-a335-23478e8a04f8",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc0-7990-a335-2332a5107233%3Foutcome_id%3D01a2765e-7bc0-7990-a335-235fcdcfec5f",
+       "overSelectionId": "01a2765e-7bc0-7990-a335-23478e8a04f8",
+       "underSelectionId": "01a2765e-7bc0-7990-a335-235fcdcfec5f",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1233
+        },
+        {
+         "line": 2.5,
+         "odds": 6567
+        }
+       ],
+       "firstSeenAt": "2026-12-14T21:18:04.396Z",
+       "lineSince": "2026-12-15T00:05:10.184Z"
+      },
+      {
+       "propId": "novig-01a2765e-7bc0-7990-a335-26fdb589b6ab",
+       "marketStructure": "over_under",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 190,
+       "underPrice": -318,
+       "overProbability": 0.345,
+       "underProbability": 0.761,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc0-7990-a335-26fdb589b6ab%3Foutcome_id%3D01a2765e-7bc0-7990-a335-270173a61c5f",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc0-7990-a335-26fdb589b6ab%3Foutcome_id%3D01a2765e-7bc0-7990-a335-2717611cdeb2",
+       "overSelectionId": "01a2765e-7bc0-7990-a335-270173a61c5f",
+       "underSelectionId": "01a2765e-7bc0-7990-a335-2717611cdeb2",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1233
+        },
+        {
+         "line": 2.5,
+         "odds": 7043
+        }
+       ],
+       "firstSeenAt": "2026-12-14T21:18:04.396Z",
+       "lineSince": "2026-12-15T00:05:10.184Z"
+      },
+      {
+       "propId": "novig-01a2765e-7bc1-7a02-a573-4e61dc637fff",
+       "marketStructure": "over_under",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "goals",
+       "line": 0.5,
+       "overPrice": 223,
+       "underPrice": -456,
+       "overProbability": 0.31,
+       "underProbability": 0.82,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc1-7a02-a573-4e61dc637fff%3Foutcome_id%3D01a2765e-7bc1-7a02-a573-4e70bda87313",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2765e-7bc1-7a02-a573-4e61dc637fff%3Foutcome_id%3D01a2765e-7bc1-7a02-a573-4e8c8f728d31",
+       "overSelectionId": "01a2765e-7bc1-7a02-a573-4e70bda87313",
+       "underSelectionId": "01a2765e-7bc1-7a02-a573-4e8c8f728d31",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 1718
+        },
+        {
+         "line": 2.5,
+         "odds": 11011
+        }
+       ],
+       "firstSeenAt": "2026-12-14T21:15:05.019Z",
+       "lineSince": "2026-12-15T00:05:10.184Z"
+      },
+      {
+       "propId": "novig-01a27653-b275-7370-9d9c-a11f738bf8ea",
+       "marketStructure": "over_under",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -190,
+       "underPrice": -120,
+       "overProbability": 0.655,
+       "underProbability": 0.545,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-b275-7370-9d9c-a11f738bf8ea%3Foutcome_id%3D01a27653-b275-7370-9d9c-a12d5cdc0cdf",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-b275-7370-9d9c-a11f738bf8ea%3Foutcome_id%3D01a27653-b275-7370-9d9c-a1383acb809a",
+       "overSelectionId": "01a27653-b275-7370-9d9c-a12d5cdc0cdf",
+       "underSelectionId": "01a27653-b275-7370-9d9c-a1383acb809a",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 285
+        }
+       ],
+       "firstSeenAt": "2026-12-15T00:18:07.054Z",
+       "lineSince": "2026-12-15T01:46:31.062Z"
+      },
+      {
+       "propId": "novig-01a27653-b275-7370-9d9c-a146f4ff1ae5",
+       "marketStructure": "over_under",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "points",
+       "line": 0.5,
+       "overPrice": -170,
+       "underPrice": 113,
+       "overProbability": 0.63,
+       "underProbability": 0.47,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-b275-7370-9d9c-a146f4ff1ae5%3Foutcome_id%3D01a27653-b275-7370-9d9c-a153f8a92213",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-b275-7370-9d9c-a146f4ff1ae5%3Foutcome_id%3D01a27653-b275-7370-9d9c-a16204672c1f",
+       "overSelectionId": "01a27653-b275-7370-9d9c-a153f8a92213",
+       "underSelectionId": "01a27653-b275-7370-9d9c-a16204672c1f",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": 292
+        }
+       ],
+       "firstSeenAt": "2026-12-15T00:18:07.054Z",
+       "lineSince": "2026-12-15T01:19:52.578Z"
+      },
+      {
+       "propId": "novig-01a27653-ae59-70e3-a1fe-1435a2570fab",
+       "marketStructure": "over_under",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "points",
+       "line": 1.5,
+       "overPrice": 217,
+       "underPrice": -400,
+       "overProbability": 0.315,
+       "underProbability": 0.8,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-ae59-70e3-a1fe-1435a2570fab%3Foutcome_id%3D01a27653-ae59-70e3-a1fe-144de326de03",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a27653-ae59-70e3-a1fe-1435a2570fab%3Foutcome_id%3D01a27653-ae59-70e3-a1fe-14506c2fad8b",
+       "overSelectionId": "01a27653-ae59-70e3-a1fe-144de326de03",
+       "underSelectionId": "01a27653-ae59-70e3-a1fe-14506c2fad8b",
+       "firstSeenAt": "2026-12-15T00:36:45.352Z",
+       "lineSince": "2026-12-15T00:36:45.352Z"
+      },
+      {
+       "propId": "novig-01a2764a-82da-7393-9dc7-624ff8263c2b",
+       "marketStructure": "over_under",
+       "playerName": "Sebastian Aho",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": 102,
+       "underPrice": -204,
+       "overProbability": 0.495,
+       "underProbability": 0.671,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2764a-82da-7393-9dc7-624ff8263c2b%3Foutcome_id%3D01a2764a-82da-7393-9dc7-625e0c93c3e5",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2764a-82da-7393-9dc7-624ff8263c2b%3Foutcome_id%3D01a2764a-82da-7393-9dc7-6267d025b735",
+       "overSelectionId": "01a2764a-82da-7393-9dc7-625e0c93c3e5",
+       "underSelectionId": "01a2764a-82da-7393-9dc7-6267d025b735",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -381
+        },
+        {
+         "line": 3.5,
+         "odds": -108
+        }
+       ],
+       "firstSeenAt": "2026-12-14T20:48:04.035Z",
+       "lineSince": "2026-12-15T00:16:41.272Z"
+      },
+      {
+       "propId": "novig-01a2764a-82db-70a1-a3d1-3625b350b307",
+       "marketStructure": "over_under",
+       "playerName": "Jackson Blake",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 3.5,
+       "overPrice": -124,
+       "underPrice": null,
+       "overProbability": 0.553,
+       "underProbability": null,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2764a-82db-70a1-a3d1-3625b350b307%3Foutcome_id%3D01a2764a-82db-70a1-a3d1-363a196943d2",
+       "overSelectionId": "01a2764a-82db-70a1-a3d1-363a196943d2",
+       "underSelectionId": "01a2764a-82db-70a1-a3d1-3647f8fb57fd",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -374
+        },
+        {
+         "line": 2.5,
+         "odds": 135
+        }
+       ],
+       "firstSeenAt": "2026-12-14T20:48:04.035Z",
+       "lineSince": "2026-12-15T03:40:23.701Z"
+      },
+      {
+       "propId": "novig-01a2764a-82db-70a1-a3d1-3772e7b4474a",
+       "marketStructure": "over_under",
+       "playerName": "Andrei Svechnikov",
+       "team": "",
+       "category": "shots_on_goal",
+       "line": 2.5,
+       "overPrice": -115,
+       "underPrice": -175,
+       "overProbability": 0.535,
+       "underProbability": 0.636,
+       "lastUpdate": "2026-12-15T04:56:34.896Z",
+       "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9",
+       "over_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2764a-82db-70a1-a3d1-3772e7b4474a%3Foutcome_id%3D01a2764a-82db-70a1-a3d1-378d3ba8b88a",
+       "under_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fautofill%2F01a2764a-82db-70a1-a3d1-3772e7b4474a%3Foutcome_id%3D01a2764a-82db-70a1-a3d1-3797e7fc83ca",
+       "overSelectionId": "01a2764a-82db-70a1-a3d1-378d3ba8b88a",
+       "underSelectionId": "01a2764a-82db-70a1-a3d1-3797e7fc83ca",
+       "alternateLines": [
+        {
+         "line": 1.5,
+         "odds": -381
+        },
+        {
+         "line": 3.5,
+         "odds": -127
+        }
+       ],
+       "firstSeenAt": "2026-12-14T21:00:43.596Z",
+       "lineSince": "2026-12-14T21:01:04.733Z"
+      }
+     ],
+     "event_link": "https://novig.onelink.me/JHQQ?af_xp=custom&pid=novig_app_share&c=Novig%20App%20Order%20Share&deep_link_value=%2Fevent-markets%2F01a26cc8-9c96-7341-a776-7020549de9b9"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "sport": "nhl",
+  "timestamp": "2026-12-15T04:57:00.424Z",
+  "propsReturned": 54,
+  "gamesReturned": 1,
+  "requestedBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "caesars",
+   "betmgm",
+   "kalshi",
+   "novig",
+   "hardrock"
+  ],
+  "availableBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "caesars",
+   "betmgm",
+   "kalshi",
+   "novig",
+   "hardrock"
+  ],
+  "booksReturned": [
+   "caesars",
+   "draftkings",
+   "fanduel",
+   "kalshi",
+   "novig"
+  ],
+  "books": {
+   "pinnacle": {
+    "lastUpdate": "2026-12-15T04:56:37.680Z",
+    "ageSeconds": 23,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "fanduel": {
+    "lastUpdate": "2026-12-15T04:56:58.777Z",
+    "ageSeconds": 2,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "draftkings": {
+    "lastUpdate": "2026-12-15T04:56:58.555Z",
+    "ageSeconds": 2,
+    "status": "ok",
+    "pullLagSeconds": {
+     "live": 5,
+     "pregame": 180
+    }
+   },
+   "caesars": {
+    "lastUpdate": "2026-12-15T04:56:56.890Z",
+    "ageSeconds": 4,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "betmgm": {
+    "lastUpdate": "2026-12-15T04:54:19.920Z",
+    "ageSeconds": 161,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "kalshi": {
+    "lastUpdate": "2026-12-15T04:57:00.281Z",
+    "ageSeconds": 0,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "novig": {
+    "lastUpdate": "2026-12-15T04:56:59.697Z",
+    "ageSeconds": 1,
+    "status": "ok",
+    "pullLagSeconds": {
+     "live": 3,
+     "soon": 6,
+     "pregame": 90
+    }
+   },
+   "hardrock": {
+    "lastUpdate": null,
+    "ageSeconds": null,
+    "status": "no-data",
+    "pullLagSeconds": null
+   }
+  }
+ }
+}

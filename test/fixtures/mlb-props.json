@@ -1,0 +1,80 @@
+{
+ "success": true,
+ "data": [],
+ "meta": {
+  "sport": "mlb",
+  "timestamp": "2026-12-15T05:02:46.256Z",
+  "propsReturned": 0,
+  "gamesReturned": 0,
+  "filters": "none",
+  "requestedBooks": [
+   "pinnacle",
+   "fanduel",
+   "draftkings",
+   "caesars",
+   "betmgm",
+   "kalshi",
+   "novig",
+   "hardrock"
+  ],
+  "message": "No MLB props available. Games may not be scheduled or props not yet published.",
+  "booksReturned": [],
+  "books": {
+   "pinnacle": {
+    "lastUpdate": "2026-12-15T05:02:37.887Z",
+    "ageSeconds": 8,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "fanduel": {
+    "lastUpdate": "2026-12-15T04:58:56.271Z",
+    "ageSeconds": 230,
+    "status": "stale",
+    "pullLagSeconds": null
+   },
+   "draftkings": {
+    "lastUpdate": "2026-12-15T04:58:18.576Z",
+    "ageSeconds": 268,
+    "status": "stale",
+    "pullLagSeconds": {
+     "live": 5,
+     "pregame": 180
+    }
+   },
+   "caesars": {
+    "lastUpdate": "2026-12-15T05:00:24.895Z",
+    "ageSeconds": 141,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "betmgm": {
+    "lastUpdate": "2026-12-15T05:02:07.901Z",
+    "ageSeconds": 38,
+    "status": "ok",
+    "pullLagSeconds": null
+   },
+   "kalshi": {
+    "lastUpdate": "2026-12-15T04:59:33.238Z",
+    "ageSeconds": 193,
+    "status": "stale",
+    "pullLagSeconds": null
+   },
+   "novig": {
+    "lastUpdate": "2026-12-15T05:02:07.275Z",
+    "ageSeconds": 39,
+    "status": "ok",
+    "pullLagSeconds": {
+     "live": 3,
+     "soon": 6,
+     "pregame": 90
+    }
+   },
+   "hardrock": {
+    "lastUpdate": null,
+    "ageSeconds": null,
+    "status": "no-data",
+    "pullLagSeconds": null
+   }
+  }
+ }
+}
