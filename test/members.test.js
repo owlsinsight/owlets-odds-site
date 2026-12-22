@@ -436,3 +436,27 @@ test('payments: a saved customer this Stripe account does not know, or one from 
     await site.stop();
   }
 });
+
+test('payments: every Stripe call names the API version the site is written for', async () => {
+  const seen = [];
+  const net = internet({
+    'GET api.stripe.com/v1/subscriptions/search': () => [200, { data: [] }],
+    'GET api.stripe.com/v1/prices': () => [200, { data: [{ id: 'price_abc123' }] }],
+    'POST api.stripe.com/v1/checkout/sessions': () => [200, { id: 'cs_test_abcdefghijkl', url: 'https://checkout.stripe.com/c/pay/cs_test_abcdefghijkl' }],
+  });
+  const fetchImpl = (url, init = {}) => {
+    if (String(url).startsWith('https://api.stripe.com/')) seen.push(new Headers(init.headers).get('stripe-version'));
+    return net.fetchImpl(url, init);
+  };
+  const site = await startSite({ env: PAYMENTS, fetchImpl });
+  try {
+    const cookie = `members=${signValue(SECRET, { p: 'session', sub: 'discord:9', name: 'N', email: null, exp: site.clock.t + 86_400_000 })}`;
+    await (await site.get('/nba/props', { cookie })).text();
+    const join = await site.get('/members/join', { cookie, ...SAME }, { method: 'POST' });
+    assert.equal(join.headers.get('location'), 'https://checkout.stripe.com/c/pay/cs_test_abcdefghijkl');
+    assert.ok(seen.length >= 3, `${seen.length} calls`); // the paid check, the price, Checkout
+    assert.deepEqual([...new Set(seen)], ['2025-03-31.basil']);
+  } finally {
+    await site.stop();
+  }
+});

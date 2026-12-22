@@ -165,6 +165,8 @@ Good to know:
 - **Stripe's customer portal.** Members change or cancel on it, so save its settings once in
   your Stripe dashboard (Settings, Billing, Customer portal), in test mode and live mode alike.
   Until then the Account page says managing a membership is not available.
+- **Stripe's API version.** The site names the version it is written for (2025-03-31) on
+  every call, so it works the same whatever your account's own default is.
 - **One Stripe account per site.** Two sites on one Stripe account at the same price share
   its price (named after the first), and a membership paid on one opens the other.
 - **A stolen login.** Logging out removes the cookie from that browser only. To end every

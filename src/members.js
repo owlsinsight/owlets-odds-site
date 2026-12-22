@@ -276,7 +276,7 @@ export function createMembers({ members, siteName, siteUrl = null, now = Date.no
   async function stripe(method, path, form = null) {
     const response = await fetchImpl(`https://api.stripe.com${path}`, {
       method,
-      headers: { Authorization: `Bearer ${payments.key}`, ...(form ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}) },
+      headers: { Authorization: `Bearer ${payments.key}`, 'Stripe-Version': STRIPE_VERSION, ...(form ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}) },
       body: form ? new URLSearchParams(form).toString() : undefined,
       signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     });
@@ -455,6 +455,11 @@ export function createMembers({ members, siteName, siteUrl = null, now = Date.no
 }
 
 const CUSTOMER_RE = /^cus_[A-Za-z0-9]{1,250}$/;
+
+// Every call names its Stripe API version, so each owner's account answers the same, whatever its own default: an
+// account made after 2026-09-30 defaults to a version that refuses Checkout's payment_method_types (found in the
+// Owlets sandbox, 2026-12-22).
+const STRIPE_VERSION = '2025-03-31.basil';
 
 // The address the visitor typed: the Host, or, from a proxy on this machine, X-Forwarded-Host.
 // A proxy that sends its own address (nginx's default, or an upstream's name) names no visitor's host: then null,
