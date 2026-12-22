@@ -20,15 +20,19 @@ import { notFound } from './pages/layout.js';
 import { boardPage, boardFragment } from './pages/board.js';
 import { gamePage, gameFragment, findGame } from './pages/game.js';
 import { propsPage, propsFragment } from './pages/props.js';
+import { loginPage, accountPage, membersOnlyPage } from './pages/members.js';
 
 const PUBLIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const PAGE_CACHE_MS = 1000; // a drawn page is reused for this long, so a burst of visitors costs one render
 const PAGE_CACHE_MOST = 500; // pages kept at once (older ones are dropped whenever a page is drawn)
 
-// No inline script or style anywhere: everything comes from this site's own files.
+// No inline script or style anywhere: everything comes from this site's own files. With
+// payments on, a form here may be sent on to Stripe (src/members.js formTargets).
+const csp = (formTargets = []) =>
+  `default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; form-action ${["'self'", ...formTargets].join(' ')}; base-uri 'none'; frame-ancestors 'none'`;
 const SECURITY_HEADERS = {
-  'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+  'Content-Security-Policy': csp(),
   'X-Content-Type-Options': 'nosniff',
   'X-Frame-Options': 'DENY',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
@@ -39,11 +43,16 @@ const SECURITY_HEADERS = {
 const HSTS = { 'Strict-Transport-Security': 'max-age=31536000' };
 const LOOPBACK = ['127.0.0.1', '::1', '::ffff:127.0.0.1'];
 
-export function createSite({ config, cache, paused = () => null, now = Date.now, log = console.error }) {
+// Sign-ups and payments off: what createSite uses when it is given no members part.
+const NO_MEMBERS = { on: false, payments: null, providers: [], formTargets: [], handles: () => false, viewer: async () => ({ kind: 'off', allowed: true, login: null }) };
+
+export function createSite({ config, cache, paused = () => null, members = NO_MEMBERS, now = Date.now, log = console.error }) {
   const files = loadPublic(config);
+  const security = { ...SECURITY_HEADERS, 'Content-Security-Policy': csp(members.formTargets) };
   const site = {
     config,
     cache,
+    members,
     now,
     clock: makeClock(config.timeZone),
     asset: (name) => `${name}?v=${files.get(name)?.version ?? '0'}`, // a new address whenever the file changes
@@ -53,8 +62,10 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
   site.pagesKept = () => drawn.size; // for the tests
   let missing = null;
 
-  // Which page an address shows. Returns the HTML, or null for "no such page".
-  function route(pathname, query) {
+  // Which page an address shows. Returns the HTML, or null for "no such page". `site` here is
+  // this site as one viewer sees it (site.viewer, src/members.js), for the header and the
+  // members-only pages.
+  function route(pathname, query, site) {
     // Your own pages go here, for example:  if (pathname === '/about') return aboutPage(site);
     const fragment = query.get('fragment') === '1';
     const parts = pathname.split('/').filter(Boolean);
@@ -62,6 +73,8 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     if (!config.sports.includes(sport)) return null;
     if (parts.length <= 1) return fragment ? boardFragment(site, sport) : boardPage(site, sport);
     if (parts.length === 2 && parts[1] === 'props' && config.props) {
+      // Members only while sign-ups are on (src/members.js).
+      if (members.on && !site.viewer?.allowed) return fragment ? null : membersOnlyPage(site, sport, pathname);
       const filters = { game: query.get('game') ?? '', category: query.get('category') ?? '', q: query.get('q') ?? '' };
       return fragment ? propsFragment(site, sport, filters) : propsPage(site, sport, filters);
     }
@@ -74,17 +87,17 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
   }
 
   function handle(req, res) {
-    try {
-      respond(req, res);
-    } catch (error) {
+    respond(req, res).catch((error) => {
       log(`[site] ${req.method} ${String(req.url).slice(0, 200)}: ${error.stack ?? error}`);
       if (!res.headersSent) send(req, res, 500, 'text/plain; charset=utf-8', Buffer.from('Something went wrong on this site. Please try again in a moment.\n'), { 'Cache-Control': 'no-store' });
       else res.end();
-    }
+    });
   }
 
-  function respond(req, res) {
-    if (req.method !== 'GET' && req.method !== 'HEAD') return send(req, res, 405, 'text/plain; charset=utf-8', Buffer.from('This site only answers GET requests.\n'), { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' });
+  async function respond(req, res) {
+    // POST only for the members forms (Join, Manage, Log out), checked once the address is read.
+    const post = req.method === 'POST' && members.on;
+    if (req.method !== 'GET' && req.method !== 'HEAD' && !post) return send(req, res, 405, 'text/plain; charset=utf-8', Buffer.from('This site only answers GET requests.\n'), { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' });
     if (String(req.url).length > 2000) return send(req, res, 414, 'text/plain; charset=utf-8', Buffer.from('That address is too long.\n'), { 'Cache-Control': 'no-store' });
     let url;
     try {
@@ -96,6 +109,14 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     let end = url.pathname.length;
     while (end > 1 && url.pathname.charCodeAt(end - 1) === 47) end -= 1;
     const pathname = url.pathname.slice(0, end);
+    if (post && !members.handles(pathname)) return send(req, res, 405, 'text/plain; charset=utf-8', Buffer.from('This site only answers GET requests.\n'), { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' });
+    if (post) {
+      // A form from this site only. The login cookie is SameSite=Lax, so another site's form
+      // never carries it; this refuses such a form outright.
+      if (!sameOrigin(req)) return send(req, res, 403, 'text/plain; charset=utf-8', Buffer.from('That form did not come from this site.\n'), { 'Cache-Control': 'no-store' });
+      if (Number(req.headers['content-length'] ?? 0) > 4096) return send(req, res, 413, 'text/plain; charset=utf-8', Buffer.from('Too much was sent.\n'), { 'Cache-Control': 'no-store', Connection: 'close' });
+      req.resume(); // the forms carry nothing the site reads
+    }
 
     const file = files.get(pathname);
     if (file) {
@@ -110,8 +131,24 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     }
     // Without SITE_URL these two name the address the request came to, so no cache may keep them.
     const lasting = { 'Cache-Control': config.siteUrl ? 'public, max-age=3600' : 'no-store' };
-    if (pathname === '/robots.txt') return send(req, res, 200, 'text/plain; charset=utf-8', Buffer.from(`User-agent: *\nAllow: /\nDisallow: /*fragment=\n\nSitemap: ${origin(req)}/sitemap.xml\n`), lasting);
+    const hidden = members.on ? 'Disallow: /login\nDisallow: /account\nDisallow: /auth/\nDisallow: /members/\n' : '';
+    if (pathname === '/robots.txt') return send(req, res, 200, 'text/plain; charset=utf-8', Buffer.from(`User-agent: *\nAllow: /\nDisallow: /*fragment=\n${hidden}\nSitemap: ${origin(req)}/sitemap.xml\n`), lasting);
     if (pathname === '/sitemap.xml') return send(req, res, 200, 'application/xml; charset=utf-8', Buffer.from(sitemap(origin(req))), lasting);
+
+    // The members pages are drawn for each visitor and never kept (src/members.js).
+    if (members.handles(pathname)) {
+      // A link checker's HEAD must not spend a login code or ask Stripe about a payment.
+      if (req.method === 'HEAD') return send(req, res, 405, 'text/plain; charset=utf-8', Buffer.from(''), { Allow: 'GET, POST', 'Cache-Control': 'no-store' });
+      const done = await members.answer(req, url, origin(req), viaHttps(req));
+      if (done) return sendMembers(req, res, done);
+    }
+    if (post) return send(req, res, 404, 'text/plain; charset=utf-8', Buffer.from('Not found.\n'), { 'Cache-Control': 'no-store' });
+
+    // Who is looking, while sign-ups are on: logged out, logged in, or a member. Only a
+    // members-only page asks Stripe (deep); the others need the cookie alone.
+    const deep = config.props && /^\/[a-z]+\/(props|game\/[^/]+)$/.test(pathname);
+    const viewer = members.on ? await members.viewer(req, deep) : null;
+    const view = viewer ? Object.assign(Object.create(site), { viewer }) : site;
 
     // Only the filters the pages read, as the pages read them, become part of the cache key, so
     // odd query strings cannot fill it: a game address, a category key, the player search folded
@@ -120,13 +157,14 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     const filters = { game: slug(url.searchParams.get('game')), category: word(url.searchParams.get('category')), q: searchKey(String(url.searchParams.get('q') ?? '').slice(0, 40)) };
     for (const [name, value] of Object.entries(filters)) if (value) query.set(name, value);
     if (url.searchParams.get('fragment') === '1') query.set('fragment', '1');
-    const key = `${pathname}?${query}`;
+    const key = `${pathname}?${query}${viewer ? `#${viewer.kind}${viewer.failed ? '!' : ''}` : ''}`;
     const t = now();
     let page = drawn.get(key);
     if (!page || t - page.at >= PAGE_CACHE_MS) {
-      const result = route(pathname, query);
+      const result = route(pathname, query, view);
       if (result === null) {
         if (query.get('fragment')) return send(req, res, 404, 'text/plain; charset=utf-8', Buffer.from('Not found.\n'), { 'Cache-Control': 'no-store' });
+        if (viewer) return send(req, res, 404, 'text/html; charset=utf-8', Buffer.from(String(notFound(view))), { 'Cache-Control': 'no-store' });
         missing ??= pack(notFound(site));
         return send(req, res, 404, 'text/html; charset=utf-8', missing.body, { 'Cache-Control': 'no-store' }, missing.gzip);
       }
@@ -142,11 +180,21 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     return send(req, res, 200, 'text/html; charset=utf-8', page.body, extra, page.gzip);
   }
 
+  // A members route's answer (src/members.js) as a response: a redirect, or a page.
+  async function sendMembers(req, res, done) {
+    const headers = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' };
+    if (done.cookies) headers['Set-Cookie'] = done.cookies;
+    if (done.location) return send(req, res, done.status, 'text/plain; charset=utf-8', Buffer.from(''), { ...headers, Location: done.location });
+    const view = Object.assign(Object.create(site), { viewer: await members.viewer(req, false) });
+    const page = done.page === 'login' ? loginPage(view, done) : accountPage(view, done);
+    return send(req, res, done.status, 'text/html; charset=utf-8', Buffer.from(String(page)), headers);
+  }
+
   function send(req, res, status, type, body, headers = {}, gzip = null) {
     const zipped = gzip && acceptsGzip(req.headers['accept-encoding']);
     const out = zipped ? gzip : body;
     res.writeHead(status, {
-      ...SECURITY_HEADERS,
+      ...security,
       ...(viaHttps(req) ? HSTS : {}),
       'Content-Type': type,
       'Content-Length': out.length,
@@ -194,6 +242,8 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
     return {
       ok: true,
       paused: paused(),
+      // Only while sign-ups are on, so a site without them reports exactly what it did before.
+      ...(members.on ? { members: { signups: 'on', payments: members.payments ? (members.payments.test ? 'test' : 'on') : 'off', logins: members.providers } } : {}),
       sports: Object.fromEntries(config.sports.map((sport) => [sport, { name: SPORTS[sport].label, odds: report(cache[sport].odds), props: report(cache[sport].props, config.props) }])),
     };
   }
@@ -204,6 +254,20 @@ export function createSite({ config, cache, paused = () => null, now = Date.now,
 // The request came through the server's own proxy (from this machine), which says it arrived
 // over https: that proxy sends the one scheme, so anything but exactly "https" is not it.
 const viaHttps = (req) => LOOPBACK.includes(req.socket?.remoteAddress ?? '') && req.headers['x-forwarded-proto'] === 'https';
+
+// A form posted from this site's own pages: the browser's Sec-Fetch-Site says so, or, from a
+// browser that does not send it, the Origin names this site's own host.
+function sameOrigin(req) {
+  const fetchSite = req.headers['sec-fetch-site'];
+  if (fetchSite !== undefined) return fetchSite === 'same-origin';
+  const from = req.headers.origin;
+  if (from === undefined) return true; // an old browser: the SameSite cookie still stands
+  try {
+    return new URL(from).host === req.headers.host;
+  } catch {
+    return false;
+  }
+}
 
 // Accept-Encoding names gzip with a weight above 0 ("gzip;q=0" means "not gzip").
 function acceptsGzip(header) {

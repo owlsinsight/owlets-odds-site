@@ -76,7 +76,7 @@ export async function fakeSource(routes = recorded()) {
 //   routes  what the source answers (default: the recordings)
 //   load    false = do not fetch anything yet (the site has "just started")
 // Returns { get(path, headers), page(path) -> html, clock, poll(), source, app, logs, stop() }.
-export async function startSite({ env = {}, routes, load = true, source = null } = {}) {
+export async function startSite({ env = {}, routes, load = true, source = null, fetchImpl } = {}) {
   const logs = [];
   const log = (line) => logs.push(line);
   const src = source ?? (await fakeSource(routes));
@@ -85,7 +85,7 @@ export async function startSite({ env = {}, routes, load = true, source = null }
   const clock = { t: RECORDED_AT };
   // gate: Infinity lets every due request run at once on the stopped clock; the poller's own
   // tests check how requests are spaced.
-  const app = createApp({ config, now: () => clock.t, log, gate: Infinity });
+  const app = createApp({ config, now: () => clock.t, log, gate: Infinity, fetchImpl });
   // Runs every request that is due at the current time, one after the other, as the timer would.
   const poll = async () => {
     while (await app.poller.tick());

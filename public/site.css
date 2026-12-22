@@ -161,6 +161,68 @@ nav a[aria-current] {
   box-shadow: inset 0 -2px 0 var(--accent);
 }
 
+/* Log in or Account, at the end of the header (sign-ups on). */
+.top .account {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin-left: auto;
+  padding: 0 10px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.top .account:hover {
+  color: var(--ink);
+}
+
+/* The members pages: Log in, Account, Join. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  filter: brightness(1.08);
+}
+.link-button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.members-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+  max-width: 22rem;
+}
+.members-buttons .button {
+  justify-content: center;
+  width: 100%;
+}
+.members-logout {
+  margin-top: 26px;
+}
+
 /* Page title, the odds / player props switch, the line under it. */
 .head {
   display: flex;

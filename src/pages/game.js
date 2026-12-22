@@ -83,6 +83,8 @@ function oldBooks(site, game) {
 
 function gameProps(site, sport, slug, game, compare) {
   if (!site.config.props) return '';
+  // While sign-ups are on, the props are for members here too (src/members.js).
+  if (site.members?.on && !site.viewer?.allowed) return html`<h2>Player props</h2><p class="note">The player props are for members. <a href="/${sport}/props?game=${slug}">See this game’s player props</a></p>`;
   const entry = site.cache[sport].props;
   if (entry.refused) return html`<h2>Player props</h2><p class="note">Player props are not part of this site’s data.</p>`;
   const state = freshness(entry, site.now()).state;

@@ -6,11 +6,13 @@ import { loadConfig } from './config.js';
 import { createUpstream } from './upstream.js';
 import { createPoller } from './poller.js';
 import { createSite } from './site.js';
+import { createMembers } from './members.js';
 
-export function createApp({ env = process.env, now = Date.now, log = console.log, config = loadConfig(env, log), gate } = {}) {
+export function createApp({ env = process.env, now = Date.now, log = console.log, config = loadConfig(env, log), gate, fetchImpl = fetch } = {}) {
   const get = createUpstream(config.source);
   const poller = createPoller({ config, get, now, log, gate });
-  const { handle, site } = createSite({ config, cache: poller.cache, paused: poller.paused, now, log });
+  const members = createMembers({ members: config.members, siteName: config.siteName, siteUrl: config.siteUrl, now, log, fetchImpl });
+  const { handle, site } = createSite({ config, cache: poller.cache, paused: poller.paused, members, now, log });
   const server = http.createServer(handle);
   server.headersTimeout = 10_000;
   server.requestTimeout = 15_000;

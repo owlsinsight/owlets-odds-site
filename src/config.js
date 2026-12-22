@@ -3,6 +3,7 @@
 // The README lists them all with examples.
 
 import net from 'node:net';
+import { loadMembers } from './members.js';
 
 // The sports the feed serves. `joiner` and `homeFirst` only change how a game is written:
 // "Nuggets at Trail Blazers" for US sports, "Arsenal vs Chelsea" (home side first) for soccer.
@@ -185,6 +186,8 @@ export function loadConfig(env = process.env, log = console.warn) {
     ratePerMinute: integer('RATE_LIMIT_PER_MINUTE', 5, 6000, DEFAULTS.ratePerMinute),
     clientIpHeader,
     source,
+    // Sign-ups and payments (src/members.js): off unless their settings are given.
+    members: loadMembers(env, log),
   };
 }
 

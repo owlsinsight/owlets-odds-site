@@ -14,10 +14,13 @@ What a visitor gets:
   and each book's over and under price, the best marked. Filters for game, category and player.
 - Every board says when it was last updated and how often its prices refresh, refreshes
   itself without a reload, and says so plainly when prices have stopped updating.
+- Optional members (see [Members](#members-sign-ups-and-payments)): visitors log in with
+  Discord or Google, and can pay a monthly membership on Stripe Checkout. The player props
+  are then for members.
 
 What it is made of: Node.js 22, no dependencies, no build step. One server (`server.js`), HTML
-drawn on the server, one stylesheet, one small script. About 2,100 lines of JavaScript
-(`server.js`, `demo.js`, `src/` and `public/site.js`; the tests are another 3,000) and 750 of
+drawn on the server, one stylesheet, one small script. About 2,900 lines of JavaScript
+(`server.js`, `demo.js`, `src/` and `public/site.js`; the tests are another 4,600) and 800 of
 CSS, which you can read in a day.
 
 ## Where the data comes from
@@ -115,6 +118,59 @@ Less common:
 | `OWLS_INSIGHT_BASE_URL` | For development and tests only: the port of a pretend data service on your own machine (`npm run demo` sets it). Only an `http://127.0.0.1:<port>` or `http://localhost:<port>` address is accepted. On an Owlets server leave it alone. | `http://127.0.0.1:7777` |
 
 When a tie makes two books the best price, the board names the one you have a link for.
+
+## Members: sign-ups and payments
+
+Both are off until you give their settings. On an Owlets server the dashboard's **Add** list
+sets them for you: you paste the keys, it saves them as the settings below.
+
+- **Sign-ups.** Visitors log in with Discord or Google, with your own app from each one's
+  developer page. The player props are then for members, on the props pages and on each game
+  page: a logged-out visitor sees a page that asks them to log in. The odds stay open to
+  everyone.
+- **Payments** (needs sign-ups). A monthly membership at your price, paid on Stripe Checkout
+  into your own Stripe account: the money goes to you, and nothing here takes a share. The
+  player props are then for members who have paid. Members pay by card (Apple Pay and Google
+  Pay included), and change or cancel on Stripe's own page, from their Account page.
+
+| Setting | What it does |
+|---|---|
+| `MEMBERS_SECRET` | At least 32 random characters. The login cookie is signed with it; anyone who has it could make one. Changing it logs everyone out. |
+| `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | Your Discord application's OAuth2 client ID and secret (discord.com/developers). Add the redirect `https://<your domain>/auth/discord/callback` there. |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Your Google OAuth client, of the type "Web application" (console.cloud.google.com, APIs & Services, Credentials). Add the redirect `https://<your domain>/auth/google/callback`. |
+| `MEMBERS_STRIPE_KEY` | Your Stripe secret key. Better, a restricted key (`rk_...`) with write access to Checkout Sessions, Customer portal, Prices and Products, and read access to Subscriptions. A test key (`sk_test_`, `rk_test_`) takes test payments only, and the site says so. |
+| `MEMBERS_PRICE` | The monthly price in US dollars, from 1 to 999.99, such as `9.99`. |
+
+Good to know:
+
+- **A domain.** Google only sends visitors back to an `https://` address with a domain name,
+  so give the server a domain (the dashboard's Website part) before turning on Google log in.
+  Set `SITE_URL` to it too: logging in then always starts there (a visitor on another of
+  your addresses is moved to it first), so Discord and Google send them back to the address
+  you registered with them, and Stripe too. If you change the domain, change `SITE_URL` and
+  the redirects at Discord and Google together (on Owlets: Sign-ups, Change, Save).
+- **Nothing is stored on the server.** The login is a cookie signed with `MEMBERS_SECRET`
+  (30 days). Who has paid is asked of Stripe: each membership carries the member's login in
+  its metadata (`owlets_login`, such as `discord:80351110224678912`), and the answer is kept
+  in memory for 5 minutes (1 minute for "not paid"). After paying, the member's Stripe
+  customer is kept in their login cookie too, and later checks list that customer's
+  memberships, which Stripe answers at once. A cancelled membership therefore closes the props
+  within about 5 minutes. When Stripe cannot be reached, a member it said had paid keeps
+  access, and anyone else is told to try again in a minute and is not offered Join, so no one
+  pays twice.
+- **One price in your Stripe account.** The first Join makes a monthly price named after your
+  site, with the lookup key `owlets_members_usd_<cents>_month`, and every Join uses it. A new
+  `MEMBERS_PRICE` makes a new price for new members; members who joined earlier keep paying
+  theirs until you move them in your Stripe dashboard.
+- **Stripe's customer portal.** Members change or cancel on it, so save its settings once in
+  your Stripe dashboard (Settings, Billing, Customer portal), in test mode and live mode alike.
+  Until then the Account page says managing a membership is not available.
+- **One Stripe account per site.** Two sites on one Stripe account at the same price share
+  its price (named after the first), and a membership paid on one opens the other.
+- **A stolen login.** Logging out removes the cookie from that browser only. To end every
+  login at once, change `MEMBERS_SECRET`.
+- **Your members are yours.** Their names, emails and payments are in your Discord or Google
+  app and your Stripe account. Say so in your site's own privacy notice.
 
 ## How often prices refresh
 

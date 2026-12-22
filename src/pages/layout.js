@@ -7,6 +7,7 @@ import { SPORTS } from '../config.js';
 //   path   the page's own address (for the canonical link)
 //   sport  the sport this page belongs to, or null
 //   view   'odds' or 'props': which of the two boards is showing
+//   noindex  true for pages no search engine should list (the members pages)
 export function layout(site, page) {
   const { config, asset } = site;
   const dark = config.theme === 'dark' ? html`<link rel="stylesheet" href="${asset('/dark.css')}">` : config.theme === 'auto' ? html`<link rel="stylesheet" href="${asset('/dark.css')}" media="(prefers-color-scheme: dark)">` : '';
@@ -19,6 +20,7 @@ export function layout(site, page) {
 <title>${page.title} · ${config.siteName}</title>
 <meta name="description" content="${page.description}">
 <meta name="color-scheme" content="${scheme}">
+${page.noindex ? html`<meta name="robots" content="noindex">` : ''}
 ${config.siteUrl && page.path ? html`<link rel="canonical" href="${config.siteUrl}${page.path}">` : ''}
 <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dmmono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,6 +40,7 @@ ${config.accent ? html`<link rel="stylesheet" href="${asset('/accent.css')}">` :
 ${config.sports.map((key) => html`<li><a href="/${key}${page.view === 'props' ? '/props' : ''}"${key === page.sport ? html` aria-current="page"` : ''}>${SPORTS[key].label}</a></li>`)}
 </ul>
 </nav>
+${account(site, page)}
 </div>
 </header>
 <main id="main" class="wrap">
@@ -51,6 +54,14 @@ ${config.footerNote ? html`<p>${config.footerNote}</p>` : ''}
 </body>
 </html>
 `;
+}
+
+// Log in or Account, at the end of the header, while sign-ups are on (src/members.js).
+function account(site, page) {
+  const viewer = site.viewer;
+  if (!site.members?.on || !viewer || viewer.kind === 'off') return '';
+  if (viewer.kind === 'out') return html`<a class="account" href="/login?next=${encodeURIComponent(page.back ?? page.path ?? '/')}">Log in</a>`;
+  return html`<a class="account" href="/account">Account</a>`;
 }
 
 // The page title row: the heading and the switch between the two boards of a sport.
