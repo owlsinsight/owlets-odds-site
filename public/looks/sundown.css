@@ -1,0 +1,101 @@
+/* Sundown: a court at dusk, the name in warm white, three player props in a dark band under it. */
+
+@font-face {
+  font-family: Look;
+  src: url(sundown.woff2) format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #12323a;
+  --band: #183e47;
+  --ink: #fff3df;
+  --muted: #b7c6c3;
+  --line: #35565e;
+  --rule: #ffb35c;
+  --accent: #ffb35c;
+  --accent-tint: #21505a;
+  --on-accent: #12323a;
+  --notice-bg: #3a3315;
+  --notice-line: #8f7726;
+  --notice-ink: #f8eab4;
+  --top-bg: #0d262c;
+  --top-ink: #fff3df;
+  --photo-ink: #fff3df;
+  --photo: linear-gradient(rgba(6, 24, 32, 0.55), rgba(6, 24, 32, 0.5) 45%, rgba(6, 24, 32, 0) 75%), url(sundown.jpg) 50% 62% / cover no-repeat;
+  --most: 5.4em;
+  --letter: 0.56;
+  --tall: 11.5em;
+  --leading: 0.95;
+}
+
+/* The sky is bright: a little dusk behind the letters keeps them readable. */
+.hero-name {
+  text-shadow: 0 0 0.35em rgba(6, 24, 32, 0.6);
+}
+#strip {
+  background: var(--bg);
+  color: var(--ink);
+}
+.cells li + li {
+  border-top: 1px solid var(--line);
+}
+
+.hero:has(.l2, .l3, .l4) {
+  --photo: linear-gradient(rgba(6, 24, 32, 0.6), rgba(6, 24, 32, 0.72) 75%, rgba(6, 24, 32, 0.4)), url(sundown.jpg) 50% 62% / cover no-repeat;
+}
+
+@media (min-width: 640px) {
+  .hero > .wrap {
+    padding-top: calc(var(--bar) + 2.9em);
+  }
+  .cells {
+    min-height: 7.6em;
+    padding: 0;
+  }
+  .cells li + li {
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+  .cells a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'who who' 'what what' 'line prices';
+    align-content: space-between;
+    align-items: end;
+    column-gap: 0.5em;
+    height: 100%;
+    padding: 0.9em 1.2em 0.8em;
+  }
+  .cells .line {
+    font-size: 3.3em;
+  }
+  .cells .prices-two {
+    min-width: 0;
+    font-size: 0.9em;
+    line-height: 1.55;
+  }
+  .cells .two {
+    flex-direction: column;
+    gap: 0.2em;
+  }
+  .cells .two > span {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+/* Room enough: the first and the last cell line up with the page under them. */
+@media (min-width: 1000px) {
+  .cells li:first-child a {
+    padding-left: 0;
+  }
+  .cells li:last-child a {
+    padding-right: 0;
+  }
+  .hero .cells {
+    padding: 0 var(--side);
+  }
+}

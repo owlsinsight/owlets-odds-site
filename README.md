@@ -19,9 +19,9 @@ What a visitor gets:
   are then for members.
 
 What it is made of: Node.js 22, no dependencies, no build step. One server (`server.js`), HTML
-drawn on the server, one stylesheet, one small script. About 2,900 lines of JavaScript
-(`server.js`, `demo.js`, `src/` and `public/site.js`; the tests are another 4,600) and 800 of
-CSS, which you can read in a day.
+drawn on the server, one stylesheet, one small script. About 3,200 lines of JavaScript
+(`server.js`, `demo.js`, `src/` and `public/site.js`; the tests are another 5,000) and 800 of
+CSS, which you can read in a day. (The optional looks are another 1,000 of CSS.)
 
 ## Where the data comes from
 
@@ -100,6 +100,7 @@ and exits, and the server starts it again a few seconds later.
 | `TIMEZONE` | The time zone game times are shown in. An IANA name. | `America/New_York` | `America/Chicago` |
 | `THEME` | `auto` follows each visitor's device, or always `light` or `dark`. | `auto` | `dark` |
 | `ACCENT` | Your one colour, as hex. Used for the best-price mark, the current tab and focus. It is adjusted, if needed, so text in it stays readable. | a deep green | `#b3261e` |
+| `LOOK` | A finished design for the whole site: `sundown`, `matchday`, `halfcourt`, `blue-line`, `blacktop` or `ninth-inning`. See [Looks](#looks). | the plain site | `sundown` |
 | `BOOK_LINKS` | Your links to sportsbooks, as JSON: book key to an `https://` address. That book's prices and name then link there, marked `rel="sponsored noopener"`. | none | `{"draftkings":"https://example.com/go/dk","fanduel":"https://example.com/go/fd"}` |
 | `FOOTER_NOTE` | A line of plain text at the top of the footer. Up to 300 characters. | none | `Picks are opinions, not advice.` |
 | `SITE_URL` | Where the site lives, for the sitemap and canonical links. | the address each request arrives on | `https://sharpside.example` |
@@ -348,6 +349,36 @@ colour. If you change `--bg`, change the two page colours at the top of `src/the
 match (a test tells you if they differ), and run `npm test`: it also checks that text,
 labels and the accent keep AA contrast in both themes.
 
+### Looks
+
+`LOOK` puts a finished design on the site. The home page opens with a photo, your `SITE_NAME` set
+large on it, and a strip of your own prices under it; every page takes the look's colours and
+faces. The boards, addresses and data stay the same. Without `LOOK`, nothing changes.
+
+| `LOOK` | The photo | The strip under the name |
+|---|---|---|
+| `sundown` | a court at dusk | three player props |
+| `matchday` | a stadium at night | the next three games |
+| `halfcourt` | a painted city court | the teams of the next two games (soccer: one game, with the draw) |
+| `blue-line` | an ice rink from above | three player props |
+| `blacktop` | a court in the fog | the teams of the next two games (soccer: one game, with the draw) |
+| `ninth-inning` | a ballpark from above | a button to the odds |
+
+- The strip follows the boards' rules: only prices that are updating, only games that have not
+  started. Once player props need a log-in, a visitor who has not logged in gets moneylines there;
+  once they need payment, everyone does, paying members too. With nothing to show there is no strip.
+- A look has one theme of its own, so `THEME` is not used. `ACCENT` still is.
+- With one sport in `SPORTS`, the header lists its two boards in place of the sport.
+- `LOOK=blacktop npm run demo` shows one with sample data.
+
+To add a look: add a line to `LOOKS` in `src/looks.js`, and put its four files in `public/looks/`:
+`<key>.css` (copy the look nearest to yours), `<key>.jpg`, `<key>.woff2` and the font's licence
+`OFL-<key>.txt`. A visitor is only ever sent the files of the look in use. `npm test` checks the
+colours of every look for contrast; text on the photo you check by eye. Where the photos come from:
+`public/looks/CREDITS.txt`.
+
+### Fonts
+
 The fonts are in `public/fonts` (Figtree for words, DM Mono for numbers, both under the SIL
 Open Font License, whose text is beside them). To use other fonts, put the files there and
 change the three `@font-face` blocks and the two `--text` / `--mono` variables. Nothing is
@@ -447,4 +478,6 @@ where you and your visitors are. That part is yours to check.
 ## Licence
 
 The code is under the MIT licence (`LICENSE`). The fonts are under the SIL Open Font License.
+The photographs of the looks are in the public domain (`public/looks/CREDITS.txt`). That covers the photographs, not the
+places in them.
 The data comes with the Owls data add-on, under the Owlets Terms, as described above.

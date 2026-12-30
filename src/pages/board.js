@@ -4,11 +4,13 @@ import { html } from '../html.js';
 import { SPORTS } from '../config.js';
 import { spread } from '../format.js';
 import { layout, heading } from './layout.js';
+import { hero, strip } from './hero.js';
 import { board, offer, matchup, started, startedMark } from './parts.js';
 
 const MOST_GAMES = 60; // a soccer feed can hold hundreds of games: the board shows the next 60
 
-export function boardPage(site, sport) {
+// `home`: the page at /, which opens with the photo and the big name when the site has a LOOK.
+export function boardPage(site, sport, home = false) {
   const info = SPORTS[sport];
   const path = `/${sport}`;
   const entry = site.cache[sport].odds;
@@ -19,11 +21,12 @@ export function boardPage(site, sport) {
 ${intro}
 <p class="notice" id="offline" hidden>This page has stopped updating. <a href="${path}">Reload</a> to see current prices.</p>
 ${boardFragment(site, sport)}`;
-  return layout(site, { title: `${info.label} odds`, description: `${info.label} moneylines, spreads and totals with the best price on each side.`, path, sport, view: 'odds', main });
+  return layout(site, { title: `${info.label} odds`, description: `${info.label} moneylines, spreads and totals with the best price on each side.`, path, sport, view: 'odds', main, hero: home && site.config.look ? hero(site, sport) : null });
 }
 
-// Only the part that changes: what the browser script fetches every 15 seconds.
-export function boardFragment(site, sport) {
+// Only the part that changes: what the browser script fetches every 15 seconds. On the home page of
+// a LOOK it brings the strip under the name too (public/looks/strip.js puts it there).
+export function boardFragment(site, sport, home = false) {
   const entry = site.cache[sport].odds;
   const games = entry.data?.games ?? [];
   const shown = games.slice(0, MOST_GAMES);
@@ -35,7 +38,8 @@ export function boardFragment(site, sport) {
 <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Game</th><th role="columnheader" scope="col">Moneyline</th><th role="columnheader" scope="col">Spread</th><th role="columnheader" scope="col">Total</th></tr></thead>
 ${rows(site, sport, shown)}
 </table>`;
-  return board(site, entry, `/${sport}`, content);
+  const after = home && site.config.look ? html`<div id="strip-next" hidden>${strip(site, sport)}</div>` : '';
+  return board(site, entry, `/${sport}`, content, null, after);
 }
 
 function rows(site, sport, games) {

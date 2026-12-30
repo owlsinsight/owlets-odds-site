@@ -33,11 +33,12 @@ export function freshness(entry, now) {
 // The wrapper the browser script refreshes. data-at is when the prices were current and
 // data-now the server's clock, so "updated 12 s ago" is right even if the visitor's clock is not.
 // `props`: the player props entry, on a page that also shows them (the game page).
-export function board(site, entry, path, content, props = null) {
+// `after`: something the script carries elsewhere on the page (the strip of a look's home page).
+export function board(site, entry, path, content, props = null, after = '') {
   const now = site.now();
   const fresh = freshness(entry, now);
   const shown = fresh.state === 'fresh' || (fresh.state === 'stale' && !fresh.gone);
-  return html`<div id="board" data-at="${fresh.at ?? 0}" data-now="${now}">${status(site, entry, fresh, path, props)}${shown ? content : ''}</div>`;
+  return html`<div id="board" data-at="${fresh.at ?? 0}" data-now="${now}">${status(site, entry, fresh, path, props)}${shown ? content : ''}${after}</div>`;
 }
 
 function status(site, entry, fresh, path, props) {

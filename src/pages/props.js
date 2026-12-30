@@ -22,7 +22,7 @@ const CATEGORIES = {
   combos: 'Combined players',
 };
 const ORDER = Object.keys(CATEGORIES);
-const label = (category) => (Object.hasOwn(CATEGORIES, category) ? CATEGORIES[category] : category.charAt(0).toUpperCase() + category.slice(1).replace(/_/g, ' '));
+export const label = (category) => (Object.hasOwn(CATEGORIES, category) ? CATEGORIES[category] : category.charAt(0).toUpperCase() + category.slice(1).replace(/_/g, ' '));
 const rank = (category) => (ORDER.includes(category) ? ORDER.indexOf(category) : ORDER.length);
 const byCategory = (a, b) => rank(a) - rank(b) || (a < b ? -1 : 1);
 
@@ -55,6 +55,12 @@ function choose(site, sport, query) {
   const category = categories.includes(query.category) ? query.category : '';
   const q = searchKey(String(query.q ?? '').slice(0, 40));
   return { entry, games, game, categories, category, q, start, when };
+}
+
+// The games with player props that have not started by either feed, the next one first.
+export function upcoming(site, sport) {
+  const { games, when } = choose(site, sport, {});
+  return games.filter((game) => !started(when(game), site.now()));
 }
 
 export function propsPage(site, sport, query) {

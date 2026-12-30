@@ -30,8 +30,15 @@ function shades(accent, page, share, toward) {
   return `:root{--accent:${colour};--accent-tint:${tint}}`;
 }
 
-// The stylesheet served as /accent.css. theme is 'auto', 'light' or 'dark'.
-export function accentCss(accent, theme) {
+// The stylesheet served as /accent.css. theme is 'auto', 'light' or 'dark'; `look` is the site's
+// look (src/looks.js), whose own page colour and tone then count.
+export function accentCss(accent, theme, look = null) {
+  if (look) {
+    const dark = look.tone === 'dark';
+    const css = shades(accent, look.page, dark ? 0.22 : 0.13, dark ? '#ffffff' : '#000000');
+    const shown = css.match(/--accent:(#[0-9a-f]{6})/)[1];
+    return `${css}:root{--on-accent:${contrast(shown, '#ffffff') >= contrast(shown, '#101010') ? '#ffffff' : '#101010'}}`;
+  }
   const light = shades(accent, LIGHT_PAGE, 0.13, '#000000');
   const dark = shades(accent, DARK_PAGE, 0.22, '#ffffff');
   if (theme === 'light') return light;

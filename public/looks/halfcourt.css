@@ -1,0 +1,132 @@
+/* Halfcourt: a painted court beside the name and the next two games. */
+
+@font-face {
+  font-family: Look;
+  src: url(halfcourt.woff2) format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f3efe2;
+  --band: #e8e2cf;
+  --ink: #12322c;
+  --muted: #4b5f59;
+  --line: #d5cdb6;
+  --rule: #12322c;
+  --accent: #c23b22;
+  --accent-tint: #fff3c4;
+  --on-accent: #ffffff;
+  --notice-bg: #fdf2cf;
+  --notice-line: #d6b53a;
+  --notice-ink: #3b2e00;
+  --top-bg: #f3efe2;
+  --top-ink: #12322c;
+  --photo-ink: #12322c;
+  --photo: url(halfcourt.jpg) 50% 100% / cover no-repeat;
+  --most: 4.15em;
+  --letter: 0.73;
+  --tall: 8.5em;
+  --leading: 0.98;
+}
+
+.top {
+  border-bottom: 1px solid var(--line);
+}
+.home .top {
+  border-bottom: 0;
+}
+.home .name {
+  display: none; /* the big one is enough */
+}
+.home .top nav {
+  margin-left: -10px;
+}
+.hero-name {
+  color: var(--accent);
+}
+.rows b {
+  min-width: 4em;
+  padding: 0.35em 0.7em;
+  background: #fff;
+  text-align: center;
+}
+.rows .up {
+  background: #ffd23c;
+}
+.rows .who {
+  font-weight: 600;
+}
+
+@media (max-width: 639.98px) {
+  .hero {
+    grid-template-rows: auto auto auto;
+  }
+  .hero > .wrap {
+    min-height: 0;
+  }
+  .hero::before {
+    grid-area: 2 / 1;
+    height: 66vw;
+    background-position: 50% 40%;
+  }
+  #strip {
+    grid-area: 3 / 1;
+    padding-top: 0.6em;
+  }
+}
+@media (min-width: 640px) {
+  .home .top .wrap {
+    max-width: none;
+    padding-right: calc(51.25% + 0.8rem);
+    padding-left: var(--edge);
+    column-gap: 10px;
+  }
+  .home .top nav a,
+  .home .account {
+    padding: 0 7px;
+    font-size: 0.95rem;
+  }
+  .home .top nav {
+    margin-left: -7px;
+  }
+  .hero {
+    grid-template-columns: 48.75% 51.25%;
+  }
+  .hero::before {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+  .hero > .wrap,
+  .hero .rows {
+    max-width: none;
+    margin: 0;
+    padding-right: 1.8em;
+    padding-left: max(var(--side), calc(50vw - var(--page) / 2 + var(--side)));
+  }
+  .hero > .wrap {
+    display: flex;
+    align-items: center;
+    padding-top: var(--bar);
+    padding-bottom: 0;
+  }
+  .hero-name {
+    --box: 15.8em;
+  }
+  .hero .rows {
+    padding-bottom: 1.6em;
+    font-size: 1.12em;
+  }
+  .rows a {
+    min-height: 0;
+    padding: 0.5em 0;
+  }
+}
+
+/* A wide window shows a band of the photo: the one with the hoop in it. */
+@media (min-width: 1000px) {
+  .hero::before {
+    background-position: 50% 8%;
+  }
+}

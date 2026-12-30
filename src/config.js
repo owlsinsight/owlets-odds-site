@@ -4,6 +4,7 @@
 
 import net from 'node:net';
 import { loadMembers } from './members.js';
+import { LOOKS, fitName } from './looks.js';
 
 // The sports the feed serves. `joiner` and `homeFirst` only change how a game is written:
 // "Nuggets at Trail Blazers" for US sports, "Arsenal vs Chelsea" (home side first) for soccer.
@@ -94,6 +95,15 @@ export function loadConfig(env = process.env, log = console.warn) {
     }
   }
 
+  // LOOK: one of the finished designs (src/looks.js), or none: the plain site.
+  let look = null;
+  if (given('LOOK')) {
+    const key = clean(env.LOOK, 40).toLowerCase();
+    if (Object.hasOwn(LOOKS, key)) look = key;
+    else bad('LOOK', `is not one of ${Object.keys(LOOKS).join(', ')}`, 'the plain look');
+  }
+  if (look && given('THEME')) log(`[settings] THEME is not used with a LOOK: ${LOOKS[look].label} has one theme of its own.`);
+
   // ACCENT: one hex colour, #rgb or #rrggbb.
   let accent = null;
   if (given('ACCENT')) {
@@ -167,15 +177,18 @@ export function loadConfig(env = process.env, log = console.warn) {
     else bad('HOST', 'is not an IP address such as 127.0.0.1', DEFAULTS.host);
   }
 
+  const siteName = textSetting('SITE_NAME', 60) || DEFAULTS.siteName;
   return {
     port: integer('PORT', 1, 65535, DEFAULTS.port),
     host,
-    siteName: textSetting('SITE_NAME', 60) || DEFAULTS.siteName,
+    siteName,
     sports,
     books,
     oddsFormat: choice('ODDS_FORMAT', ['american', 'decimal'], DEFAULTS.oddsFormat),
     timeZone,
-    theme: choice('THEME', ['auto', 'light', 'dark'], DEFAULTS.theme),
+    look,
+    bigName: look ? fitName(siteName, LOOKS[look].wrapAt) : null, // worked out once: it is on every home page
+    theme: look ? LOOKS[look].tone : choice('THEME', ['auto', 'light', 'dark'], DEFAULTS.theme),
     accent,
     bookLinks,
     footerNote: textSetting('FOOTER_NOTE', 300),

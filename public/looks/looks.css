@@ -1,0 +1,417 @@
+/* What every look shares (LOOK in the settings, src/looks.js): the text face, the header, and the
+   bones of the home page's top: the photo, the big name on it and the strip of prices.
+   Loaded after site.css and before the look's own file, which sets the colours and moves the parts.
+
+   A look sets: the names in site.css's :root, and
+     --on-accent             text on a button in the accent colour
+     --top-bg, --top-ink     the header on every page but the home page, where it lies on the photo
+     --photo-ink             the header and the name on the photo
+     --photo                 the photo, with any shade over it
+     --most, --letter, --tall, --leading
+                             the name: its largest size, how wide one letter of its face is, the
+                             height it may fill, and its line height */
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url(looks.woff2) format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --text: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --mono: var(--text); /* numbers are in the text face too */
+  --big: Look, var(--text); /* the look's own face: the name and the page titles */
+  --side: 16px; /* the space beside the content */
+  --edge: max(var(--side), calc(50% - var(--page) / 2 + var(--side))); /* the same, on a part as wide as the window */
+  --bar: 3.7rem; /* the header's height on the home page */
+}
+@media (min-width: 640px) {
+  :root {
+    --side: 1.8rem;
+  }
+}
+
+.wrap {
+  padding-right: var(--side);
+  padding-left: var(--side);
+}
+.offer .px,
+.prices b {
+  font-weight: 600;
+}
+.game-head time,
+.status time,
+.pt,
+.prices tbody .line {
+  font-variant-numeric: normal; /* this face's points and colons are as wide as a figure otherwise */
+}
+.status {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+h1 {
+  font: 400 1.75rem/1.15 var(--big);
+}
+.button,
+.button:hover {
+  color: var(--on-accent);
+}
+
+/* The header. */
+.top {
+  border-bottom: 0;
+  background: var(--top-bg);
+  color: var(--top-ink);
+}
+.top a,
+.top a:hover,
+.top nav a[aria-current],
+.top .account,
+.top .account:hover {
+  color: inherit;
+}
+.top nav a:hover,
+.top .account:hover {
+  text-decoration: underline;
+}
+.top nav a,
+.top .account {
+  font-weight: 500;
+  font-size: 1rem;
+}
+.top nav a[aria-current] {
+  font-weight: 700;
+  box-shadow: none;
+}
+.top .account {
+  margin-right: -10px;
+}
+.top :focus-visible,
+.hero :focus-visible {
+  outline-color: currentColor;
+}
+.name {
+  font-size: 1.25rem;
+}
+.home .top {
+  position: relative;
+  z-index: 1;
+  background: none;
+  color: var(--photo-ink);
+}
+.home .top .wrap {
+  flex-wrap: nowrap;
+  height: var(--bar);
+}
+.home .name {
+  display: block;
+  flex: 0 1 auto;
+  min-width: 4rem;
+  min-height: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.home .account {
+  flex: none;
+}
+
+/* The top of the home page. Everything in it is measured in em: at 640 pixels wide one em is 16
+   pixels and the whole is 40 by 30 of them; on a wider window it grows by a quarter at most. */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  margin-top: calc(-1 * var(--bar));
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 1.2;
+}
+.hero::before {
+  content: '';
+  grid-area: 1 / 1;
+  background: var(--photo);
+}
+.hero > .wrap {
+  position: relative;
+  grid-area: 1 / 1;
+  width: 100%;
+  min-height: 21em;
+  padding-top: calc(var(--bar) + 1.5em);
+  padding-bottom: 1.5em;
+}
+.hero-name {
+  --box: calc(100vw - 2 * var(--side) - 4px);
+  margin: 0;
+  color: var(--photo-ink);
+  font-family: var(--big);
+  font-weight: 400;
+  font-size: min(var(--most), calc(var(--box) / (var(--w) * var(--letter))), calc(var(--tall) / (var(--l) * var(--leading))));
+  line-height: var(--leading);
+  overflow-wrap: anywhere;
+}
+.hero-name span {
+  display: block;
+}
+#strip {
+  position: relative;
+  grid-area: 2 / 1;
+}
+#strip:empty {
+  display: none;
+}
+/* The board says so when it cannot be refreshed; the strip has no room to, so it goes. */
+body:has(#offline:not([hidden])) #strip {
+  visibility: hidden;
+}
+#strip ul {
+  list-style: none;
+}
+#strip a {
+  color: inherit;
+  text-decoration: none;
+}
+#strip a:hover .who {
+  text-decoration: underline;
+}
+#strip b {
+  font-weight: 600;
+}
+.cells a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas: 'who line prices' 'what line prices';
+  align-items: center;
+  column-gap: 1em;
+  min-height: 3.6em;
+  padding: 0.6em 0;
+}
+.cells .who {
+  grid-area: who;
+}
+.cells .what {
+  grid-area: what;
+  font-size: 0.85em;
+}
+.cells .line {
+  grid-area: line;
+  color: var(--accent);
+  font: 400 2em/1 var(--big);
+}
+.cells .prices-two {
+  grid-area: prices;
+  min-width: 5.4em;
+  text-align: right;
+}
+.cells .prices-two > span {
+  display: block;
+}
+/* A game: who plays, and under it the price of each side. */
+.cells a:has(.two, .three) {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'who' 'games';
+  row-gap: 0.3em;
+}
+.cells .two,
+.cells .three {
+  display: flex;
+  grid-area: games;
+  justify-content: space-between;
+  gap: 0.6em;
+  white-space: nowrap;
+}
+/* Two teams side by side, or one under the other where their names are too long for that. */
+.cells .two {
+  flex-wrap: wrap;
+  gap: 0.2em 0.6em;
+}
+.cells .two > span {
+  display: flex;
+  gap: 0.3em;
+  max-width: 100%;
+}
+.cells .side {
+  overflow: hidden;
+  color: var(--muted);
+  text-overflow: ellipsis;
+}
+.rows a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  min-height: 2.75em;
+}
+
+@media (min-width: 640px) {
+  .hero {
+    font-size: clamp(16px, 2.5vw, 20px);
+    min-height: 30em;
+  }
+  .hero > .wrap {
+    min-height: 0;
+  }
+  .hero-name {
+    --box: 19em;
+  }
+  .cells {
+    display: flex;
+  }
+  .cells li {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .cells .who,
+  .cells .what {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 639.98px) {
+  .home .name {
+    display: none; /* the same name stands large right under it */
+  }
+  .home .top nav {
+    margin-left: -10px;
+  }
+  .top .wrap {
+    column-gap: 14px;
+  }
+}
+
+/* The name's measure: how wide its longest line is, in letters, and how many lines it has. */
+.w1 {
+  --w: 1;
+}
+.w2 {
+  --w: 2;
+}
+.w3 {
+  --w: 3;
+}
+.w4 {
+  --w: 4;
+}
+.w5 {
+  --w: 5;
+}
+.w6 {
+  --w: 6;
+}
+.w7 {
+  --w: 7;
+}
+.w8 {
+  --w: 8;
+}
+.w9 {
+  --w: 9;
+}
+.w10 {
+  --w: 10;
+}
+.w11 {
+  --w: 11;
+}
+.w12 {
+  --w: 12;
+}
+.w13 {
+  --w: 13;
+}
+.w14 {
+  --w: 14;
+}
+.w15 {
+  --w: 15;
+}
+.w16 {
+  --w: 16;
+}
+.w17 {
+  --w: 17;
+}
+.w18 {
+  --w: 18;
+}
+.w19 {
+  --w: 19;
+}
+.w20 {
+  --w: 20;
+}
+.w21 {
+  --w: 21;
+}
+.w22 {
+  --w: 22;
+}
+.w23 {
+  --w: 23;
+}
+.w24 {
+  --w: 24;
+}
+.w25 {
+  --w: 25;
+}
+.w26 {
+  --w: 26;
+}
+.w27 {
+  --w: 27;
+}
+.w28 {
+  --w: 28;
+}
+.w29 {
+  --w: 29;
+}
+.w30 {
+  --w: 30;
+}
+.w31 {
+  --w: 31;
+}
+.w32 {
+  --w: 32;
+}
+.w33 {
+  --w: 33;
+}
+.w34 {
+  --w: 34;
+}
+.w35 {
+  --w: 35;
+}
+.w36 {
+  --w: 36;
+}
+.w37 {
+  --w: 37;
+}
+.w38 {
+  --w: 38;
+}
+.w39 {
+  --w: 39;
+}
+.w40 {
+  --w: 40;
+}
+.l1 {
+  --l: 1;
+}
+.l2 {
+  --l: 2;
+}
+.l3 {
+  --l: 3;
+}
+.l4 {
+  --l: 4;
+}
