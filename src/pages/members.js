@@ -14,7 +14,7 @@ export function loginPage(site, { next, note }) {
 ${note ? html`<p class="notice" role="alert">${note}</p>` : ''}
 <p class="intro">${what(site)} and see the player props.</p>
 <ul class="members-buttons">
-${site.members.providers.map((key) => html`<li><a class="button" href="/auth/${key}?next=${back}">Log in with ${PROVIDERS[key].label}</a></li>`)}
+${site.members.providers.map((key) => html`<li><a class="button via-${key}" href="/auth/${key}?next=${back}">Log in with ${PROVIDERS[key].label}</a></li>`)}
 </ul>
 <p class="note">Logging in keeps a cookie in your browser for 30 days. ${site.members.payments ? 'Payments are handled by Stripe.' : ''}</p>`;
   return layout(site, { title: 'Log in', description: 'Log in.', path: null, sport: null, view: 'odds', main, noindex: true });

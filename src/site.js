@@ -24,7 +24,7 @@ import { propsPage, propsFragment } from './pages/props.js';
 import { loginPage, accountPage, membersOnlyPage } from './pages/members.js';
 
 const PUBLIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
-const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
+const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const PAGE_CACHE_MS = 1000; // a drawn page is reused for this long, so a burst of visitors costs one render
 const PAGE_CACHE_MOST = 500; // pages kept at once (older ones are dropped whenever a page is drawn)
 
@@ -72,7 +72,7 @@ export function createSite({ config, cache, paused = () => null, members = NO_ME
     const parts = pathname.split('/').filter(Boolean);
     const sport = parts.length ? parts[0] : config.sports[0];
     if (!config.sports.includes(sport)) return null;
-    const home = parts.length === 0; // the address / alone: with a LOOK it opens with the photo and the name
+    const home = parts.length === 0; // the address / alone: with a LOOK it opens with the big name
     if (parts.length <= 1) return fragment ? boardFragment(site, sport, home) : boardPage(site, sport, home);
     if (parts.length === 2 && parts[1] === 'props' && config.props) {
       // Members only while sign-ups are on (src/members.js).
@@ -309,7 +309,7 @@ function loadPublic(config) {
   const add = (name, body) => {
     const type = TYPES[path.extname(name)];
     if (!type) return;
-    const text = !name.endsWith('.woff2') && !name.endsWith('.jpg'); // these are packed already
+    const text = !name.endsWith('.woff2'); // that one is packed already
     files.set(name, { body, type, gzip: text ? zlib.gzipSync(body) : null, version: createHash('sha1').update(body).digest('hex').slice(0, 10) });
   };
   for (const entry of fs.readdirSync(PUBLIC_DIR, { recursive: true, withFileTypes: true })) {

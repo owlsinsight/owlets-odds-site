@@ -9,7 +9,7 @@ import { board, offer, matchup, started, startedMark } from './parts.js';
 
 const MOST_GAMES = 60; // a soccer feed can hold hundreds of games: the board shows the next 60
 
-// `home`: the page at /, which opens with the photo and the big name when the site has a LOOK.
+// `home`: the page at /, which opens with the big name when the site has a LOOK.
 export function boardPage(site, sport, home = false) {
   const info = SPORTS[sport];
   const path = `/${sport}`;

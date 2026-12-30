@@ -101,6 +101,14 @@ h3 {
   color: var(--on-button);
   font-weight: 700;
 }
+.button.via-discord {
+  border-color: #5865f2;
+  background: #5865f2;
+  color: #fff;
+}
+.members-buttons .button {
+  min-height: 52px;
+}
 :focus-visible {
   outline-offset: 3px;
   border-radius: 8px;
