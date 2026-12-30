@@ -554,6 +554,27 @@ a.offer:hover .bk {
   }
 }
 
+/* A tablet held upright: those columns would leave the team names no room, so a price keeps its book under it, as on a phone. */
+@media (min-width: 720px) and (max-width: 1023.98px) {
+  .board thead th:nth-child(2) {
+    width: 20%;
+  }
+  .board thead th:nth-child(n + 3) {
+    width: 24%;
+  }
+  .board thead th:nth-child(n + 2) {
+    text-align: right;
+  }
+  :where(.board) .offer,
+  .board td:nth-child(2) .offer {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'pt px' 'bk bk';
+    column-gap: 8px;
+    min-height: 44px;
+    text-align: right;
+  }
+}
+
 /* Comparison tables: one row a book (a game's odds) or one column a book (player props).
    A table is as wide as its columns; wider than the screen, it scrolls sideways inside
    .scroll with the first column (.pin) staying in place. */
