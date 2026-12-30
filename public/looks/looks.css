@@ -342,6 +342,7 @@ nav a[aria-current] {
   opacity: 0.86;
 }
 .board a.offer:hover {
+  color: var(--ink); /* the site's own colour may be any, and a card is any team's */
   text-decoration: underline;
 }
 .board a.offer:hover > * {
