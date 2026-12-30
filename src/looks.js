@@ -34,10 +34,10 @@ export const lookFile = (name, key) => Boolean(key) && ['looks', 'teams', 'strip
 // many there are (l1 to l4). The stylesheet turns those into the size that fits.
 
 const MOST_LINES = 4;
-const LONGEST_WORD = 18; // a longer word is cut into pieces of this width
+const LONGEST_WORD = 21; // a longer word is cut into pieces of this width
 
-// About how wide a letter is, in ordinary small letters: W counts for more than i.
-const letter = (c) => (/[ilj.,'’!|:;()[\]\-· ]/.test(c) ? 0.55 : /[mwMW@%&]/.test(c) ? 1.8 : /[A-Z0-9]/.test(c) ? 1.2 : c.charCodeAt(0) > 0x24f ? 1.9 : 1);
+// How wide a letter is, in units of 0.55 of the type size (--letter in looks.css): never less than the face's own width.
+const letter = (c) => (/[ilj.,'’!|:;()[\] ]/.test(c) ? 0.55 : /[Ifrt\-·]/.test(c) ? 0.76 : /[mwMW@%&]/.test(c) ? 1.85 : c.charCodeAt(0) > 0x24f ? 1.9 : /\p{Lu}/u.test(c) ? 1.35 : /[0-9]/.test(c) ? 1.15 : 1.1);
 const width = (text) => [...text].reduce((sum, c) => sum + letter(c), 0);
 
 // "Sharpshooters Hub", 1 -> { lines: ['Sharpshooters', 'Hub'], w: 13, l: 2 }

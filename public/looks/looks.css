@@ -2,7 +2,8 @@
    header and the top of the home page. Loaded after site.css, before teams.css and the look's own file.
 
    A look's own file sets
-     --accent, --accent-tint   its one colour: a price of even money or longer, the current tab, focus
+     --accent, --accent-tint   its one colour: focus, and the best prices in the comparison tables (ACCENT replaces it)
+     --up                      a price of even money or longer on a card, readable on every team's colour
      --glow                    the light behind the top of the page
    and what is special about the top of its home page. */
 
@@ -38,6 +39,9 @@
   }
 }
 
+html {
+  min-height: 100%; /* the light behind the top belongs to the whole screen, however short the page */
+}
 body {
   background: radial-gradient(26rem 22rem at 100% 6rem, var(--glow), transparent 72%) no-repeat var(--bg);
   -webkit-font-smoothing: antialiased;
@@ -112,6 +116,10 @@ h3 {
 :focus-visible {
   outline-offset: 3px;
   border-radius: 8px;
+}
+.card:focus-visible,
+.card :focus-visible {
+  outline-color: #fff; /* the site's own colour may be any, and a card is any team's */
 }
 
 /* A card in two teams' colours: a game on the board, a card at the top of the home page. */
@@ -336,11 +344,11 @@ nav a[aria-current] {
 .board a.offer:hover {
   text-decoration: underline;
 }
+.board a.offer:hover > * {
+  color: inherit;
+}
 .board a.offer .bk {
   text-decoration-color: rgb(255 255 255 / 0.4);
-}
-.league {
-  opacity: 0.86;
 }
 .live {
   padding: 2px 8px;
@@ -375,12 +383,15 @@ nav a[aria-current] {
     font-size: 0.8125rem;
     font-weight: 600;
     text-align: center;
+    content: 'Moneyline'; /* a browser that has no alternative text */
     content: 'Moneyline' / '';
   }
   .board .game .game-head + tr td:nth-child(3)::before {
+    content: 'Spread'; /* a browser that has no alternative text */
     content: 'Spread' / '';
   }
   .board .game .game-head + tr td:nth-child(4)::before {
+    content: 'Total'; /* a browser that has no alternative text */
     content: 'Total' / '';
   }
 }
@@ -392,12 +403,15 @@ nav a[aria-current] {
     font-weight: 600;
     text-align: center;
     opacity: 0.86;
+    content: 'Moneyline'; /* a browser that has no alternative text */
     content: 'Moneyline' / '';
   }
   .board .game .game-head + tr td:nth-child(3)::before {
+    content: 'Spread'; /* a browser that has no alternative text */
     content: 'Spread' / '';
   }
   .board .game .game-head + tr td:nth-child(4)::before {
+    content: 'Total'; /* a browser that has no alternative text */
     content: 'Total' / '';
   }
   .board .game .game-head + tr .offer {
@@ -754,6 +768,9 @@ body:has(#offline:not([hidden])) #strip {
   }
   .phone:first-child {
     z-index: 1;
+  }
+  .phone:focus-within {
+    z-index: 2; /* a link reached by keyboard is never under the other phone */
   }
   .screen {
     position: relative;

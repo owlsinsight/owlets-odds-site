@@ -368,11 +368,11 @@ boards, addresses and data stay the same. Without `LOOK`, nothing changes.
   not started. Once player props need a log-in, a visitor who has not logged in gets moneylines there;
   once they need payment, everyone does, paying members too. With nothing to show there are none.
 - On a small screen the phones are left out, and the games there too: the board is right under them.
-- The team colours are in `src/teams.js`: the leagues above and the larger soccer clubs. A team that
-  is not listed gets a quiet grey, never another team's colour. To add one, put its name, as the odds
-  feed writes it, under its colour.
-- A look has one theme of its own, so `THEME` is not used. `ACCENT` still is: the buttons, the
-  current tab and the best prices take it.
+- The team colours are in `src/teams.js`: the NBA, NHL, MLB and NFL, and the larger soccer clubs. A team
+  that is not listed (every college team) gets a quiet grey, never another team's colour. To add one, put
+  its name, as the odds feed writes it, under its colour.
+- A look has one theme of its own, so `THEME` is not used. `ACCENT` still is: the buttons and
+  the best prices in the comparison tables take it. The cards keep their own colours.
 - With one sport in `SPORTS`, the header lists its two boards in place of the sport.
 - `LOOK=blacktop npm run demo` shows one with sample data.
 

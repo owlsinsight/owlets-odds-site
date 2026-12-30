@@ -241,6 +241,18 @@ test('the big name: every name from 1 to 60 letters gets lines and classes the s
   assert.deepEqual(fitName('Matchday Money Lines', 13).lines.length, 2);
 });
 
+test('the big name: no letter is wider than the width it is given, so a name never breaks inside a word', () => {
+  // Measured in Chrome at weight 800 and letter-spacing -0.055em, in parts of the type size.
+  const face = 'W1.003 M.909 m.874 w.853 O.736 Q.736 N.728 A.721 X.718 H.712 U.698 D.697 G.697 K.696 T.69 V.687 C.669 R.659 B.645 &.644 P.641 S.628 Y.624 4.614 Z.614 0.606 8.598 5.591 b.589 p.589 q.589 9.588 d.588 6.586 y.583 x.58 n.577 u.577 h.576 3.574 v.571 k.57 o.566 2.564 E.564 a.56 +.558 7.557 e.554 J.553 F.539 c.539 L.537 g.529 s.503 z.503 I.414 r.409 -.388 1.374 t.341 f.326 l.257 j.256 !.256 i.239 ..234 \'.174';
+  const unit = Number(css('looks').match(/--letter: ([\d.]+);/)[1]);
+  for (const entry of face.split(' ')) {
+    const [c, wide] = [entry[0], Number(entry.slice(1))];
+    const { lines, w } = fitName(c.repeat(9), 99);
+    assert.equal(lines.length, 1);
+    assert.ok(w * unit >= 9 * wide, `${c}: ${(w * unit / 9).toFixed(3)} given, ${wide} needed`);
+  }
+});
+
 test('the big name is text, whatever is in it', async () => {
   const site = await startSite({ env: { LOOK: 'sundown', SITE_NAME: '<b>Odds</b> & "Lines"' } });
   try {
@@ -333,7 +345,13 @@ test('team colours: white text and every look\'s own colour read on all of them;
   const value = (name, side) => sheet.match(new RegExp(`\\.${side}-${name} \\{\\n  --${side}: (#[0-9a-f]{6});`))[1];
   const dim = (hex, by) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * (1 - by)).toString(16).padStart(2, '0')).join('');
   const lit = (hex, by) => '#' + [1, 3, 5].map((i) => { const n = parseInt(hex.slice(i, i + 2), 16); return Math.round(n + (255 - n) * by).toString(16).padStart(2, '0'); }).join('');
+  const over = (back, by) => '#' + [1, 3, 5].map((i) => Math.round(255 * by + parseInt(back.slice(i, i + 2), 16) * (1 - by)).toString(16).padStart(2, '0')).join('');
+  const faded = [...css('looks').matchAll(/([^{}]+)\{[^{}]*?opacity: ([\d.]+);/g)].map((m) => [m[1].trim().split('\n').at(-1), Number(m[2])]);
+  assert.ok(faded.length >= 3 && faded.every(([, by]) => by >= 0.86), JSON.stringify(faded));
+  assert.doesNotMatch(css('looks'), /\.league \{[^}]*opacity/, 'the league stands on the bare card');
   for (const name of [...COLOURS, ...QUIET]) {
+    const box = dim(value(name, 'a'), 0.32);
+    assert.ok(contrast(over(box, 0.86), box) >= 4.5, `a faded word on a price of ${name}`);
     assert.equal(value(name, 'a'), value(name, 'b'));
     const colour = value(name, 'a');
     // the card is a little lighter at its first corner (0.12 white, and the fine lines), a price stands on 0.32 black
