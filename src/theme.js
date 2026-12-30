@@ -37,7 +37,7 @@ export function accentCss(accent, theme, look = null) {
     const dark = look.tone === 'dark';
     const css = shades(accent, look.page, dark ? 0.22 : 0.13, dark ? '#ffffff' : '#000000');
     const shown = css.match(/--accent:(#[0-9a-f]{6})/)[1];
-    return `${css}:root{--on-accent:${contrast(shown, '#ffffff') >= contrast(shown, '#101010') ? '#ffffff' : '#101010'}}`;
+    return `${css}:root{--button:${shown};--on-button:${contrast(shown, '#ffffff') >= contrast(shown, '#101010') ? '#ffffff' : '#101010'}}`;
   }
   const light = shades(accent, LIGHT_PAGE, 0.13, '#000000');
   const dark = shades(accent, DARK_PAGE, 0.22, '#ffffff');

@@ -1,81 +1,12 @@
-/* Ninth Inning: a ballpark from above in a circle, the name and one button beside it. */
-
-@font-face {
-  font-family: Look;
-  src: url(ninth-inning.woff2) format('woff2');
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
+/* Ninth Inning: the next games on a baseball field. Out of season, the field alone. */
 
 :root {
-  color-scheme: dark;
-  --bg: #12372a;
-  --band: #194536;
-  --ink: #f6e7c8;
-  --muted: #bccab2;
-  --line: #2d5847;
-  --rule: #f6e7c8;
-  --accent: #f5b45f;
-  --accent-tint: #24543f;
-  --on-accent: #12372a;
-  --notice-bg: #3a3315;
-  --notice-line: #8f7726;
-  --notice-ink: #f8eab4;
-  --top-bg: #0d2a20;
-  --top-ink: #f6e7c8;
-  --photo-ink: #f6e7c8;
-  --photo: url(ninth-inning.jpg) 62% 50% / cover no-repeat;
-  --most: 5.1em;
-  --letter: 0.64;
-  --tall: 8em;
-  --leading: 0.98;
+  --accent: #ffe27a;
+  --accent-tint: #38300f;
+  --up: #ffe27a;
+  --glow: rgb(20 110 66 / 0.3);
 }
 
-.home .hero {
-  align-content: start;
-  grid-template-rows: auto auto;
-  min-height: 35em;
-}
-.hero::before {
-  position: absolute;
-  grid-area: auto;
-  right: -7em;
-  bottom: -9em;
-  width: 27em;
-  height: 27em;
-  border-radius: 50%;
-}
-.hero > .wrap {
-  min-height: 0;
-}
-.see {
-  display: inline-block;
-  padding: 0.8em 1.4em;
-  background: var(--ink);
-  font-weight: 700;
-  font-size: 1.1em;
-}
-#strip .see {
-  color: var(--bg);
-}
-
-@media (min-width: 640px) {
-  .home .hero {
-    min-height: 30em;
-  }
-  .hero::before {
-    width: 34em;
-    height: 34em;
-  }
-  .hero > .wrap {
-    padding-top: calc(var(--bar) + 2em);
-    padding-bottom: 1.7em;
-  }
-  .hero-name {
-    --box: 18.4em;
-  }
-  .hero-name:not(.l1) {
-    --box: 15em; /* the lower a line, the nearer the ballpark */
-  }
+.hero {
+  --field: url(ninth-inning.svg) center / cover, #0f3d29;
 }

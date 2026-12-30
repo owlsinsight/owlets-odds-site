@@ -1,15 +1,10 @@
-/* What every look shares (LOOK in the settings, src/looks.js): the text face, the header, and the
-   bones of the home page's top: the photo, the big name on it and the strip of prices.
-   Loaded after site.css and before the look's own file, which sets the colours and moves the parts.
+/* What every look shares (LOOK in the settings, src/looks.js): the colours, the face, the cards, the
+   header and the top of the home page. Loaded after site.css, before teams.css and the look's own file.
 
-   A look sets: the names in site.css's :root, and
-     --on-accent             text on a button in the accent colour
-     --top-bg, --top-ink     the header on every page but the home page, where it lies on the photo
-     --photo-ink             the header and the name on the photo
-     --photo                 the photo, with any shade over it
-     --most, --letter, --tall, --leading
-                             the name: its largest size, how wide one letter of its face is, the
-                             height it may fill, and its line height */
+   A look's own file sets
+     --accent, --accent-tint   its one colour: a price of even money or longer, the current tab, focus
+     --glow                    the light behind the top of the page
+   and what is special about the top of its home page. */
 
 @font-face {
   font-family: 'Schibsted Grotesk';
@@ -20,265 +15,810 @@
 }
 
 :root {
+  color-scheme: dark;
+  --bg: #000000;
+  --band: #121316; /* panels and table heads */
+  --ink: #ffffff;
+  --muted: #a6a8ad;
+  --line: #26282c;
+  --rule: #26282c;
+  --notice-bg: #2b2410;
+  --notice-line: #6d5a1c;
+  --notice-ink: #f8eab4;
+  --button: #ffffff;
+  --on-button: #101010;
   --text: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
   --mono: var(--text); /* numbers are in the text face too */
-  --big: Look, var(--text); /* the look's own face: the name and the page titles */
+  --page: 80rem;
   --side: 16px; /* the space beside the content */
-  --edge: max(var(--side), calc(50% - var(--page) / 2 + var(--side))); /* the same, on a part as wide as the window */
-  --bar: 3.7rem; /* the header's height on the home page */
 }
-@media (min-width: 640px) {
+@media (min-width: 720px) {
   :root {
-    --side: 1.8rem;
+    --side: 1.75rem;
   }
 }
 
+body {
+  background: radial-gradient(26rem 22rem at 100% 6rem, var(--glow), transparent 72%) no-repeat var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+@media (min-width: 720px) {
+  body {
+    background-image: radial-gradient(46rem 34rem at 84% 24rem, var(--glow), transparent 72%);
+  }
+}
 .wrap {
   padding-right: var(--side);
   padding-left: var(--side);
 }
-.offer .px,
-.prices b {
-  font-weight: 600;
-}
 .game-head time,
 .status time,
 .pt,
+.px,
+.prices td,
 .prices tbody .line {
   font-variant-numeric: normal; /* this face's points and colons are as wide as a figure otherwise */
+}
+.offer .px,
+.prices b {
+  font-weight: 700;
+}
+h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+h3 {
+  font-size: 1.0625rem;
 }
 .status {
   flex-wrap: wrap;
   row-gap: 0;
 }
-h1 {
-  font: 400 1.75rem/1.15 var(--big);
+.notice,
+.empty {
+  border: 1px solid var(--notice-line);
+  border-radius: 16px;
+}
+.empty {
+  padding: 18px;
+  border-color: var(--line);
+  background: var(--band);
 }
 .button,
-.button:hover {
-  color: var(--on-accent);
+.button:hover,
+.see,
+.see:hover {
+  border-color: var(--button);
+  border-radius: 14px;
+  background: var(--button);
+  color: var(--on-button);
+  font-weight: 700;
+}
+:focus-visible {
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* A card in two teams' colours: a game on the board, a card at the top of the home page. */
+.card {
+  position: relative;
+  border-radius: 20px;
+  background:
+    radial-gradient(120% 90% at 0 0, rgb(255 255 255 / 0.12), transparent 46%),
+    repeating-linear-gradient(112deg, rgb(255 255 255 / 0.045) 0 1px, transparent 1px 7px),
+    linear-gradient(transparent 55%, rgb(0 0 0 / 0.24)),
+    linear-gradient(112deg, var(--a) 28%, var(--b) 74%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+  color: #fff;
+}
+.card .px,
+.board td:has(.offer) {
+  border-radius: 12px;
+  background: rgb(0 0 0 / 0.32);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.15);
 }
 
 /* The header. */
 .top {
   border-bottom: 0;
-  background: var(--top-bg);
-  color: var(--top-ink);
 }
-.top a,
-.top a:hover,
-.top nav a[aria-current],
-.top .account,
-.top .account:hover {
-  color: inherit;
-}
-.top nav a:hover,
-.top .account:hover {
-  text-decoration: underline;
-}
-.top nav a,
-.top .account {
-  font-weight: 500;
-  font-size: 1rem;
-}
-.top nav a[aria-current] {
-  font-weight: 700;
-  box-shadow: none;
-}
-.top .account {
-  margin-right: -10px;
-}
-.top :focus-visible,
-.hero :focus-visible {
-  outline-color: currentColor;
-}
-.name {
-  font-size: 1.25rem;
-}
-.home .top {
-  position: relative;
-  z-index: 1;
-  background: none;
-  color: var(--photo-ink);
-}
-.home .top .wrap {
+.top .wrap {
   flex-wrap: nowrap;
-  height: var(--bar);
+  column-gap: 14px;
+  min-height: 68px;
 }
-.home .name {
+.name,
+.name:hover {
+  flex: 0 20 auto; /* it gives way before the menu does */
   display: block;
-  flex: 0 1 auto;
-  min-width: 4rem;
+  min-width: 4.5rem;
   min-height: 0;
   overflow: hidden;
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.home .account {
+.top nav {
+  flex: 0 1 auto;
+  margin: 0 0 0 auto;
+}
+nav a {
+  font-weight: 500;
+}
+nav a[aria-current] {
+  box-shadow: none;
+  font-weight: 700;
+}
+.top .account,
+.top .account:hover {
   flex: none;
+  min-height: 40px;
+  margin-left: 0;
+  padding: 0 18px;
+  border-radius: 20px;
+  background: var(--button);
+  color: var(--on-button);
+  font-weight: 700;
 }
-
-/* The top of the home page. Everything in it is measured in em: at 640 pixels wide one em is 16
-   pixels and the whole is 40 by 30 of them; on a wider window it grows by a quarter at most. */
-.hero {
-  position: relative;
-  display: grid;
-  grid-template-rows: 1fr auto;
-  margin-top: calc(-1 * var(--bar));
-  overflow: hidden;
-  font-size: 16px;
-  line-height: 1.2;
-}
-.hero::before {
-  content: '';
-  grid-area: 1 / 1;
-  background: var(--photo);
-}
-.hero > .wrap {
-  position: relative;
-  grid-area: 1 / 1;
-  width: 100%;
-  min-height: 21em;
-  padding-top: calc(var(--bar) + 1.5em);
-  padding-bottom: 1.5em;
-}
-.hero-name {
-  --box: calc(100vw - 2 * var(--side) - 4px);
+.head nav {
+  gap: 4px;
   margin: 0;
-  color: var(--photo-ink);
-  font-family: var(--big);
-  font-weight: 400;
-  font-size: min(var(--most), calc(var(--box) / (var(--w) * var(--letter))), calc(var(--tall) / (var(--l) * var(--leading))));
-  line-height: var(--leading);
-  overflow-wrap: anywhere;
+  padding: 4px;
+  border-radius: 16px;
+  background: var(--band);
 }
-.hero-name span {
-  display: block;
+.head nav a {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 12px;
 }
-#strip {
-  position: relative;
-  grid-area: 2 / 1;
+.head nav a[aria-current] {
+  background: #2b2d32;
 }
-#strip:empty {
-  display: none;
-}
-/* The board says so when it cannot be refreshed; the strip has no room to, so it goes. */
-body:has(#offline:not([hidden])) #strip {
-  visibility: hidden;
-}
-#strip ul {
-  list-style: none;
-}
-#strip a {
-  color: inherit;
-  text-decoration: none;
-}
-#strip a:hover .who {
-  text-decoration: underline;
-}
-#strip b {
-  font-weight: 600;
-}
-.cells a {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  grid-template-areas: 'who line prices' 'what line prices';
-  align-items: center;
-  column-gap: 1em;
-  min-height: 3.6em;
-  padding: 0.6em 0;
-}
-.cells .who {
-  grid-area: who;
-}
-.cells .what {
-  grid-area: what;
-  font-size: 0.85em;
-}
-.cells .line {
-  grid-area: line;
-  color: var(--accent);
-  font: 400 2em/1 var(--big);
-}
-.cells .prices-two {
-  grid-area: prices;
-  min-width: 5.4em;
-  text-align: right;
-}
-.cells .prices-two > span {
-  display: block;
-}
-/* A game: who plays, and under it the price of each side. */
-.cells a:has(.two, .three) {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: 'who' 'games';
-  row-gap: 0.3em;
-}
-.cells .two,
-.cells .three {
-  display: flex;
-  grid-area: games;
-  justify-content: space-between;
-  gap: 0.6em;
-  white-space: nowrap;
-}
-/* Two teams side by side, or one under the other where their names are too long for that. */
-.cells .two {
-  flex-wrap: wrap;
-  gap: 0.2em 0.6em;
-}
-.cells .two > span {
-  display: flex;
-  gap: 0.3em;
-  max-width: 100%;
-}
-.cells .side {
-  overflow: hidden;
-  color: var(--muted);
-  text-overflow: ellipsis;
-}
-.rows a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1em;
-  min-height: 2.75em;
-}
-
-@media (min-width: 640px) {
-  .hero {
-    font-size: clamp(16px, 2.5vw, 20px);
-    min-height: 30em;
-  }
-  .hero > .wrap {
-    min-height: 0;
-  }
-  .hero-name {
-    --box: 19em;
-  }
-  .cells {
-    display: flex;
-  }
-  .cells li {
-    flex: 1 1 0;
-    min-width: 0;
-  }
-  .cells .who,
-  .cells .what {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-}
-@media (max-width: 639.98px) {
+@media (max-width: 719.98px) {
   .home .name {
     display: none; /* the same name stands large right under it */
   }
   .home .top nav {
     margin-left: -10px;
+    margin-right: auto;
   }
-  .top .wrap {
-    column-gap: 14px;
+}
+
+/* The board: a card for each game, two beside each other where there is room. */
+.board,
+.board tbody {
+  display: block;
+}
+.board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.board thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.board .day {
+  grid-column: 1 / -1;
+}
+.board .day th {
+  display: block;
+  padding: 18px 0 0;
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.board .day:first-of-type th {
+  padding-top: 6px;
+}
+.board .game {
+  padding: 6px 16px 16px;
+  border: 0;
+  scroll-margin-top: 16px;
+}
+.board .game tr {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.board .game tr + tr {
+  margin-top: 8px;
+}
+.board .game tr > * {
+  padding: 0;
+}
+.board .game .game-head {
+  display: block;
+}
+.board .game .game-head th {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.board .game .game-head + tr {
+  margin-top: 0;
+}
+.board .more {
+  float: none;
+  display: inline-flex;
+  min-height: 44px;
+  padding-left: 16px;
+  text-decoration-color: rgb(255 255 255 / 0.5);
+}
+.board .more:hover {
+  color: inherit;
+  text-decoration-color: currentColor;
+}
+.board .game th[scope='row'] {
+  grid-column: 1 / -1;
+  align-self: center;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.board .game td {
+  position: relative;
+  min-width: 0;
+}
+.board .game td:not(:has(.offer)):not(.started) {
+  display: none;
+}
+.board .game td.started {
+  color: inherit;
+  font-size: 0.875rem;
+  text-align: left;
+}
+.offer,
+.offer.none,
+.board td:nth-child(2) .offer {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: none;
+  align-content: center;
+  justify-items: center;
+  gap: 0;
+  min-height: 54px;
+  padding: 5px 6px;
+  text-align: center;
+}
+.board .offer > * {
+  grid-area: auto;
+  color: inherit;
+  text-align: center;
+}
+.board .offer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  column-gap: 5px;
+  height: 100%;
+  line-height: 1.3;
+}
+.board .offer .px {
+  background: none;
+  box-shadow: none;
+  font-size: 1rem;
+}
+.board .offer .pt {
+  font-size: 0.875rem;
+  opacity: 0.86;
+}
+.board .offer .bk {
+  flex: 0 0 100%;
+  font-size: 0.75rem;
+  opacity: 0.86;
+}
+.board a.offer:hover {
+  text-decoration: underline;
+}
+.board a.offer .bk {
+  text-decoration-color: rgb(255 255 255 / 0.4);
+}
+.league {
+  opacity: 0.86;
+}
+.live {
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #fff;
+  color: #101010;
+}
+
+@media (min-width: 720px) {
+  .board .game {
+    padding: 8px 20px 20px;
+  }
+  .board .game tr {
+    grid-template-columns: minmax(0, 1fr) repeat(3, minmax(0, 6.6rem));
+  }
+  .board .game th[scope='row'] {
+    grid-column: auto;
+  }
+  .board .game .game-head th {
+    justify-content: flex-start;
+  }
+  /* What each price is for, over the first of its column. */
+  .board .game .game-head + tr td:has(.offer) {
+    margin-top: 24px;
+  }
+  .board .game .game-head + tr:has(.offer) th[scope='row'] {
+    margin-top: 24px;
+  }
+  .board .game .game-head + tr td:has(.offer)::before {
+    position: absolute;
+    inset: -22px 0 auto;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-align: center;
+    content: 'Moneyline' / '';
+  }
+  .board .game .game-head + tr td:nth-child(3)::before {
+    content: 'Spread' / '';
+  }
+  .board .game .game-head + tr td:nth-child(4)::before {
+    content: 'Total' / '';
+  }
+}
+@media (max-width: 719.98px) {
+  .board .game .game-head + tr td:has(.offer)::before {
+    display: block;
+    padding-top: 5px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0.86;
+    content: 'Moneyline' / '';
+  }
+  .board .game .game-head + tr td:nth-child(3)::before {
+    content: 'Spread' / '';
+  }
+  .board .game .game-head + tr td:nth-child(4)::before {
+    content: 'Total' / '';
+  }
+  .board .game .game-head + tr .offer {
+    height: auto;
+    padding-top: 0;
+  }
+  /* A narrow cell: the line, the price and the book under each other. */
+  .board .offer .pt {
+    flex: 0 0 100%;
+  }
+  .board .game .offer {
+    align-content: center;
+    min-height: 68px;
+  }
+}
+/* A game that has started: its two teams, and under them why there are no prices. */
+.board .game:has(.started) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.board .game:has(.started) tr:not(.game-head) {
+  display: contents;
+}
+.board .game td.started {
+  order: 1;
+}
+.board .game:has(.started) th[scope='row'] {
+  align-self: flex-start;
+  margin-top: 0;
+}
+@media (min-width: 1100px) {
+  .board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  /* The only game of its day has the whole width. */
+  .board .day + .game:has(+ .day),
+  .board .day + .game:last-child {
+    grid-column: 1 / -1;
+  }
+  .board .day + .game:has(+ .day) tr,
+  .board .day + .game:last-child tr {
+    grid-template-columns: minmax(0, 1fr) repeat(3, 9rem);
+  }
+}
+
+/* A game's own page: the two teams on a card. */
+.versus {
+  margin: 22px 0 18px;
+  padding: 26px 24px 20px;
+}
+.versus .head {
+  margin-top: 0;
+}
+.versus .intro {
+  margin: 8px 0 0;
+  color: inherit;
+  font-size: 1rem;
+}
+.crumb {
+  margin-bottom: -6px;
+}
+
+/* The comparison tables: a dark list, one row a book. */
+.scroll {
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #0b0c0e;
+}
+.prices thead tr:first-child th {
+  border-top: 0;
+}
+.prices .pin {
+  background: #0b0c0e;
+}
+.prices thead .pin {
+  background: var(--band);
+}
+.prices tbody:last-child tr:last-child > *,
+.prices tbody:last-child .who {
+  border-bottom: 0;
+}
+.prices th,
+.prices td {
+  height: 42px;
+}
+.props .lead .offer {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  grid-template-areas: 'px bk';
+  justify-items: stretch;
+  column-gap: 8px;
+  min-height: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* The filters on the props board. */
+.filters select,
+.filters input,
+.filters button {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #6f7278;
+  border-radius: 14px;
+  background-color: var(--band);
+}
+.filters button,
+.filters button:hover {
+  border-color: var(--button);
+  background: var(--button);
+  color: var(--on-button);
+  font-weight: 700;
+}
+
+/* The top of the home page. */
+.hero .wrap {
+  display: grid;
+  gap: 26px;
+  padding-top: 26px;
+  padding-bottom: 14px;
+}
+.hero-words {
+  min-width: 0;
+}
+.hero-name {
+  --most: 8.25rem;
+  --letter: 0.55;
+  --tall: 16rem;
+  --box: min(calc(100vw - 2 * var(--side)), var(--room, 76rem));
+  margin: 0;
+  font-weight: 800;
+  font-size: min(var(--most), calc(var(--box) / (var(--w) * var(--letter))), calc(var(--tall) / (var(--l) * 0.92)));
+  letter-spacing: -0.055em;
+  line-height: 0.92;
+  overflow-wrap: anywhere;
+}
+.hero-name span {
+  display: block;
+}
+.hero-line {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 1.1875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.hero-line b {
+  color: var(--ink);
+  font-weight: 700;
+}
+.see {
+  display: inline-flex;
+  align-items: center;
+  min-height: 54px;
+  margin-top: 22px;
+  padding: 0 24px;
+  font-size: 1.0625rem;
+  text-decoration: none;
+}
+#strip {
+  min-width: 0;
+}
+#strip:empty {
+  display: none;
+}
+/* The board says so when it cannot be refreshed; the cards have no room to, so they go. */
+body:has(#offline:not([hidden])) #strip {
+  visibility: hidden;
+}
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cards .card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 10px;
+  height: 100%;
+  padding: 13px 15px 14px;
+  text-decoration: none;
+}
+.cards .card:hover {
+  color: #fff;
+  box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.5);
+}
+.card .when {
+  grid-column: 1 / -1;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.cards .who {
+  overflow: hidden;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cards .side {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.cards .px {
+  flex: none;
+  min-width: 4.6rem;
+  padding: 7px 10px;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.cards .px b {
+  font-weight: 700;
+}
+.cards .px small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0.86;
+}
+.cards .up {
+  color: var(--up);
+}
+.cards .what {
+  grid-column: 1;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.cards .line {
+  grid-column: 1;
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+.cards .card:has(.line) .who {
+  grid-column: 1 / -1;
+}
+.cards .two {
+  display: flex;
+  grid-area: 2 / 2 / span 2;
+  gap: 6px;
+  align-self: end;
+}
+.cards .three {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.cards .three .px {
+  min-width: 0;
+  padding-inline: 4px;
+}
+.cards .card:has(.three) .who {
+  grid-column: 1 / -1;
+}
+
+/* A phone with the site on it. */
+.phone {
+  display: none;
+}
+@media (max-width: 979.98px) {
+  /* On a small screen the cards stand by themselves, and games are left to the board under them. */
+  .phone:first-child {
+    display: block;
+  }
+  .phone-top {
+    display: none;
+  }
+  .top-phones #strip,
+  .top-row #strip {
+    display: none;
+  }
+}
+@media (min-width: 980px) {
+  .hero .wrap {
+    padding-top: 40px;
+    padding-bottom: 34px;
+  }
+  .hero-line {
+    font-size: 1.375rem;
+  }
+  .hero-line b {
+    display: block;
+  }
+  .top-board .hero-line b,
+  .top-row .hero-line b {
+    display: inline;
+  }
+  .top-phone .wrap,
+  .top-phones .wrap,
+  .top-field .wrap {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 48px;
+    min-height: 39rem;
+  }
+  :is(.top-phone, .top-phones, .top-field) .hero-name {
+    --most: 6.25rem;
+    --tall: 20rem;
+    --room: calc(min(100vw, var(--page)) - 2 * var(--side) - var(--beside) - 48px);
+  }
+  .top-phone {
+    --beside: 24rem;
+  }
+  .top-phones {
+    --beside: 32rem;
+  }
+  .top-field {
+    --beside: 30rem;
+  }
+  .top-phones #strip {
+    display: grid;
+    width: 32rem;
+  }
+  .top-phone #strip {
+    width: 24rem;
+  }
+  .phone {
+    display: block;
+    grid-area: 1 / 1;
+    width: 21.5rem;
+    min-height: 33rem;
+    padding: 9px;
+    border-radius: 54px;
+    background: linear-gradient(150deg, #74777d, #2a2c30 22%, #15161a 60%, #4a4d53);
+    box-shadow: 0 40px 90px rgb(0 0 0 / 0.75);
+  }
+  .top-phone .phone {
+    margin: 0 auto;
+  }
+  .phone + .phone {
+    justify-self: end;
+    align-self: center;
+    min-height: 30rem;
+    filter: brightness(0.72);
+    scale: 0.92;
+    transform-origin: 100% 50%;
+    translate: 1.5rem 0;
+  }
+  .phone:first-child {
+    z-index: 1;
+  }
+  .screen {
+    position: relative;
+    height: 100%;
+    min-height: inherit;
+    overflow: hidden;
+    padding: 46px 14px 16px;
+    border-radius: 45px;
+    background: #0a0b0d;
+  }
+  .screen::before {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    width: 86px;
+    height: 24px;
+    border-radius: 12px;
+    background: #000;
+    content: '';
+    translate: -50%;
+  }
+  .phone-top {
+    padding: 4px 4px 12px;
+  }
+  .phone-top b {
+    display: block;
+    overflow: hidden;
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .phone-top p {
+    display: flex;
+    gap: 6px;
+    margin: 10px 0 0;
+    overflow: hidden;
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+  .phone-top span {
+    padding: 7px 13px;
+    border-radius: 16px;
+    background: #191b1e;
+    color: #b4b6bb;
+  }
+  .phone-top .on {
+    background: #fff;
+    color: #101010;
+  }
+  .top-row .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* The cards on a drawing of the field. */
+.top-field #strip {
+  display: grid;
+  align-content: center;
+  min-height: 17rem;
+  padding: 16px;
+  border-radius: 24px;
+  background: var(--field);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+}
+@media (min-width: 980px) {
+  .top-field #strip {
+    width: 30rem;
+    min-height: 32rem;
+    padding: 26px;
+    border-radius: 32px;
   }
 }
 

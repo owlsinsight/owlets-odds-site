@@ -1,41 +1,43 @@
 // The LOOK setting: a finished design for the whole site, in place of the plain one.
 //
-// One line here and four files in public/looks/ make a look:
-//   <key>.css         its colours (the names from public/site.css) and the drawing of its home page
-//   <key>.jpg         the photo at the top of the home page
-//   <key>.woff2       the face of the big name (its licence beside it, OFL-<key>.txt)
-//   looks.css, looks.woff2 and strip.js are shared by all of them.
+// The looks are one family: a black page, the site's name set large, and every game on a card in
+// its two teams' colours (src/teams.js). What is the same in all of them is in public/looks/looks.css.
+// One line here and one file, public/looks/<key>.css, make a look: its colours, and what is special
+// about the top of its home page. A look may have a drawing too, public/looks/<key>.svg.
 //
 //   label   the look's name
 //   tone    'light' or 'dark': what the browser's own parts (scrollbars, menus) follow
-//   page    the page colour, the same as --bg in its stylesheet (ACCENT is measured against it)
-//   strip   what stands on the photo under the name, from the site's own data (src/pages/hero.js):
-//           'props' three player props, 'games' the next three games, 'rows' the teams of the
-//           next two games, 'button' a button to the board
+//   page    the page colour, the same as --bg in the stylesheet (ACCENT is measured against it)
+//   top     the top of the home page (src/pages/hero.js): 'phones' two phones with the site on them,
+//           'phone' one, 'field' the cards on a drawing of the field, 'row' a row of cards under
+//           the name, 'board' the board itself right under the name
+//   cards   what the cards there are: 'games', or 'props' for three player props
 //   wrapAt  a name longer than this many letters is broken into lines (1: one word a line)
 
+const look = (label, top, cards, wrapAt) => ({ label, tone: 'dark', page: '#000000', top, cards, wrapAt });
+
 export const LOOKS = {
-  sundown: { label: 'Sundown', tone: 'dark', page: '#12323a', strip: 'props', wrapAt: 1 },
-  matchday: { label: 'Matchday', tone: 'light', page: '#ffffff', strip: 'games', wrapAt: 13 },
-  halfcourt: { label: 'Halfcourt', tone: 'light', page: '#f3efe2', strip: 'rows', wrapAt: 1 },
-  'blue-line': { label: 'Blue Line', tone: 'light', page: '#f4f8fb', strip: 'props', wrapAt: 14 },
-  blacktop: { label: 'Blacktop', tone: 'dark', page: '#1b1917', strip: 'rows', wrapAt: 1 },
-  'ninth-inning': { label: 'Ninth Inning', tone: 'dark', page: '#12372a', strip: 'button', wrapAt: 1 },
+  sundown: look('Sundown', 'phone', 'props', 10),
+  matchday: look('Matchday', 'row', 'games', 18),
+  halfcourt: look('Halfcourt', 'phones', 'games', 10),
+  'blue-line': look('Blue Line', 'field', 'props', 10),
+  blacktop: look('Blacktop', 'board', 'games', 18),
+  'ninth-inning': look('Ninth Inning', 'field', 'games', 10),
 };
 
 // The files of public/looks/ a site serves: the shared ones and its own look's. Without a look, none.
-export const lookFile = (name, key) => Boolean(key) && ['looks', 'strip', 'CREDITS', 'OFL-looks', key, `OFL-${key}`].includes(name.replace(/\.[^.]*$/, ''));
+export const lookFile = (name, key) => Boolean(key) && ['looks', 'teams', 'strip', 'OFL-looks', key].includes(name.replace(/\.[^.]*$/, ''));
 
 // ---- The big name, sized without an inline style (the site allows none) ----
 //
 // The lines are chosen here, and two classes say how long the longest one is (w1 to w40) and how
-// many there are (l1 to l4). Each look's stylesheet turns those into the size that fits.
+// many there are (l1 to l4). The stylesheet turns those into the size that fits.
 
 const MOST_LINES = 4;
 const LONGEST_WORD = 18; // a longer word is cut into pieces of this width
 
 // About how wide a letter is, in ordinary small letters: W counts for more than i.
-const letter = (c) => (/[ilj.,'’!|:;()[\]\-· ]/.test(c) ? 0.55 : /[mwMW@%&]/.test(c) ? 1.55 : /[A-Z0-9]/.test(c) ? 1.2 : c.charCodeAt(0) > 0x24f ? 1.9 : 1);
+const letter = (c) => (/[ilj.,'’!|:;()[\]\-· ]/.test(c) ? 0.55 : /[mwMW@%&]/.test(c) ? 1.8 : /[A-Z0-9]/.test(c) ? 1.2 : c.charCodeAt(0) > 0x24f ? 1.9 : 1);
 const width = (text) => [...text].reduce((sum, c) => sum + letter(c), 0);
 
 // "Sharpshooters Hub", 1 -> { lines: ['Sharpshooters', 'Hub'], w: 13, l: 2 }

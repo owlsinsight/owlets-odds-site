@@ -28,6 +28,7 @@ ${config.siteUrl && page.path ? html`<link rel="canonical" href="${config.siteUr
 ${fonts(site).map((file) => html`<link rel="preload" href="${file}" as="font" type="font/woff2" crossorigin>
 `)}<link rel="stylesheet" href="${asset('/site.css')}">
 ${look ? html`<link rel="stylesheet" href="${asset('/looks/looks.css')}">
+<link rel="stylesheet" href="${asset('/looks/teams.css')}">
 <link rel="stylesheet" href="${asset(`/looks/${config.look}.css`)}">
 ` : ''}${dark}
 ${config.accent ? html`<link rel="stylesheet" href="${asset('/accent.css')}">` : ''}
@@ -62,8 +63,8 @@ ${config.footerNote ? html`<p>${config.footerNote}</p>` : ''}
 `;
 }
 
-// The faces every page uses, fetched ahead: the plain site's two, or the look's.
-const fonts = (site) => (site.config.look ? ['/looks/looks.woff2', `/looks/${site.config.look}.woff2`] : ['/fonts/figtree-latin.woff2', '/fonts/dmmono-400-latin.woff2']);
+// The faces every page uses, fetched ahead: the plain site's two, or the looks'.
+const fonts = (site) => (site.config.look ? ['/looks/looks.woff2'] : ['/fonts/figtree-latin.woff2', '/fonts/dmmono-400-latin.woff2']);
 
 // With a LOOK, a site for one sport has its two boards in the header, in place of a menu of one
 // sport and the switch beside the page title.

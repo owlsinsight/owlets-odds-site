@@ -351,31 +351,34 @@ labels and the accent keep AA contrast in both themes.
 
 ### Looks
 
-`LOOK` puts a finished design on the site. The home page opens with a photo, your `SITE_NAME` set
-large on it, and a strip of your own prices under it; every page takes the look's colours and
-faces. The boards, addresses and data stay the same. Without `LOOK`, nothing changes.
+`LOOK` puts a finished design on the site. The page is black, your `SITE_NAME` stands large at the
+top of the home page, and every game is a card that runs from one team's colour to the other's. The
+boards, addresses and data stay the same. Without `LOOK`, nothing changes.
 
-| `LOOK` | The photo | The strip under the name |
-|---|---|---|
-| `sundown` | a court at dusk | three player props |
-| `matchday` | a stadium at night | the next three games |
-| `halfcourt` | a painted city court | the teams of the next two games (soccer: one game, with the draw) |
-| `blue-line` | an ice rink from above | three player props |
-| `blacktop` | a court in the fog | the teams of the next two games (soccer: one game, with the draw) |
-| `ninth-inning` | a ballpark from above | a button to the odds |
+| `LOOK` | The top of the home page |
+|---|---|
+| `halfcourt` | two phones with your site on them: the next three games, and those of your next sport (or player props) |
+| `sundown` | a phone with three player props |
+| `matchday` | the next three games in a row under the name |
+| `blue-line` | three player props on a drawing of the ice |
+| `blacktop` | the board itself, right under the name |
+| `ninth-inning` | the next three games on a drawing of a baseball field; with no games, the field alone |
 
-- The strip follows the boards' rules: only prices that are updating, only games that have not
-  started. Once player props need a log-in, a visitor who has not logged in gets moneylines there;
-  once they need payment, everyone does, paying members too. With nothing to show there is no strip.
-- A look has one theme of its own, so `THEME` is not used. `ACCENT` still is.
+- The cards at the top follow the boards' rules: only prices that are updating, only games that have
+  not started. Once player props need a log-in, a visitor who has not logged in gets moneylines there;
+  once they need payment, everyone does, paying members too. With nothing to show there are none.
+- On a small screen the phones are left out, and the games there too: the board is right under them.
+- The team colours are in `src/teams.js`: the leagues above and the larger soccer clubs. A team that
+  is not listed gets a quiet grey, never another team's colour. To add one, put its name, as the odds
+  feed writes it, under its colour.
+- A look has one theme of its own, so `THEME` is not used. `ACCENT` still is: the buttons, the
+  current tab and the best prices take it.
 - With one sport in `SPORTS`, the header lists its two boards in place of the sport.
 - `LOOK=blacktop npm run demo` shows one with sample data.
 
-To add a look: add a line to `LOOKS` in `src/looks.js`, and put its four files in `public/looks/`:
-`<key>.css` (copy the look nearest to yours), `<key>.jpg`, `<key>.woff2` and the font's licence
-`OFL-<key>.txt`. A visitor is only ever sent the files of the look in use. `npm test` checks the
-colours of every look for contrast; text on the photo you check by eye. Where the photos come from:
-`public/looks/CREDITS.txt`.
+To add a look: add a line to `LOOKS` in `src/looks.js`, and put `<key>.css` in `public/looks/` (copy
+the look nearest to yours), with a drawing `<key>.svg` if it has one. A visitor is only ever sent the
+files of the look in use. `npm test` checks the colours of every look and every team for contrast.
 
 ### Fonts
 
@@ -478,6 +481,4 @@ where you and your visitors are. That part is yours to check.
 ## Licence
 
 The code is under the MIT licence (`LICENSE`). The fonts are under the SIL Open Font License.
-The photographs of the looks are in the public domain (`public/looks/CREDITS.txt`). That covers the photographs, not the
-places in them.
 The data comes with the Owls data add-on, under the Owlets Terms, as described above.

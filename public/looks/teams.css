@@ -1,0 +1,98 @@
+/* The colours of the cards (src/teams.js): one team's, and the other's. All dark enough for white text. */
+
+.a-red {
+  --a: #b8152b;
+}
+.b-red {
+  --b: #b8152b;
+}
+.a-maroon {
+  --a: #7a0f38;
+}
+.b-maroon {
+  --b: #7a0f38;
+}
+.a-orange {
+  --a: #a84500;
+}
+.b-orange {
+  --b: #a84500;
+}
+.a-gold {
+  --a: #805b00;
+}
+.b-gold {
+  --b: #805b00;
+}
+.a-green {
+  --a: #0b6b3e;
+}
+.b-green {
+  --b: #0b6b3e;
+}
+.a-teal {
+  --a: #046a72;
+}
+.b-teal {
+  --b: #046a72;
+}
+.a-sky {
+  --a: #186591;
+}
+.b-sky {
+  --b: #186591;
+}
+.a-blue {
+  --a: #1746b4;
+}
+.b-blue {
+  --b: #1746b4;
+}
+.a-navy {
+  --a: #142f6b;
+}
+.b-navy {
+  --b: #142f6b;
+}
+.a-purple {
+  --a: #56308f;
+}
+.b-purple {
+  --b: #56308f;
+}
+.a-black {
+  --a: #2a2c31;
+}
+.b-black {
+  --b: #2a2c31;
+}
+.a-silver {
+  --a: #59626b;
+}
+.b-silver {
+  --b: #59626b;
+}
+.a-slate {
+  --a: #33404f;
+}
+.b-slate {
+  --b: #33404f;
+}
+.a-stone {
+  --a: #443f3a;
+}
+.b-stone {
+  --b: #443f3a;
+}
+.a-moss {
+  --a: #38453a;
+}
+.b-moss {
+  --b: #38453a;
+}
+.a-plum {
+  --a: #443746;
+}
+.b-plum {
+  --b: #443746;
+}

@@ -5,6 +5,7 @@ import { SPORTS } from '../config.js';
 import { spread } from '../format.js';
 import { layout } from './layout.js';
 import { board, priceCell, matchup, freshness, started, startedMark } from './parts.js';
+import { sideColours } from './hero.js';
 import { propsTables, mainLines } from './props.js';
 
 const MOST_PROP_LINES = 60; // the game page shows each player's main line; the props board has every line
@@ -22,9 +23,10 @@ export function gamePage(site, sport, slug, found) {
   const name = matchup(info, game);
   const path = `/${sport}/game/${slug}`;
   const { clock } = site;
+  const title = html`<div class="head"><h1>${name}</h1></div>
+<p class="intro"><time datetime="${new Date(game.start).toISOString()}">${clock.day(game.start)}, ${clock.time(game.start)} ${clock.zone(game.start)}</time>${startedMark(when(found), site.now())}</p>`;
   const main = html`<p class="crumb"><a href="/${sport}">${info.label} odds</a></p>
-<div class="head"><h1>${name}</h1></div>
-<p class="intro"><time datetime="${new Date(game.start).toISOString()}">${clock.day(game.start)}, ${clock.time(game.start)} ${clock.zone(game.start)}</time>${startedMark(when(found), site.now())}</p>
+${site.config.look ? html`<div class="versus card ${sideColours(sport, game)}">${title}</div>` : title}
 <p class="notice" id="offline" hidden>This page has stopped updating. <a href="${path}">Reload</a> to see current prices.</p>
 ${gameFragment(site, sport, slug, found)}`;
   return layout(site, { title: `${name} odds`, description: `${name}: moneyline, spread and total at every sportsbook, with the best price marked.`, path, sport, view: 'odds', main });

@@ -4,7 +4,7 @@ import { html } from '../html.js';
 import { SPORTS } from '../config.js';
 import { spread } from '../format.js';
 import { layout, heading } from './layout.js';
-import { hero, strip } from './hero.js';
+import { hero, sideColours, strip } from './hero.js';
 import { board, offer, matchup, started, startedMark } from './parts.js';
 
 const MOST_GAMES = 60; // a soccer feed can hold hundreds of games: the board shows the next 60
@@ -16,12 +16,13 @@ export function boardPage(site, sport, home = false) {
   const entry = site.cache[sport].odds;
   const games = entry.data?.games ?? [];
   const bookCount = new Set(games.flatMap((game) => game.books.map((book) => book.key))).size;
-  const intro = html`<p class="intro">The best price on each side${bookCount ? ` across ${bookCount} ${bookCount === 1 ? 'sportsbook' : 'sportsbooks'}` : ''}. Times are ${site.clock.zoneName()}.</p>`;
+  const top = home && site.config.look; // the top of the page says "the best price on each side" already
+  const intro = html`<p class="intro">${top ? (bookCount ? `Prices from ${bookCount} ${bookCount === 1 ? 'sportsbook' : 'sportsbooks'}` : 'Prices from the sportsbooks') : html`The best price on each side${bookCount ? ` across ${bookCount} ${bookCount === 1 ? 'sportsbook' : 'sportsbooks'}` : ''}`}. Times are ${site.clock.zoneName()}.</p>`;
   const main = html`${heading(site, sport, 'odds', `${info.label} odds`)}
 ${intro}
 <p class="notice" id="offline" hidden>This page has stopped updating. <a href="${path}">Reload</a> to see current prices.</p>
 ${boardFragment(site, sport)}`;
-  return layout(site, { title: `${info.label} odds`, description: `${info.label} moneylines, spreads and totals with the best price on each side.`, path, sport, view: 'odds', main, hero: home && site.config.look ? hero(site, sport) : null });
+  return layout(site, { title: `${info.label} odds`, description: `${info.label} moneylines, spreads and totals with the best price on each side.`, path, sport, view: 'odds', main, hero: top ? hero(site, sport) : null });
 }
 
 // Only the part that changes: what the browser script fetches every 15 seconds. On the home page of
@@ -57,10 +58,11 @@ function rows(site, sport, games) {
     const { ml, spread: sp, total } = game.best;
     const [first, second] = info.homeFirst ? ['home', 'away'] : ['away', 'home'];
     const books = game.books.length;
+    const look = site.config.look ? ` card ${sideColours(sport, game)}` : '';
     const head = html`<tr role="row" class="game-head"><th role="rowheader" scope="rowgroup" colspan="4"><time datetime="${new Date(game.start).toISOString()}">${clock.time(game.start)}</time>${startedMark(game, now)}${info.joiner === 'vs' && game.league ? html` <span class="league">${game.league}</span>` : ''} <a class="more" id="m-${game.slug}" href="/${sport}/game/${game.slug}">${books > 1 && !started(game, now) ? `Compare ${books} books` : 'Game page'}<span class="sr">: ${matchup(info, game)}</span></a></th></tr>`;
     if (started(game, now)) {
       const sides = [game[first], game[second], ...(ml.draw ? ['Draw'] : [])];
-      out.push(html`<tbody role="rowgroup" class="game" id="g-${game.slug}">
+      out.push(html`<tbody role="rowgroup" class="game${look}" id="g-${game.slug}">
 ${head}
 ${sides.map((name, i) => html`<tr role="row"><th role="rowheader" scope="row">${name}</th>${i === 0 ? html`<td role="cell" class="started" colspan="3" rowspan="${sides.length}">Prices are not compared once a game has started.</td>` : ''}</tr>`)}
 </tbody>`);
@@ -72,7 +74,7 @@ ${sides.map((name, i) => html`<tr role="row"><th role="rowheader" scope="row">${
 <td role="cell">${sp ? offer(site, sp[key], titles, spread(key === 'home' ? sp.point : -sp.point)) : offer(site, null)}</td>
 <td role="cell">${total ? offer(site, total[over ? 'over' : 'under'], titles, html`<abbr title="${over ? 'Over' : 'Under'}">${over ? 'O' : 'U'}</abbr> ${total.point}`) : offer(site, null)}</td>
 </tr>`;
-    out.push(html`<tbody role="rowgroup" class="game" id="g-${game.slug}">
+    out.push(html`<tbody role="rowgroup" class="game${look}" id="g-${game.slug}">
 ${head}
 ${side(game[first], first, true)}
 ${side(game[second], second, false)}

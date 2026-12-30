@@ -1,116 +1,12 @@
-/* Blacktop: a court in the fog, the name in heavy capitals at its foot, the next two games beside it. */
-
-@font-face {
-  font-family: Look;
-  src: url(blacktop.woff2) format('woff2');
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
+/* Blacktop: the name, and the board right under it. */
 
 :root {
-  color-scheme: dark;
-  --bg: #1b1917;
-  --band: #272421;
-  --ink: #f7f4ef;
-  --muted: #b5aea5;
-  --line: #3b3733;
-  --rule: #968e84;
-  --accent: #ffa25e;
-  --accent-tint: #3d2c20;
-  --on-accent: #1b1917;
-  --notice-bg: #2a2410;
-  --notice-line: #7d6920;
-  --notice-ink: #f4e6ad;
-  --top-bg: #121110;
-  --top-ink: #ffffff;
-  --photo-ink: #ffffff;
-  --photo: linear-gradient(rgba(14, 13, 12, 0.72), rgba(14, 13, 12, 0.12) 32%, rgba(14, 13, 12, 0.75)), url(blacktop.jpg) 50% 70% / cover no-repeat;
-  --most: 9.6em;
-  --letter: 0.5;
-  --tall: 18em;
-  --leading: 0.78;
+  --accent: #ffb978;
+  --accent-tint: #3d2912;
+  --up: #ffb978;
+  --glow: rgb(150 10 70 / 0.26);
 }
 
-h1 {
-  font-weight: 900;
-  font-size: 2.5rem;
-  line-height: 0.95;
-  text-transform: uppercase;
-}
-.top nav a,
-.top .account {
-  font-size: 0.9rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.home .name {
-  display: none; /* the big one is enough */
-}
-.home .top nav {
-  margin-left: -10px;
-}
-.hero-name {
-  font-weight: 900;
-  text-transform: uppercase;
-}
-.hero::before {
-  grid-area: 1 / 1 / 3 / 2;
-}
-.hero > .wrap {
-  display: flex;
-  align-items: flex-end;
-}
-#strip {
-  color: #fff;
-}
-.rows {
-  padding-bottom: 1.2em;
-}
-.rows a {
-  border-top: 1px solid rgba(255, 255, 255, 0.45);
-}
-
-@media (max-width: 639.98px) {
-  :root {
-    --photo: linear-gradient(rgba(14, 13, 12, 0.72), rgba(14, 13, 12, 0.5) 25%, rgba(14, 13, 12, 0.8)), url(blacktop.jpg) 50% 70% / cover no-repeat;
-  }
-}
-@media (min-width: 640px) {
-  .hero {
-    grid-template-rows: 1fr;
-    grid-template-columns: minmax(0, 1fr) auto;
-    padding: 0 var(--edge);
-  }
-  .hero::before {
-    position: absolute;
-    grid-area: auto;
-    inset: 0;
-  }
-  .hero > .wrap {
-    padding: calc(var(--bar) + 1em) 0 1.6em;
-  }
-  .hero-name {
-    --box: 20.5em;
-  }
-  #strip {
-    grid-area: 1 / 2;
-    align-self: end;
-  }
-  .hero .rows {
-    width: 12.5em;
-    padding: 0 0 1.6em;
-    font-size: 1.12em;
-  }
-  .rows a {
-    min-height: 0;
-    padding: 0.55em 0;
-  }
-}
-
-/* A wide window shows a band of the photo: the one with the hoop in it. */
-@media (min-width: 1000px) {
-  .hero::before {
-    background-position: 0 0, 50% 40%;
-  }
+.home main .head {
+  margin-top: 8px;
 }
